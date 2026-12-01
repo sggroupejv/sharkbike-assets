@@ -1,0 +1,28 @@
+/* ===== Rodape estilo vitrine: fundo grafite, 2 colunas abertas no celular ===== */
+footer.sb-ft-on.footer-colors,footer.sb-ft-on .sb-ft,footer.sb-ft-on .footer-legal{background:#1E2220!important}
+.sb-ft-h{color:#F8F8F6;font-weight:500}
+.sb-ft-ul a{color:#b4b9b5}
+footer.sb-ft-on .footer-legal .container{border-top-color:#333836}
+@media (max-width:767px){
+.sb-ft{padding:44px 20px 12px}
+.sb-ft-logo{margin-bottom:32px}
+.sb-ft-logo img{height:44px}
+.sb-ft-grid{grid-template-columns:1fr 1fr!important;gap:32px 20px!important}
+.sb-ft-g,.sb-ft-g:first-child{border:0!important}
+.sb-ft-h{min-height:0!important;font-size:15px!important;cursor:default!important;pointer-events:none!important}
+.sb-ft-h:after{display:none!important}
+.sb-ft-p{display:block!important}
+.sb-ft-ul{margin:14px 0 0!important;gap:10px}
+.sb-ft-ul a{padding:0!important;font-size:14px;overflow-wrap:anywhere}
+}
+/* ===== Depoimentos: um card por tela, compacto, sem espaco vazio ===== */
+#shark-avaliacoes .sb-review-card{border-radius:14px;border-color:#e3e5e3;background:#fff}
+#shark-avaliacoes .sb-review-product{margin-top:auto}
+@media (max-width:767px){
+#shark-avaliacoes{margin:0!important;padding:36px 16px 28px!important}
+#shark-avaliacoes h2{font-size:26px!important;margin-bottom:20px!important}
+#shark-avaliacoes .sb-review-row{grid-auto-columns:calc(100% - 8px)!important;gap:12px!important;scroll-padding:0}
+#shark-avaliacoes .sb-review-card{padding:20px!important;scroll-snap-align:center}
+#shark-avaliacoes blockquote{margin:12px 0 18px!important;font-size:16px!important}
+#shark-avaliacoes .sb-review-navigation{margin-top:14px!important}
+}
