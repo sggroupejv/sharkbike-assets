@@ -138,6 +138,6 @@ body.template-home .js-textbanner.sb-vh-hide.sb-vh-hide{display:none!important;h
 .sb-vhero-p{margin:0 0 18px;font-size:14.5px;line-height:1.5;color:rgba(255,255,255,.82);max-width:34em}
 .sb-vhero-b{display:flex;gap:10px;flex-wrap:wrap}
 .sb-vhero-b a{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 20px;border-radius:12px;font-size:15px;font-weight:600;text-decoration:none;color:#fff}
-.sb-vhero-b1{background:#008F85;border:1px solid #008F85}
+.sb-vhero-b1{background:#008F85;border:1px solid #008F85;gap:12px;box-shadow:0 6px 20px rgba(0,143,133,.35)}
 .sb-vhero-b2{background:rgba(11,12,13,.55);border:1px solid rgba(255,255,255,.55)}
 }

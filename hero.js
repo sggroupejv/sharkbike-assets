@@ -74,9 +74,8 @@
       '<div class="sb-vhero-shade"></div>' +
       '<div class="sb-vhero-in"><p class="sb-vhero-k">Mobilidade 100% elétrica</p>' +
       '<h2 class="sb-vhero-h">O futuro é<span>elétrico.</span></h2>' +
-      '<p class="sb-vhero-p">A Shark Bike trabalha com a linha completa, com garantia de 12 meses, peças de reposição à pronta entrega e suporte técnico em português.</p>' +
-      '<div class="sb-vhero-b"><a class="sb-vhero-b1" href="' + wa('Olá, Shark Bike! Quero agendar um test ride.') + '" target="_blank" rel="noopener">Agendar test ride</a>' +
-      '<a class="sb-vhero-b2" href="' + wa('Olá, Shark Bike! Gostaria de falar com a equipe.') + '" target="_blank" rel="noopener">Fale com a gente</a></div></div>';
+      '<p class="sb-vhero-p">Garantia de 12 meses, peças à pronta entrega e suporte 24/7.</p>' +
+      '<div class="sb-vhero-b"><a class="sb-vhero-b1" href="' + wa('Olá, Shark Bike! Gostaria de falar com a equipe.') + '" target="_blank" rel="noopener">Fale com a gente<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div>';
     var sec = hit.closest('.section-home') || old;
     old.classList.add('sb-vh-old');
     [].slice.call(d.querySelectorAll('.js-textbanner .textbanner-text')).forEach(function (e) { if (/caminho\s+é\s+seu/i.test(e.textContent)) { var tbn = e.closest('.js-textbanner'); if (tbn) tbn.classList.add('sb-vh-hide'); } });
