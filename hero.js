@@ -70,7 +70,7 @@
     var s = d.createElement('section');
     s.className = 'sb-vhero';
     s.setAttribute('aria-label', 'Shark Bike');
-    s.innerHTML = '<video class="sb-vhero-v" autoplay muted loop playsinline preload="auto" poster="' + A + 'hero-poster.jpg" aria-hidden="true"><source src="' + A + 'hero-mobile-v3.mp4" type="video/mp4"></video>' +
+    s.innerHTML = '<video class="sb-vhero-v" autoplay muted loop playsinline preload="auto" poster="' + A + 'hero-poster.jpg" aria-hidden="true"><source src="' + A + 'hero-mobile.mp4" type="video/mp4"></video>' +
       '<div class="sb-vhero-shade"></div>' +
       '<div class="sb-vhero-in"><p class="sb-vhero-k">Mobilidade 100% elétrica</p>' +
       '<h2 class="sb-vhero-h">O futuro é<span>elétrico.</span></h2>' +
