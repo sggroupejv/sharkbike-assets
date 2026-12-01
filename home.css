@@ -150,7 +150,7 @@ body.template-home .section-featured-home .js-item-product{display:flex!importan
 body.template-home .section-featured-home .js-item-product>.item{display:flex;flex-direction:column;flex:1 1 auto;width:100%}
 body.template-home .section-featured-home .item .js-product-container{display:flex;flex-direction:column;flex:1 1 auto}
 body.template-home .section-featured-home .item .item-description{display:flex;flex-direction:column;flex:1 1 auto}
-body.template-home .section-featured-home .item.item .item-description .item-link>.js-item-name.js-item-name{min-height:92px!important}
+body.template-home .section-featured-home .item.item .item-description .item-link>.js-item-name.js-item-name{min-height:84px!important}
 body.template-home .section-featured-home .item .item-description .item-link>.item-price-container{margin-top:auto;padding-top:8px}
 .template-home .js-swiper-banners-news .textbanner-text{justify-content:flex-start!important}
 .template-home .js-swiper-banners-news .textbanner-text::after{margin-top:auto!important;padding-top:14px}
@@ -163,3 +163,8 @@ body.template-home .section-featured-home .item .item-description .item-link>.js
 /* linha de especificacao unica (V · Ah) vinda do cadastro; esconde as linhas antigas escritas a mao */
 body.template-home .section-featured-home .item .js-item-name::after,body.template-home .section-featured-home .item .js-item-name.js-item-name::after{content:none!important;display:none!important}
 body.template-home .section-featured-home .item .js-item-name .sb-spec{display:block;margin:4px 0 0;color:#6b716d;font:400 12px/1.3 Geist,Arial,sans-serif}
+/* titulo do produto em destaque + preco mais proximo do nome */
+body.template-home .section-featured-home .item.item .js-item-name.js-item-name{font-size:15.5px!important;font-weight:600!important;line-height:1.28!important;color:#0b0c0d!important;letter-spacing:-.01em}
+body.template-home .section-featured-home .item .js-item-name .sb-spec{font-weight:400!important;font-size:12px}
+body.template-home .section-featured-home .item .item-description .item-link>.item-price-container{padding-top:6px}
+body.template-home .section-featured-home .item .item-price-container .item-price,body.template-home .section-featured-home .item .item-price-container .js-price-display{font-weight:500}
