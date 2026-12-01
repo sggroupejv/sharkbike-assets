@@ -102,9 +102,9 @@
   }
   var tries = 0;
   (function loop() { run(); if (++tries < 12) setTimeout(loop, 500); })();
-  var c0 = d.getElementById('shark-comparador');
-  if (c0 && window.MutationObserver) {
-    var busy = false;
-    new MutationObserver(function () { if (busy) return; busy = true; setTimeout(function () { run(); busy = false; }, 50); }).observe(c0, { childList: true, subtree: true, characterData: true });
+  var busy = false;
+  if (window.MutationObserver) {
+    new MutationObserver(function () { if (busy) return; busy = true; setTimeout(function () { run(); busy = false; }, 60); }).observe(d.body, { childList: true, subtree: true, characterData: true });
   }
+  d.addEventListener('change', function () { setTimeout(run, 150); setTimeout(run, 600); });
 })();
