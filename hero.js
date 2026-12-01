@@ -103,3 +103,18 @@
   window.addEventListener('load', run);
   setTimeout(run, 800);
 })();
+
+/* Shark - faixa Suporte/Garantia/Entrega: remove o swiper (que travava o arraste) e usa rolagem nativa */
+(function () {
+  function run() {
+    if (!/template-home/.test(document.body.className)) return;
+    [].slice.call(document.querySelectorAll('.template-home .js-swiper-banners-news')).forEach(function (c) {
+      if (c.swiper && c.swiper.destroy) { try { c.swiper.destroy(true, true); } catch (e) {} }
+      c.style.overflowX = 'auto'; c.style.webkitOverflowScrolling = 'touch';
+    });
+  }
+  run();
+  document.addEventListener('DOMContentLoaded', run);
+  window.addEventListener('load', run);
+  [500, 1200, 2500].forEach(function (t) { setTimeout(run, t); });
+})();

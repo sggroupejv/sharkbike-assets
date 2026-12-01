@@ -142,3 +142,5 @@ body.template-home .js-textbanner.sb-vh-hide.sb-vh-hide{display:none!important;h
 .sb-vhero-b2{background:rgba(11,12,13,.55);border:1px solid rgba(255,255,255,.55)}
 }
 .template-home .sb-gone{display:none!important}
+.template-home .js-swiper-banners-news{overflow-x:auto!important;overflow-y:hidden!important;-webkit-overflow-scrolling:touch;scrollbar-width:none;touch-action:pan-x pan-y}
+.template-home .js-swiper-banners-news::-webkit-scrollbar{display:none}
