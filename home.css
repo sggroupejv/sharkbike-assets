@@ -150,9 +150,12 @@ body.template-home .section-featured-home .js-item-product{display:flex!importan
 body.template-home .section-featured-home .js-item-product>.item{display:flex;flex-direction:column;flex:1 1 auto;width:100%}
 body.template-home .section-featured-home .item .js-product-container{display:flex;flex-direction:column;flex:1 1 auto}
 body.template-home .section-featured-home .item .item-description{display:flex;flex-direction:column;flex:1 1 auto}
-body.template-home .section-featured-home .item.item .item-description .item-link>.js-item-name.js-item-name{min-height:104px!important}
+body.template-home .section-featured-home .item.item .item-description .item-link>.js-item-name.js-item-name{min-height:92px!important}
 body.template-home .section-featured-home .item .item-description .item-link>.item-price-container{margin-top:auto;padding-top:8px}
 .template-home .js-swiper-banners-news .textbanner-text{justify-content:flex-start!important}
 .template-home .js-swiper-banners-news .textbanner-text::after{margin-top:auto!important;padding-top:14px}
 .template-home .js-swiper-banners-news .textbanner-text>*:last-child{margin-top:0!important}
 body.template-home .home-sections-container > section.js-section-banner-home[data-store="home-banner-news"][data-store][data-store] .js-textbanner .js-textbanner-image-container.textbanner-image{display:flex!important;flex-direction:column!important;flex:1 1 auto!important}
+body.template-home .section-featured-home .item .item-description .item-link>*{flex:0 0 auto!important}
+body.template-home .section-featured-home .item .item-description .item-link>.js-item-name{width:100%}
+body.template-home .section-featured-home .item .item-description .item-link>.js-nubesdk-slot:empty{display:none}
