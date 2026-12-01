@@ -141,3 +141,4 @@ body.template-home .js-textbanner.sb-vh-hide.sb-vh-hide{display:none!important;h
 .sb-vhero-b1{background:#008F85;border:1px solid #008F85;gap:12px;box-shadow:0 6px 20px rgba(0,143,133,.35)}
 .sb-vhero-b2{background:rgba(11,12,13,.55);border:1px solid rgba(255,255,255,.55)}
 }
+.template-home .sb-gone{display:none!important}

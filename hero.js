@@ -88,3 +88,18 @@
   window.addEventListener('load', run);
   setTimeout(run, 600);
 })();
+
+/* Shark - remove da home o banner "VIPCOO H3 · Depois da porteira." */
+(function () {
+  function run() {
+    if (!/template-home/.test(document.body.className)) return;
+    [].slice.call(document.querySelectorAll('.template-home .js-section-banner-home')).forEach(function (s) {
+      var hs = [].slice.call(s.querySelectorAll('h3')).map(function (h) { return h.textContent.trim(); }).filter(Boolean);
+      if (hs.length && hs.every(function (t) { return /Depois da porteira/i.test(t); })) s.classList.add('sb-gone');
+    });
+  }
+  run();
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run);
+  window.addEventListener('load', run);
+  setTimeout(run, 800);
+})();
