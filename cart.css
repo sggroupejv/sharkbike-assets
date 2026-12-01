@@ -18,11 +18,16 @@
 .modal-cart .js-cart-item-delete,.modal-cart .cart-item-delete{color:#6b716d!important;text-decoration:underline}
 .modal-cart input.form-control,.modal-cart .form-control{background:#f5f6f5!important;border:1px solid #e3e5e3!important;border-radius:12px!important;color:#0B0C0D!important}
 .modal-cart .form-control:focus{border-color:#008F85!important;box-shadow:0 0 0 3px rgba(0,143,133,.15)!important}
-.modal-cart .btn,.modal-cart input.btn,.modal-cart .btn-primary{background:#008F85!important;border:0!important;color:#fff!important;border-radius:12px!important;min-height:52px;font-weight:600;letter-spacing:0;opacity:1!important}
-.modal-cart .btn-primary:hover{background:#007F7A!important}
+.modal-cart input.btn-primary,.modal-cart .btn-primary:not(.btn-link){background:#008F85!important;border:0!important;color:#fff!important;border-radius:12px!important;min-height:52px;font-weight:600;letter-spacing:0;opacity:1!important}
+.modal-cart input.btn-primary:hover,.modal-cart .btn-primary:not(.btn-link):hover{background:#007F7A!important}
 .modal-cart .btn-secondary,.modal-cart .btn-default{background:#fff!important;color:#0B0C0D!important;border:1px solid #d9dcd9!important}
 .modal-cart .js-cart-total,.modal-cart .cart-total-price{color:#0B0C0D!important}
 .modal-cart .js-fullscreen-modal-close svg,.modal-cart .modal-header svg{color:#0B0C0D}
 /* pagina de carrinho (se existir) */
 .template-cart .btn-primary,.template-cart input.btn-primary{background:#008F85!important;color:#fff!important;border:0!important;border-radius:12px!important}
 .template-cart .form-control{border-radius:12px!important}
+
+.modal-cart .btn-link{background:transparent!important;border:0!important;color:#6b716d!important;min-height:0;text-decoration:underline!important;font-weight:400}
+.modal-cart .form-quantity .form-control{background:transparent!important;border:0!important;border-radius:0!important}
+.modal-cart .form-quantity-icon,.modal-cart .form-quantity-icon *{opacity:1!important;color:#0B0C0D!important;fill:#0B0C0D}
+.modal-cart a[href*="/produtos"],.modal-cart .js-cart-continue{color:#545954!important;text-decoration:underline}
