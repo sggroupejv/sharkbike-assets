@@ -32,3 +32,34 @@
     new MutationObserver(apply).observe(tb.parentElement || tb, { childList: true, subtree: true });
   }
 })();
+
+/* Shark Bike - cards: linha unica "tensao (V) · capacidade (Ah)" lida do cadastro de modelos (SB_MODELS), igual em todos os produtos. */
+(function () {
+  var d = document;
+  if (!/template-(home|category|search)/.test(d.body.className)) return;
+  function spec(m) {
+    var v = String(m.voltagem || '').replace(/\s*\(.*$/, '').trim();
+    var a = String(m.bateria || '').replace(/\s*\(.*$/, '').trim();
+    return [v, a].filter(Boolean).join(' · ');
+  }
+  function run() {
+    var M = window.SB_MODELS; if (!M) return false;
+    var map = {};
+    (Array.isArray(M) ? M : Object.keys(M).map(function (k) { return M[k]; })).forEach(function (m) { if (m && m.id) map[String(m.id)] = m; });
+    d.querySelectorAll('.js-item-name[data-store^="product-item-name-"]').forEach(function (n) {
+      var id = n.getAttribute('data-store').replace('product-item-name-', '');
+      var m = map[id]; if (!m) return;
+      var t = spec(m); if (!t) return;
+      var s = n.querySelector('.sb-spec');
+      if (!s) { s = d.createElement('span'); s.className = 'sb-spec'; n.appendChild(s); }
+      if (s.textContent !== t) s.textContent = t;
+    });
+    return true;
+  }
+  var tries = 0;
+  (function loop() { run(); if (++tries < 10) setTimeout(loop, 500); })();
+  d.addEventListener('DOMContentLoaded', run);
+  window.addEventListener('load', run);
+  var tb = d.querySelector('.js-product-table, .js-products-best-seller-grid');
+  if (tb && window.MutationObserver) new MutationObserver(function () { run(); }).observe(tb.parentElement || tb, { childList: true, subtree: true });
+})();
