@@ -18,7 +18,7 @@
 /* Shark - faixa de categorias da home: Off-road / Scooter / E-bike (fotos novas) + escala de teste (?sbcat=100|90|80) */
 (function () {
   var B = 'https://sggroupejv.github.io/sharkbike-assets/brand/cat/';
-  var CATS = [{ t: 'Off-road', i: 'offroad.jpg' }, { t: 'Scooter', i: 'scooter.jpg' }, { t: 'E-bike', i: 'ebike.jpg' }];
+  var CATS = [{ t: 'Off-road', i: 'offroad.jpg', u: '/motos-eletricas/' }, { t: 'Scooter', i: 'scooter.jpg', u: '/scooters-eletricas/' }, { t: 'E-bike', i: 'ebike.jpg', u: '/e-bikes/' }];
   function run() {
     var secs = [].slice.call(document.querySelectorAll('.template-home .js-section-banner-home'));
     var sec = null;
@@ -36,6 +36,11 @@
     cards.slice(0, 3).forEach(function (b, k) {
       var c = CATS[k], h = b.querySelector('.js-textbanner-text h3'), im = b.querySelector('img');
       h.textContent = c.t;
+      var tb = b.querySelector('.js-textbanner');
+      if (tb && !b.querySelector('a[href]')) {
+        var a = document.createElement('a'); a.href = c.u; a.className = 'sb-cat-link'; a.setAttribute('aria-label', c.t);
+        tb.parentNode.insertBefore(a, tb); a.appendChild(tb);
+      }
       if (im) {
         im.removeAttribute('data-srcset'); im.removeAttribute('srcset'); im.removeAttribute('data-sizes');
         im.className = (im.className || '').replace(/\blazy\w*/g, '').trim();
