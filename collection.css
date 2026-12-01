@@ -56,3 +56,7 @@
 .template-category .modal-filters .h6,.template-search .modal-filters .h6{font-weight:500!important;font-size:14px!important;letter-spacing:0;text-transform:none}
 .template-category .modal-filters .form-control,.template-category .category-control-item select,.template-category .category-control-item .form-select{background:#fff!important;border:1px solid #bcc3bf!important;border-radius:8px!important}
 .template-category .modal-filters .item-colors-bullet,.template-category .modal-filters .filter-color{border-radius:50%!important}
+.template-category .filters-sidebar,.template-search .filters-sidebar{background:#fff}
+.template-category .filters-sidebar *,.template-search .filters-sidebar *{color:#151917!important;font-family:Geist,Arial,sans-serif!important}
+.template-category .filters-sidebar a,.template-search .filters-sidebar a{font-weight:300!important}
+.template-category .filters-sidebar select,.template-search .filters-sidebar select{background-color:#fff!important;border:1px solid #bcc3bf!important;border-radius:8px!important}
