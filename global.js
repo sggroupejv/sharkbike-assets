@@ -12,3 +12,28 @@
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', mv);
   window.addEventListener('load', mv);
 })();
+
+/* Shark - nova marca: favicon, icones e logos (rascunho) */
+(function () {
+  var B = 'https://sggroupejv.github.io/sharkbike-assets/brand/';
+  function ico() {
+    var h = document.head;
+    [].slice.call(h.querySelectorAll('link[rel*="icon"]')).forEach(function (l) { l.parentNode.removeChild(l); });
+    [['icon', 'image/png', B + 'favicon-32.png', '32x32'], ['icon', 'image/png', B + 'favicon-192.png', '192x192'], ['shortcut icon', 'image/x-icon', B + 'favicon.ico', ''], ['apple-touch-icon', '', B + 'apple-touch-icon.png', '180x180']].forEach(function (a) {
+      var l = document.createElement('link'); l.rel = a[0]; if (a[1]) l.type = a[1]; if (a[3]) l.setAttribute('sizes', a[3]); l.href = a[2]; h.appendChild(l);
+    });
+    var tc = h.querySelector('meta[name="theme-color"]');
+    if (!tc) { tc = document.createElement('meta'); tc.name = 'theme-color'; h.appendChild(tc); }
+    tc.content = '#0B0C0D';
+  }
+  function logos() {
+    [].slice.call(document.querySelectorAll('header img.logo-img, footer img.logo-img, .sb-ft-logo img')).forEach(function (i) {
+      if (i.getAttribute('data-sb') === '1') return;
+      i.setAttribute('data-sb', '1'); i.removeAttribute('srcset'); i.removeAttribute('width'); i.removeAttribute('height');
+      i.src = B + 'logo-horizontal-escuro.png'; i.alt = 'Shark Bike';
+    });
+  }
+  ico(); logos();
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', logos);
+  window.addEventListener('load', logos);
+})();

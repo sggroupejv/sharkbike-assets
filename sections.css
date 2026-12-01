@@ -73,3 +73,8 @@ body.sb-adtop header.js-head-main.head-main.header-with-adbar{padding-top:0!impo
 .sb-hero-btn-main{background:#fff!important;color:#0B0C0D!important}
 .sb-hero-btn-main:hover{background:#00A19C!important;color:#fff!important}
 }
+
+/* nova marca: logo horizontal (fundo escuro) no cabecalho e no rodape */
+header.js-head-main img.logo-img{content:url(https://sggroupejv.github.io/sharkbike-assets/brand/logo-horizontal-escuro.png);height:30px!important;width:auto!important;max-width:none!important;object-fit:contain}
+.sb-ft-logo img{content:url(https://sggroupejv.github.io/sharkbike-assets/brand/logo-horizontal-escuro.png);height:44px;width:auto!important;max-width:none!important}
+@media(min-width:768px){header.js-head-main img.logo-img{height:38px!important}}
