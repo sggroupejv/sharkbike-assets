@@ -73,3 +73,8 @@
 .template-category .item .item-colors,.template-search .item .item-colors{gap:8px;padding:3px!important}
 .template-category .item .item-colors-bullet,.template-search .item .item-colors-bullet{width:18px!important;height:18px!important;border:1px solid rgba(11,12,13,.25)!important}
 .template-category .item .item-colors-bullet:first-child,.template-search .item .item-colors-bullet:first-child{box-shadow:0 0 0 2px #fff,0 0 0 3px #151917!important}
+/* v3: preco novo + antigo riscado lado a lado */
+.template-category .item .item-description .item-link,.template-search .item .item-description .item-link{display:flex!important;flex-wrap:wrap;align-items:baseline;column-gap:8px}
+.template-category .item .item-description .item-link>*,.template-search .item .item-description .item-link>*{flex:0 0 100%}
+.template-category .item .item-description .item-link>.item-price-container,.template-search .item .item-description .item-link>.item-price-container{flex:0 0 auto;width:auto}
+.template-category .item .item-description .item-link>.js-compare-price-display,.template-search .item .item-description .item-link>.js-compare-price-display{flex:0 0 auto;margin:0 0 16px;font-size:12px}
