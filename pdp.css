@@ -10,3 +10,10 @@
 .sbp .sb-pdp-benefits{gap:8px!important;align-items:start}
 .sbp .sb-pdp-benefits>div{text-align:center;line-height:1.25}
 .sbp .sb-pdp-benefits strong{font-size:12px!important;white-space:normal}
+/* ===== topo do produto: sem trilha de categorias, avaliacoes em preto ===== */
+.sbp .breadcrumbs{display:none!important}
+.sbp .sb-pdp-rev{display:inline-flex;align-items:center;gap:10px;margin:4px 0 10px;color:#0B0C0D!important;font:400 15px/1 Geist,Arial,sans-serif;text-decoration:none!important}
+.sbp .sb-pdp-stars{display:inline-flex;gap:2px;color:#0B0C0D}
+.sbp .sb-pdp-rev:hover span:last-child{text-decoration:underline}
+.sbp .sb-pdp-benefits svg{width:28px;height:28px;stroke-width:0}
+.sbp .sb-pdp-benefits{gap:6px!important}
