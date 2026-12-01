@@ -27,3 +27,9 @@ footer.sb-ft-on .footer-legal .container{border-top-color:#333836}
 #shark-avaliacoes .sb-review-navigation{margin-top:14px!important}
 }
 @media (max-width:767px){#shark-avaliacoes .sb-review-row{align-items:start!important}}
+/* ===== Barra de anuncios: mais alta e legivel ===== */
+.js-adbar.section-adbar{background:#008F85!important;min-height:44px;display:flex;align-items:center}
+.js-adbar .js-swiper-adbar,.js-adbar .adbar-text-container{min-height:44px;align-items:center!important}
+.js-adbar .adbar-message{display:flex!important;align-items:center;justify-content:center;min-height:44px}
+.js-adbar,.js-adbar a,.js-adbar .adbar-message{color:#fff!important;font-family:Geist,Arial,sans-serif!important;font-size:14px!important;font-weight:600!important;letter-spacing:.01em;text-decoration:none}
+@media (min-width:768px){.js-adbar.section-adbar,.js-adbar .adbar-message{min-height:48px}.js-adbar,.js-adbar a,.js-adbar .adbar-message{font-size:15px!important}}
