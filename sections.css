@@ -33,3 +33,4 @@ footer.sb-ft-on .footer-legal .container{border-top-color:#333836}
 .js-adbar .adbar-message{display:flex!important;align-items:center;justify-content:center;min-height:44px}
 .js-adbar,.js-adbar a,.js-adbar .adbar-message{color:#fff!important;font-family:"Big Shoulders Display","Geist",Arial,sans-serif!important;font-size:18px!important;font-weight:800!important;letter-spacing:.08em;text-transform:uppercase;text-decoration:none}
 @media (min-width:768px){.js-adbar.section-adbar,.js-adbar .adbar-message{min-height:48px}.js-adbar,.js-adbar a,.js-adbar .adbar-message{font-size:20px!important}}
+body.sb-adtop header.js-head-main{margin-bottom:0!important}

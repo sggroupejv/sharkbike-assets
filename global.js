@@ -6,6 +6,7 @@
     if (!a || !h || a.parentNode !== h.parentNode) return;
     if (a.compareDocumentPosition(h) & 4) return;
     h.parentNode.insertBefore(a, h);
+    document.body.classList.add('sb-adtop');
   }
   mv();
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', mv);
