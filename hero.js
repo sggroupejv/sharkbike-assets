@@ -52,3 +52,37 @@
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run);
   window.addEventListener('load', run);
 })();
+
+/* Shark - banner de video no topo da home (so celular; no desktop segue o banner atual) */
+(function () {
+  var A = 'https://sggroupejv.github.io/sharkbike-assets/video/';
+  function run() {
+    var d = document;
+    if (!/template-home/.test(d.body.className) || d.querySelector('.sb-vhero')) return;
+    var mod = d.querySelector('.js-home-module');
+    var hit = mod ? [].slice.call(mod.querySelectorAll('.js-textbanner .textbanner-text')).filter(function (e) { return /caminho\s+é\s+seu/i.test(e.textContent); })[0] : null;
+    if (!hit) return;
+    var old = hit.closest('.js-banner-container') || hit.closest('.js-textbanner');
+    if (!old || !old.parentNode) return;
+    if (!d.getElementById('sb-anton')) { var l = d.createElement('link'); l.id = 'sb-anton'; l.rel = 'stylesheet'; l.href = 'https://fonts.googleapis.com/css2?family=Anton&display=swap'; d.head.appendChild(l); }
+    var wa = function (t) { return 'https://wa.me/5511939184023?text=' + encodeURIComponent(t); };
+    var s = d.createElement('section');
+    s.className = 'sb-vhero';
+    s.setAttribute('aria-label', 'Shark Bike');
+    s.innerHTML = '<video class="sb-vhero-v" autoplay muted loop playsinline preload="auto" poster="' + A + 'hero-poster.jpg" aria-hidden="true"><source src="' + A + 'hero-mobile.mp4" type="video/mp4"></video>' +
+      '<div class="sb-vhero-shade"></div>' +
+      '<div class="sb-vhero-in"><p class="sb-vhero-k">Mobilidade 100% elétrica</p>' +
+      '<h2 class="sb-vhero-h">O futuro é<span>elétrico.</span></h2>' +
+      '<p class="sb-vhero-p">A Shark Bike trabalha com a linha completa, com garantia de 12 meses, peças de reposição à pronta entrega e suporte técnico em português.</p>' +
+      '<div class="sb-vhero-b"><a class="sb-vhero-b1" href="' + wa('Olá, Shark Bike! Quero agendar um test ride.') + '" target="_blank" rel="noopener">Agendar test ride</a>' +
+      '<a class="sb-vhero-b2" href="' + wa('Olá, Shark Bike! Gostaria de falar com a equipe.') + '" target="_blank" rel="noopener">Fale com a gente</a></div></div>';
+    old.classList.add('sb-vh-old');
+    old.parentNode.insertBefore(s, old);
+    var v = s.querySelector('video');
+    try { if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) { v.removeAttribute('autoplay'); v.pause(); } else { var p = v.play(); if (p && p.catch) p.catch(function () {}); } } catch (e) {}
+  }
+  run();
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run);
+  window.addEventListener('load', run);
+  setTimeout(run, 600);
+})();

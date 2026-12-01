@@ -121,3 +121,21 @@
 .template-home .sb-cat-80{padding-top:38px;padding-bottom:38px}
 }
 .template-home .sb-cat-link{display:block;color:inherit;text-decoration:none}
+
+/* banner de video (mobile) */
+.sb-vhero{display:none}
+@media (max-width:767px){
+.sb-vhero{display:block;position:relative;width:100%;height:min(86vh,160vw);height:min(86svh,160vw);min-height:460px;overflow:hidden;background:#0b0c0d;color:#fff}
+.sb-vh-old{display:none!important}
+.sb-vhero-v{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.sb-vhero-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,12,13,0) 38%,rgba(11,12,13,.72) 68%,#0b0c0d 100%)}
+.sb-vhero-in{position:absolute;left:0;right:0;bottom:0;padding:0 22px 26px}
+.sb-vhero-k{margin:0 0 10px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#22d3c5;font-weight:500}
+.sb-vhero-h{margin:0 0 14px;font-family:"Anton","Oswald","Bebas Neue",Impact,"Arial Narrow",sans-serif;font-weight:400;font-size:clamp(46px,15vw,64px);line-height:.98;text-transform:uppercase;color:#fff;letter-spacing:.005em}
+.sb-vhero-h span{display:block;color:#22d3c5}
+.sb-vhero-p{margin:0 0 18px;font-size:14.5px;line-height:1.5;color:rgba(255,255,255,.82);max-width:34em}
+.sb-vhero-b{display:flex;gap:10px;flex-wrap:wrap}
+.sb-vhero-b a{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 20px;border-radius:12px;font-size:15px;font-weight:600;text-decoration:none;color:#fff}
+.sb-vhero-b1{background:#008F85;border:1px solid #008F85}
+.sb-vhero-b2{background:rgba(11,12,13,.55);border:1px solid rgba(255,255,255,.55)}
+}
