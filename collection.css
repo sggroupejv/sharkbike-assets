@@ -60,3 +60,16 @@
 .template-category .filters-sidebar *,.template-search .filters-sidebar *{color:#151917!important;font-family:Geist,Arial,sans-serif!important}
 .template-category .filters-sidebar a,.template-search .filters-sidebar a{font-weight:300!important}
 .template-category .filters-sidebar select,.template-search .filters-sidebar select{background-color:#fff!important;border:1px solid #bcc3bf!important;border-radius:8px!important}
+
+/* v2: preco em linha, sem frete gratis, pilula de desconto, bolinhas redondas */
+.template-category .item .js-shipping-label-private,.template-search .item .js-shipping-label-private{display:none!important}
+.template-category .item .item-price-container .labels,.template-search .item .item-price-container .labels{display:none!important}
+.template-category .item .item-price-container,.template-search .item .item-price-container{flex-wrap:wrap;align-items:baseline;gap:0 8px}
+.template-category .item .item-price-container>div,.template-search .item .item-price-container>div{flex:0 0 auto}
+.template-category .item .labels-absolute .sb-disc,.template-search .item .labels-absolute .sb-disc{display:inline-block}
+/* bolinha unica (produto com 1 cor) e lista de cores */
+.template-category .item [class*="js-color-variant-available"]::before,.template-search .item [class*="js-color-variant-available"]::before{width:18px!important;height:18px!important;border-radius:50%!important;border:1px solid rgba(11,12,13,.25)!important;box-shadow:0 0 0 2px #fff,0 0 0 3px #151917}
+.template-category .item [class*="js-color-variant-available"],.template-search .item [class*="js-color-variant-available"]{width:auto!important;height:auto!important;margin:2px 0 8px 3px}
+.template-category .item .item-colors,.template-search .item .item-colors{gap:8px;padding:3px!important}
+.template-category .item .item-colors-bullet,.template-search .item .item-colors-bullet{width:18px!important;height:18px!important;border:1px solid rgba(11,12,13,.25)!important}
+.template-category .item .item-colors-bullet:first-child,.template-search .item .item-colors-bullet:first-child{box-shadow:0 0 0 2px #fff,0 0 0 3px #151917!important}
