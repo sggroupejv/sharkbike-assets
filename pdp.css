@@ -17,3 +17,14 @@
 .sbp .sb-pdp-rev:hover span:last-child{text-decoration:underline}
 .sbp .sb-pdp-benefits svg{width:28px;height:28px;stroke-width:0}
 .sbp .sb-pdp-benefits{gap:6px!important}
+
+/* Performance em detalhes */
+.sb-det{padding:48px 0 24px;font-family:Geist,Arial,sans-serif;text-align:center}
+.sb-det h2{font-size:clamp(28px,6vw,40px);font-weight:300;letter-spacing:-.02em;color:#0B0C0D;margin:0 0 32px}
+.sb-det-grid{list-style:none;margin:0 auto;padding:0;max-width:1000px;display:grid;grid-template-columns:repeat(2,1fr);gap:36px 16px}
+.sb-det-grid li{display:flex;flex-direction:column;align-items:center;gap:8px;background:none;border:0;padding:0}
+.sb-det-grid svg{color:#008F85;margin-bottom:4px}
+.sb-det-grid strong{font-size:clamp(24px,6.5vw,34px);font-weight:500;line-height:1.1;letter-spacing:-.01em;color:#0B0C0D}
+.sb-det-grid span{font-size:14px;color:#6b716d}
+.sb-det-note{margin:32px 0 0;font-size:13px;color:#6b716d}
+@media(min-width:768px){.sb-det{padding:72px 0 32px}.sb-det-grid{grid-template-columns:repeat(3,1fr);gap:48px 24px}.sb-det-grid strong{font-size:34px}}
