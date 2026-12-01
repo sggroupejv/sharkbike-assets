@@ -58,7 +58,8 @@
   var A = 'https://sggroupejv.github.io/sharkbike-assets/video/';
   function run() {
     var d = document;
-    if (!/template-home/.test(d.body.className) || d.querySelector('.sb-vhero')) return;
+    if (!/template-home/.test(d.body.className)) return;
+    if (d.querySelector('.sb-vhero')) { [].slice.call(d.querySelectorAll('.js-textbanner .textbanner-text')).forEach(function (e) { if (/caminho\s+é\s+seu/i.test(e.textContent)) { var tbn = e.closest('.js-textbanner'); if (tbn) tbn.classList.add('sb-vh-hide'); } }); return; }
     var mod = d.querySelector('.js-home-module');
     var hit = mod ? [].slice.call(mod.querySelectorAll('.js-textbanner .textbanner-text')).filter(function (e) { return /caminho\s+é\s+seu/i.test(e.textContent); })[0] : null;
     if (!hit) return;
