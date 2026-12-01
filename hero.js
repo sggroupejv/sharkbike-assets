@@ -31,7 +31,7 @@
     sec.setAttribute('data-sbcat', '1');
     sec.classList.add('sb-cat');
     var m = (location.search.match(/[?&]sbcat=(\d+)/) || [])[1];
-    sec.classList.add('sb-cat-' + (m === '100' || m === '80' ? m : '90'));
+    sec.classList.add('sb-cat-' + (m === '100' || m === '90' ? m : '80'));
     var cards = [].slice.call(sec.querySelectorAll('.js-banner')).filter(function (b) { return b.querySelector('.js-textbanner-text h3'); });
     cards.slice(0, 3).forEach(function (b, k) {
       var c = CATS[k], h = b.querySelector('.js-textbanner-text h3'), im = b.querySelector('img');
