@@ -31,3 +31,5 @@
 .modal-cart .form-quantity .form-control{background:transparent!important;border:0!important;border-radius:0!important}
 .modal-cart .form-quantity-icon,.modal-cart .form-quantity-icon *{opacity:1!important;color:#0B0C0D!important;fill:#0B0C0D}
 .modal-cart a[href*="/produtos"],.modal-cart .js-cart-continue{color:#545954!important;text-decoration:underline}
+.modal-cart .cart-item a,.modal-cart .cart-item-name{text-decoration:none!important;color:#0B0C0D!important}
+.modal-cart .js-shipping-calculator-head svg,.modal-cart .js-shipping-calculator-head *{opacity:1!important;color:#0B0C0D!important}
