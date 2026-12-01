@@ -26,3 +26,4 @@ footer.sb-ft-on .footer-legal .container{border-top-color:#333836}
 #shark-avaliacoes blockquote{margin:12px 0 18px!important;font-size:16px!important}
 #shark-avaliacoes .sb-review-navigation{margin-top:14px!important}
 }
+@media (max-width:767px){#shark-avaliacoes .sb-review-row{align-items:start!important}}
