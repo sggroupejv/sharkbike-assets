@@ -2,7 +2,8 @@
 (function init(n) {
   var d = document;
   if (!/template-home/.test(d.body.className)) return;
-  var list = d.querySelectorAll('.js-home-module:first-of-type .js-textbanner .textbanner-text');
+  var mod = d.querySelector('.js-home-module');
+  var list = mod ? mod.querySelectorAll('.js-textbanner .textbanner-text') : [];
   if (!list.length) { if ((n || 0) < 30) setTimeout(function () { init((n || 0) + 1); }, 250); return; }
   Array.prototype.forEach.call(list, function (m) {
     if (m.querySelector('.sb-hero-cta')) return;
