@@ -48,3 +48,11 @@
 /* cores: bolinhas */
 .template-category .item .item-colors,.template-search .item .item-colors{gap:6px;margin:0 0 8px!important;padding:0!important}
 .template-category .item .item-colors-bullet,.template-search .item .item-colors-bullet{width:16px!important;height:16px!important;border-radius:50%!important;border:1px solid #d5d9d6!important;margin:0!important;box-shadow:none!important}
+
+/* filtros e ordenacao (lateral no desktop, painel no mobile) */
+.template-category .modal-filters,.template-category .modal-filters .modal-body,.template-category .js-modal.modal-docked-md,.template-search .modal-filters{background:#fff!important}
+.template-category .modal-filters *,.template-search .modal-filters *{color:#151917!important;font-family:Geist,Arial,sans-serif!important}
+.template-category .modal-filters a,.template-search .modal-filters a{font-weight:300}
+.template-category .modal-filters .h6,.template-search .modal-filters .h6{font-weight:500!important;font-size:14px!important;letter-spacing:0;text-transform:none}
+.template-category .modal-filters .form-control,.template-category .category-control-item select,.template-category .category-control-item .form-select{background:#fff!important;border:1px solid #bcc3bf!important;border-radius:8px!important}
+.template-category .modal-filters .item-colors-bullet,.template-category .modal-filters .filter-color{border-radius:50%!important}
