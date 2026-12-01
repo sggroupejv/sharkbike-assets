@@ -102,3 +102,21 @@
 #shark-comparador .sbc-model .sbc-link{width:100%;margin:0}
 #shark-comparador .sbc-photo{margin:20px 0 18px!important}
 }
+
+/* faixa de categorias (escala de teste) */
+.template-home .sb-cat .js-banner-row{margin-left:auto;margin-right:auto}
+.template-home .sb-cat .js-textbanner-image-container img{opacity:1!important;transition:none}
+@media(min-width:768px){
+.template-home .sb-cat-100 .js-banner-row{max-width:100%}
+.template-home .sb-cat-90 .js-banner-row{max-width:90%}
+.template-home .sb-cat-80 .js-banner-row{max-width:80%}
+.template-home .sb-cat-90{padding-top:43px;padding-bottom:43px}
+.template-home .sb-cat-80{padding-top:38px;padding-bottom:38px}
+}
+@media(max-width:767px){
+.template-home .sb-cat-100 .js-banner-row{grid-auto-columns:78%}
+.template-home .sb-cat-90 .js-banner-row{grid-auto-columns:70%}
+.template-home .sb-cat-80 .js-banner-row{grid-auto-columns:62%}
+.template-home .sb-cat-90{padding-top:43px;padding-bottom:43px}
+.template-home .sb-cat-80{padding-top:38px;padding-bottom:38px}
+}

@@ -14,3 +14,36 @@
     m.appendChild(w);
   });
 })();
+
+/* Shark - faixa de categorias da home: Off-road / Scooter / E-bike (fotos novas) + escala de teste (?sbcat=100|90|80) */
+(function () {
+  var B = 'https://sggroupejv.github.io/sharkbike-assets/brand/cat/';
+  var CATS = [{ t: 'Off-road', i: 'offroad.jpg' }, { t: 'Scooter', i: 'scooter.jpg' }, { t: 'E-bike', i: 'ebike.jpg' }];
+  function run() {
+    var secs = [].slice.call(document.querySelectorAll('.template-home .js-section-banner-home'));
+    var sec = null;
+    secs.forEach(function (s) {
+      if (sec) return;
+      var tx = [].slice.call(s.querySelectorAll('.js-textbanner-text h3')).map(function (h) { return h.textContent.trim(); });
+      if (tx.some(function (x) { return /^(GT73 Pro|GT54 Pro|VIPCOO G3|Off-road|Scooter|E-bike)$/i.test(x); })) sec = s;
+    });
+    if (!sec || sec.getAttribute('data-sbcat')) return;
+    sec.setAttribute('data-sbcat', '1');
+    sec.classList.add('sb-cat');
+    var m = (location.search.match(/[?&]sbcat=(\d+)/) || [])[1];
+    sec.classList.add('sb-cat-' + (m === '100' || m === '80' ? m : '90'));
+    var cards = [].slice.call(sec.querySelectorAll('.js-banner')).filter(function (b) { return b.querySelector('.js-textbanner-text h3'); });
+    cards.slice(0, 3).forEach(function (b, k) {
+      var c = CATS[k], h = b.querySelector('.js-textbanner-text h3'), im = b.querySelector('img');
+      h.textContent = c.t;
+      if (im) {
+        im.removeAttribute('data-srcset'); im.removeAttribute('srcset'); im.removeAttribute('data-sizes');
+        im.className = (im.className || '').replace(/\blazy\w*/g, '').trim();
+        im.src = B + c.i; im.alt = c.t; im.width = 1000; im.height = 750; im.style.opacity = '1';
+      }
+    });
+  }
+  run();
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run);
+  window.addEventListener('load', run);
+})();
