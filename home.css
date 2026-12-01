@@ -48,3 +48,7 @@
 .template-home .section-featured-home .item .item-description .item-link>.js-item-name{order:1}
 .template-home .section-featured-home .item .item-description .item-link>[class*="js-color-variant-available"]{order:2;margin-left:0!important}
 .template-home .section-featured-home .item .item-description .item-link>.item-price-container{order:3}
+/* comparador: mesma linguagem dos cards */
+#shark-comparador .sbc-photo{border-radius:14px;background:#f4f4f2}
+#shark-comparador .sbc-link{border-radius:999px!important;border-color:#151917!important;font-weight:500}
+#shark-comparador .sbc-link:hover{background:#151917;color:#fff}
