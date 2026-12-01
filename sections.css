@@ -35,3 +35,13 @@ footer.sb-ft-on .footer-legal .container{border-top-color:#333836}
 @media (min-width:768px){.js-adbar.section-adbar,.js-adbar .adbar-message{min-height:48px}.js-adbar,.js-adbar a,.js-adbar .adbar-message{font-size:20px!important}}
 body.sb-adtop header.js-head-main{margin-bottom:0!important}
 body.sb-adtop header.js-head-main.head-main.header-with-adbar{padding-top:0!important;margin-bottom:0!important}
+/* depoimentos mais visuais */
+#shark-avaliacoes .sb-review-stars{color:#00A19C!important;letter-spacing:3px;font-size:18px}
+#shark-avaliacoes .sb-review-author{font-size:15px;font-weight:600}
+#shark-avaliacoes .sb-review-product-img img{width:64px!important;height:64px!important;border-radius:10px;object-fit:cover}
+#shark-avaliacoes .sb-review-product-name{font-weight:600}
+@media (max-width:767px){
+#shark-avaliacoes .sb-review-row{transition:height .25s ease;align-items:start!important}
+#shark-avaliacoes blockquote{font-size:17px!important;line-height:1.5!important}
+#shark-avaliacoes .sb-review-navigation{margin-top:16px!important}
+}
