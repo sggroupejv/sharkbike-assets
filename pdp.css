@@ -7,3 +7,6 @@
 .sbp .js-calculate-shipping{background:#008F85!important;color:#fff!important;border-color:#008F85!important;font-weight:600;border-radius:8px}
 .sbp .js-calculate-shipping:hover{background:#007F7A!important}
 .sbp .social-share{display:none!important}
+.sbp .sb-pdp-benefits{gap:8px!important;align-items:start}
+.sbp .sb-pdp-benefits>div{text-align:center;line-height:1.25}
+.sbp .sb-pdp-benefits strong{font-size:12px!important;white-space:normal}
