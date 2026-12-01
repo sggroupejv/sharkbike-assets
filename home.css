@@ -104,7 +104,7 @@
 }
 
 /* faixa de categorias (escala de teste) */
-.template-home .sb-cat .js-banner-row{margin-left:auto;margin-right:auto}
+.template-home .sb-cat .js-banner-row{margin-left:auto!important;margin-right:auto!important}
 .template-home .sb-cat .js-textbanner-image-container img{opacity:1!important;transition:none}
 @media(min-width:768px){
 .template-home .sb-cat-100 .js-banner-row{max-width:100%}
