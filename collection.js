@@ -63,3 +63,26 @@
   var tb = d.querySelector('.js-product-table, .js-products-best-seller-grid');
   if (tb && window.MutationObserver) new MutationObserver(function () { run(); }).observe(tb.parentElement || tb, { childList: true, subtree: true });
 })();
+
+/* Shark Bike - comparador: valores simples (sem parenteses e sem complementos). Ex.: "30 Ah", "ate 100 km". */
+(function () {
+  var d = document;
+  if (!/template-home/.test(d.body.className)) return;
+  function clean(root) {
+    var w = d.createTreeWalker(root, NodeFilter.SHOW_TEXT), n, list = [];
+    while ((n = w.nextNode())) list.push(n);
+    list.forEach(function (t) {
+      var s = t.nodeValue, o = s;
+      s = s.replace(/\s*\([^)]*\)/g, '').replace(/\s+com\s+as\s+duas\s+baterias(\s+carregadas)?/i, '');
+      if (s !== o && s.trim()) t.nodeValue = s;
+    });
+  }
+  function run() { var c = d.getElementById('shark-comparador'); if (c) clean(c.querySelector('.sbc-specs') || c); }
+  var tries = 0;
+  (function loop() { run(); if (++tries < 12) setTimeout(loop, 500); })();
+  var c0 = d.getElementById('shark-comparador');
+  if (c0 && window.MutationObserver) {
+    var busy = false;
+    new MutationObserver(function () { if (busy) return; busy = true; setTimeout(function () { run(); busy = false; }, 50); }).observe(c0, { childList: true, subtree: true, characterData: true });
+  }
+})();
