@@ -78,7 +78,7 @@
       '<a class="sb-vhero-b2" href="' + wa('Olá, Shark Bike! Gostaria de falar com a equipe.') + '" target="_blank" rel="noopener">Fale com a gente</a></div></div>';
     var sec = hit.closest('.section-home') || old;
     old.classList.add('sb-vh-old');
-    [].slice.call(mod.querySelectorAll('.js-textbanner .textbanner-text')).forEach(function (e) { if (/caminho\s+é\s+seu/i.test(e.textContent)) { var tbn = e.closest('.js-textbanner'); if (tbn) tbn.classList.add('sb-vh-hide'); } });
+    [].slice.call(d.querySelectorAll('.js-textbanner .textbanner-text')).forEach(function (e) { if (/caminho\s+é\s+seu/i.test(e.textContent)) { var tbn = e.closest('.js-textbanner'); if (tbn) tbn.classList.add('sb-vh-hide'); } });
     sec.parentNode.insertBefore(s, sec);
     var v = s.querySelector('video');
     try { if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) { v.removeAttribute('autoplay'); v.pause(); } else { var p = v.play(); if (p && p.catch) p.catch(function () {}); } } catch (e) {}
