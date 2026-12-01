@@ -53,3 +53,7 @@ body.sb-adtop header.js-head-main.head-main.header-with-adbar{padding-top:0!impo
 .sb-hero-btn-alt{background:rgba(11,12,13,.35);color:#fff!important;border:1px solid #fff;backdrop-filter:blur(4px)}
 .sb-hero-btn-alt:hover{background:#fff;color:#0B0C0D!important}
 @media (max-width:767px){.sb-hero-cta{gap:8px}.sb-hero-btn{min-height:44px;padding:0 16px;font-size:14px}}
+@media (max-width:767px){
+.sb-hero-cta{flex-direction:column;align-items:flex-start;gap:8px;margin-top:14px;max-width:46%}
+.sb-hero-btn{min-height:40px;padding:0 16px;font-size:13px;white-space:normal;text-align:center;line-height:1.15}
+}
