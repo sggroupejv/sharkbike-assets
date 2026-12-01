@@ -68,3 +68,10 @@
 .template-home .js-swiper-banners-news .textbanner-text{display:flex;flex-direction:column;gap:6px;justify-content:flex-start!important;position:static!important;padding:0!important}
 .template-home .js-swiper-banners-news .textbanner-text>*{margin:0!important}
 }
+@media (max-width:767px){
+.template-home .js-section-banner-home:has(.js-swiper-banners-news){padding-top:20px!important;padding-bottom:20px!important}
+.template-home .js-swiper-banners-news .swiper-slide{flex-basis:62vw!important;width:62vw!important}
+.template-home .js-swiper-banners-news .textbanner-link{padding:16px 14px 14px}
+.template-home .js-swiper-banners-news h3{font-size:17px!important;line-height:1.2!important}
+.template-home .js-swiper-banners-news .textbanner-text{font-size:13px}
+}
