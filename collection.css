@@ -1,0 +1,47 @@
+/* Shark Bike - listagem de produtos (categorias e busca). Escopo: template-category e template-search. */
+.template-category,.template-search{background:#fff!important;color:#151917!important}
+.template-category #main,.template-search #main{background:#fff}
+.template-category .page-header,.template-search .page-header{background:#fff;padding-top:28px;padding-bottom:8px}
+.template-category .page-header *,.template-search .page-header *{color:#151917!important;font-family:Geist,Arial,sans-serif!important}
+.template-category .page-header h1,.template-search .page-header h1{font-size:30px!important;font-weight:300!important;letter-spacing:-.025em;text-transform:none!important;line-height:1.1}
+.template-category .breadcrumbs,.template-category .breadcrumbs *{font-size:12px!important;font-weight:300!important;color:#6b716d!important}
+
+/* barra Ordenar / Filtrar */
+.template-category .js-category-controls,.template-search .js-category-controls{background:#fff!important;border-top:1px solid #e3e5e3;border-bottom:1px solid #e3e5e3}
+.template-category .js-category-controls *,.template-search .js-category-controls *{color:#151917!important;font-family:Geist,Arial,sans-serif!important;font-weight:400}
+.template-category .js-category-controls .col+.col,.template-search .js-category-controls .col+.col{border-left:1px solid #e3e5e3}
+.template-category .js-category-controls svg,.template-search .js-category-controls svg{fill:#151917!important;stroke:#151917!important}
+
+/* grade */
+.template-category .js-product-table,.template-search .js-product-table{margin-left:-8px;margin-right:-8px;row-gap:30px}
+.template-category .item-product,.template-search .item-product{padding-left:8px;padding-right:8px;margin-bottom:0}
+@media (min-width:768px){
+.template-category .js-product-table,.template-search .js-product-table{margin-left:-12px;margin-right:-12px;row-gap:48px}
+.template-category .item-product,.template-search .item-product{padding-left:12px;padding-right:12px}
+}
+
+/* cartao */
+.template-category .item,.template-search .item{position:relative;container-type:inline-size;background:transparent;border:0;box-shadow:none}
+.template-category .item .js-item-image-padding,.template-search .item .js-item-image-padding{border-radius:14px;overflow:hidden;background:#f4f4f2}
+.template-category .item .item-description,.template-search .item .item-description{padding:14px 2px 0;background:transparent!important}
+.template-category .item .js-item-name,.template-search .item .js-item-name{margin:0 0 6px!important;font-size:14px!important;line-height:1.3;font-weight:400!important;letter-spacing:-.005em;color:#151917!important;opacity:1!important;font-family:Geist,Arial,sans-serif!important}
+.template-category .item .item-price-container,.template-search .item .item-price-container{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 8px;margin:0 0 4px!important}
+.template-category .item .item-price-container>div,.template-search .item .item-price-container>div{margin:0!important;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.template-category .item .item-price,.template-search .item .item-price{font-size:15px!important;font-weight:400!important;color:#151917!important}
+.template-category .item .price-compare,.template-search .item .price-compare{font-size:13px!important;font-weight:300!important;color:#6b716d!important;text-decoration:line-through;margin:0!important}
+.template-category .item .item-price-container .labels,.template-search .item .item-price-container .labels{margin:0}
+.template-category .item .item-price-container .label,.template-search .item .item-price-container .label{background:transparent!important;border:0!important;padding:0!important;color:#007F7A!important;font-size:12px!important;font-weight:500!important}
+.template-category .item .item-price-container .label *,.template-search .item .item-price-container .label *{color:#007F7A!important}
+
+/* etiquetas sobre a foto: pilula escura */
+.template-category .item .labels-absolute,.template-search .item .labels-absolute{top:10px;left:10px;right:auto;bottom:auto}
+.template-category .item .labels-absolute .label,.template-search .item .labels-absolute .label{writing-mode:horizontal-tb!important;transform:none!important;width:auto!important;height:auto!important;padding:5px 10px!important;border-radius:999px!important;background:#0B0C0D!important;color:#fff!important;font-size:11px!important;font-weight:500!important;letter-spacing:.01em;line-height:1.2;text-transform:none;box-shadow:none}
+.template-category .item .labels-absolute .label *,.template-search .item .labels-absolute .label *{color:#fff!important}
+
+/* botao Comprar vira cesta redonda sobre a foto (abre o mesmo quickshop nativo) */
+.template-category .item .item-actions,.template-search .item .item-actions{position:absolute;right:10px;top:calc(100cqw - 52px);display:block;margin:0;z-index:2}
+.template-category .item .item-actions .btn,.template-search .item .item-actions .btn{display:block;width:40px;height:40px;min-width:0;padding:0!important;border-radius:50%!important;border:1px solid #e3e5e3!important;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 24 24' fill='none' stroke='%23151917' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='8' cy='21' r='1'/%3E%3Ccircle cx='19' cy='21' r='1'/%3E%3Cpath d='M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12'/%3E%3C/svg%3E") center/20px no-repeat!important;box-shadow:0 1px 3px rgba(11,12,13,.12)!important;font-size:0!important;line-height:0;overflow:hidden}
+.template-category .item .item-actions .btn *,.template-search .item .item-actions .btn *{font-size:0!important;color:transparent!important}
+
+/* cores: bolinhas */
+.template-category .item .js-color-variants-container a,.template-category .item .item-colors a,.template-search .item .item-colors a{border-radius:50%!important}
