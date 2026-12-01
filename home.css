@@ -159,3 +159,4 @@ body.template-home .home-sections-container > section.js-section-banner-home[dat
 body.template-home .section-featured-home .item .item-description .item-link>*{flex:0 0 auto!important}
 body.template-home .section-featured-home .item .item-description .item-link>.js-item-name{width:100%}
 body.template-home .section-featured-home .item .item-description .item-link>.js-nubesdk-slot:empty{display:none}
+@media (max-width:767px){.sb-vhero-play{position:absolute;top:42%;left:50%;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;border:1px solid rgba(255,255,255,.55);background:rgba(11,12,13,.45);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);display:flex;align-items:center;justify-content:center;z-index:3;padding:0;cursor:pointer}}

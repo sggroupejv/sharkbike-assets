@@ -82,6 +82,22 @@
     sec.parentNode.insertBefore(s, sec);
     var v = s.querySelector('video');
     try { if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) { v.removeAttribute('autoplay'); v.pause(); } else { var p = v.play(); if (p && p.catch) p.catch(function () {}); } } catch (e) {}
+    /* Safari/iPhone: modo de pouca energia ou "reduzir movimento" bloqueiam o autoplay -> botao de play toca o video com um toque */
+    (function () {
+      var btn = null;
+      function mk() {
+        if (btn || !v.paused) return;
+        btn = d.createElement('button');
+        btn.type = 'button'; btn.className = 'sb-vhero-play'; btn.setAttribute('aria-label', 'Reproduzir video');
+        btn.innerHTML = '<svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M8 5v14l11-7z" fill="#fff"/></svg>';
+        btn.addEventListener('click', function (ev) { ev.preventDefault(); ev.stopPropagation(); v.muted = true; var q = v.play(); if (q && q.catch) q.catch(function () {}); });
+        s.appendChild(btn);
+      }
+      v.addEventListener('playing', function () { if (btn) { btn.remove(); btn = null; } });
+      v.addEventListener('pause', function () { setTimeout(mk, 200); });
+      setTimeout(mk, 1500); setTimeout(mk, 3500);
+      ['touchstart', 'scroll'].forEach(function (ev) { window.addEventListener(ev, function () { if (v.paused && !(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches)) { var q = v.play(); if (q && q.catch) q.catch(function () {}); } }, { passive: true, once: true }); });
+    })();
   }
   run();
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run);
