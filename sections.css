@@ -58,3 +58,13 @@ body.sb-adtop header.js-head-main.head-main.header-with-adbar{padding-top:0!impo
 .sb-hero-btn{min-height:40px;padding:0 16px;font-size:13px;white-space:normal;text-align:center;line-height:1.15}
 }
 @media (max-width:767px){.sb-hero-cta{max-width:none}.sb-hero-btn{white-space:nowrap;padding:0 14px;font-size:13px;min-height:38px}}
+/* ===== Botoes do banner (mobile): retangulares, verde Petronas + preto, seta ===== */
+@media (max-width:767px){
+.sb-hero-cta{flex-direction:column!important;align-items:flex-start!important;gap:10px!important;max-width:none!important;margin-top:18px!important}
+.sb-hero-btn{border-radius:4px!important;min-height:46px!important;padding:0 14px!important;font:600 14px/1 Geist,Arial,sans-serif!important;border:0!important;backdrop-filter:none!important;min-width:0!important;justify-content:space-between!important;gap:12px!important}
+.sb-hero-btn:after{content:"\2192";font-size:16px;font-weight:400}
+.sb-hero-btn-main{width:170px;background:#008F85!important;color:#fff!important}
+.sb-hero-btn-main:hover{background:#00A19C!important}
+.sb-hero-btn-alt{width:190px;background:#0B0C0D!important;color:#fff!important}
+.sb-hero-btn-alt:hover{background:#2a2d2c!important}
+}
