@@ -78,3 +78,7 @@
 .template-category .item .item-description .item-link>*,.template-search .item .item-description .item-link>*{flex:0 0 100%}
 .template-category .item .item-description .item-link>.item-price-container,.template-search .item .item-description .item-link>.item-price-container{flex:0 0 auto;width:auto}
 .template-category .item .item-description .item-link>.js-compare-price-display,.template-search .item .item-description .item-link>.js-compare-price-display{flex:0 0 auto;margin:0 0 16px;font-size:12px}
+.template-category .item .item-price-container .item-price,.template-search .item .item-price-container .item-price{font-size:14px}
+.template-category .item .item-description .item-link,.template-search .item .item-description .item-link{column-gap:6px}
+.template-category .item .item-description .item-link>.js-compare-price-display,.template-search .item .item-description .item-link>.js-compare-price-display{font-size:11px}
+.template-category .item .item-price-container .d-block,.template-search .item .item-price-container .d-block{margin-right:0!important}
