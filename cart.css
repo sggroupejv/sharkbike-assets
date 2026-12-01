@@ -1,0 +1,28 @@
+/* Shark - carrinho e aviso de produto adicionado (leve, so visual) */
+/* aviso "Adicionado ao carrinho" */
+.notification-cart{background:#fff!important;color:#0B0C0D!important;border:1px solid #e3e5e3!important;border-radius:16px!important;box-shadow:0 12px 36px rgba(11,12,13,.16)!important;overflow:hidden}
+.notification-cart *{color:inherit}
+.notification-cart .notification-close,.notification-cart .notification-icon{color:#545954!important;fill:currentColor}
+.notification-cart .notification-img{border-radius:10px;overflow:hidden;background:#f5f6f5}
+.notification-cart .js-cart-notification-item-img{background:#fff}
+.notification-cart strong,.notification-cart .font-weight-bold{color:#008F85!important}
+/* carrinho lateral */
+.modal-cart .modal-content,.modal-cart .modal-body,.modal-cart .modal-header,.modal-cart .modal-footer{background:#fff!important;color:#0B0C0D!important}
+.modal-cart,.modal-cart a,.modal-cart span,.modal-cart div,.modal-cart p,.modal-cart label,.modal-cart svg,.modal-cart .icon-inline{color:#0B0C0D}
+.modal-cart [class*="text-muted"],.modal-cart .cart-item-subtotal-label,.modal-cart .js-shipping-calculator-label{color:#6b716d!important}
+.modal-cart hr,.modal-cart .divider,.modal-cart [class*="border"]{border-color:#e3e5e3!important}
+.modal-cart .cart-item,.modal-cart .js-cart-item{padding-top:16px;padding-bottom:16px}
+.modal-cart .cart-item img{border-radius:12px;background:#fff}
+.modal-cart .form-quantity,.modal-cart .cart-item-quantity{border:1px solid #d9dcd9!important;border-radius:12px!important;overflow:hidden;background:#fff}
+.modal-cart .form-quantity *{background:transparent!important;border-color:transparent!important;color:#0B0C0D!important}
+.modal-cart .js-cart-item-delete,.modal-cart .cart-item-delete{color:#6b716d!important;text-decoration:underline}
+.modal-cart input.form-control,.modal-cart .form-control{background:#f5f6f5!important;border:1px solid #e3e5e3!important;border-radius:12px!important;color:#0B0C0D!important}
+.modal-cart .form-control:focus{border-color:#008F85!important;box-shadow:0 0 0 3px rgba(0,143,133,.15)!important}
+.modal-cart .btn,.modal-cart input.btn,.modal-cart .btn-primary{background:#008F85!important;border:0!important;color:#fff!important;border-radius:12px!important;min-height:52px;font-weight:600;letter-spacing:0;opacity:1!important}
+.modal-cart .btn-primary:hover{background:#007F7A!important}
+.modal-cart .btn-secondary,.modal-cart .btn-default{background:#fff!important;color:#0B0C0D!important;border:1px solid #d9dcd9!important}
+.modal-cart .js-cart-total,.modal-cart .cart-total-price{color:#0B0C0D!important}
+.modal-cart .js-fullscreen-modal-close svg,.modal-cart .modal-header svg{color:#0B0C0D}
+/* pagina de carrinho (se existir) */
+.template-cart .btn-primary,.template-cart input.btn-primary{background:#008F85!important;color:#fff!important;border:0!important;border-radius:12px!important}
+.template-cart .form-control{border-radius:12px!important}
