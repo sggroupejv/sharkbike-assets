@@ -76,8 +76,9 @@
       '<p class="sb-vhero-p">A Shark Bike trabalha com a linha completa, com garantia de 12 meses, peças de reposição à pronta entrega e suporte técnico em português.</p>' +
       '<div class="sb-vhero-b"><a class="sb-vhero-b1" href="' + wa('Olá, Shark Bike! Quero agendar um test ride.') + '" target="_blank" rel="noopener">Agendar test ride</a>' +
       '<a class="sb-vhero-b2" href="' + wa('Olá, Shark Bike! Gostaria de falar com a equipe.') + '" target="_blank" rel="noopener">Fale com a gente</a></div></div>';
+    var sec = hit.closest('.section-home') || old;
     old.classList.add('sb-vh-old');
-    old.parentNode.insertBefore(s, old);
+    sec.parentNode.insertBefore(s, sec);
     var v = s.querySelector('video');
     try { if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) { v.removeAttribute('autoplay'); v.pause(); } else { var p = v.play(); if (p && p.catch) p.catch(function () {}); } } catch (e) {}
   }
