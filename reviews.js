@@ -1,7 +1,7 @@
 /* Shark Bike - depoimentos: altura do carrossel acompanha o card visivel (mobile) */
-(function () {
+(function init(n) {
   var row = document.querySelector('#shark-avaliacoes .sb-review-row');
-  if (!row) return;
+  if (!row) { if ((n || 0) < 40) setTimeout(function () { init((n || 0) + 1); }, 250); return; }
   var mq = window.matchMedia('(max-width:767px)');
   function fit() {
     if (!mq.matches) { row.style.height = ''; return; }
