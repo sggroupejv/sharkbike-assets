@@ -194,3 +194,6 @@ body.template-home .js-swiper-banners-news .js-textbanner,body.template-home [da
 body.template-home [data-store="home-banner-news"] .js-textbanner h1,body.template-home [data-store="home-banner-news"] .js-textbanner h2,body.template-home [data-store="home-banner-news"] .js-textbanner h3,body.template-home [data-store="home-banner-news"] .js-textbanner .h1-md{color:#fff!important}
 body.template-home [data-store="home-banner-news"] .js-textbanner .textbanner-paragraph,body.template-home [data-store="home-banner-news"] .js-textbanner p{color:#b4bcb9!important}
 body.template-home [data-store="home-banner-news"] .js-textbanner-text::after{color:#00A9A5!important}
+body.template-home .js-swiper-banners-news[class][class] .js-textbanner .js-textbanner-text,body.template-home .js-swiper-banners-news[class][class] .js-textbanner .textbanner-link{color:#fff!important}
+body.template-home .js-swiper-banners-news[class][class] .js-textbanner h3.h1-md,body.template-home .js-swiper-banners-news[class][class] .js-textbanner .js-textbanner-text h3{color:#fff!important}
+body.template-home .js-swiper-banners-news[class][class] .js-textbanner .textbanner-paragraph{color:#b4bcb9!important}
