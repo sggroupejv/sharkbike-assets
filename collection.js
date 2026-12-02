@@ -93,7 +93,17 @@
     var c = d.getElementById('shark-comparador'); if (!c) return;
     clean(c.querySelector('.sbc-specs') || c);
     [].slice.call(c.querySelectorAll('.sbc-row')).forEach(function (r) {
-      var term = (r.querySelector('.sbc-term') || {}).textContent || '';
+      var te = r.querySelector('.sbc-term');
+      if (te) {
+        if (!te.getAttribute('data-full')) te.setAttribute('data-full', te.textContent);
+        var full = te.getAttribute('data-full'), sh = full;
+        if (window.innerWidth < 768) {
+          var SH = [[/pot.ncia nominal/i, 'Pot. nominal'], [/pot.ncia de pico/i, 'Pot. de pico'], [/capacidade da bateria/i, 'Bateria'], [/autonomia/i, 'Autonomia'], [/capacidade de carga/i, 'Carga']];
+          SH.forEach(function (x) { if (x[0].test(full)) sh = x[1]; });
+        }
+        if (te.textContent !== sh) te.textContent = sh;
+      }
+      var term = (te && te.getAttribute('data-full')) || '';
       if (!/freio|roda|suspens/i.test(term)) return;
       var w = d.createTreeWalker(r.querySelector('.sbc-values') || r, NodeFilter.SHOW_TEXT), n, list = [];
       while ((n = w.nextNode())) list.push(n);

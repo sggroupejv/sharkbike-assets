@@ -178,3 +178,19 @@ body #shark-comparador .sbc-photo{margin:14px 0 14px!important;aspect-ratio:4/3!
 body #shark-comparador .sbc-model select{font-size:clamp(15px,4.4vw,18px)!important;padding-bottom:10px!important}
 body #shark-comparador .sbc-model .sbc-link{min-height:42px!important;font-size:14px!important}
 @media (min-width:768px){body #shark-comparador .sbc-values{font-size:clamp(17px,1.6vw,21px)!important}body #shark-comparador .sbc-row[data-key="price"] .sbc-values{font-size:clamp(19px,1.9vw,24px)!important}}
+/* Comparador mobile: layout A (valor | rotulo | valor), branco */
+@media (max-width:767px){
+body #shark-comparador .sbc-row{display:grid!important;grid-template-columns:minmax(0,1fr) 84px minmax(0,1fr)!important;align-items:center!important;column-gap:6px!important;padding:11px 0!important}
+body #shark-comparador .sbc-row .sbc-term{grid-column:2!important;grid-row:1!important;text-align:center!important;font-size:10px!important;line-height:1.2!important;margin:0!important;letter-spacing:.05em!important}
+body #shark-comparador .sbc-row .sbc-values{display:contents!important}
+body #shark-comparador .sbc-row .sbc-values>*:nth-child(1){grid-column:1!important;grid-row:1!important;text-align:center!important;font-size:14px!important;line-height:1.25!important}
+body #shark-comparador .sbc-row .sbc-values>*:nth-child(2){grid-column:3!important;grid-row:1!important;text-align:center!important;font-size:14px!important;line-height:1.25!important}
+body #shark-comparador .sbc-row[data-key="price"] .sbc-values>*{font-size:16px!important}
+body #shark-comparador .sbc-photo{aspect-ratio:16/9!important;margin:8px 0!important}
+body #shark-comparador .sbc-model .sbc-link{min-height:44px!important}
+}
+/* 3 cards de suporte escuros (unico elemento escuro do site) */
+body.template-home .js-swiper-banners-news .js-textbanner,body.template-home [data-store="home-banner-news"] .js-textbanner{background:#0B0C0D!important;border:1px solid #2A3034!important;color:#b4bcb9!important}
+body.template-home [data-store="home-banner-news"] .js-textbanner h1,body.template-home [data-store="home-banner-news"] .js-textbanner h2,body.template-home [data-store="home-banner-news"] .js-textbanner h3,body.template-home [data-store="home-banner-news"] .js-textbanner .h1-md{color:#fff!important}
+body.template-home [data-store="home-banner-news"] .js-textbanner .textbanner-paragraph,body.template-home [data-store="home-banner-news"] .js-textbanner p{color:#b4bcb9!important}
+body.template-home [data-store="home-banner-news"] .js-textbanner-text::after{color:#00A9A5!important}
