@@ -88,3 +88,12 @@
 .template-category .item .js-item-name .sb-spec,.template-search .item .js-item-name .sb-spec{display:block;margin:4px 0 0;color:#6b716d;font:400 12px/1.3 Geist,Arial,sans-serif}
 .template-category .item .js-item-name,.template-search .item .js-item-name{font-weight:600}
 .template-category .item .js-item-name .sb-spec,.template-search .item .js-item-name .sb-spec{font-weight:400}
+
+/* Filtros (cor, marca, preco): cantos arredondados no padrao do "Ordenar por" */
+.template-category .checkbox-container .checkbox-icon,.template-search .checkbox-container .checkbox-icon{border-radius:5px!important;border:1.5px solid #bcc3bf!important;background:#fff}
+.template-category .checkbox-container:hover .checkbox-icon,.template-search .checkbox-container:hover .checkbox-icon{border-color:#008F85!important}
+.template-category .checkbox-container input:checked+.checkbox .checkbox-icon,.template-search .checkbox-container input:checked+.checkbox .checkbox-icon,.template-category .checkbox-container.selected .checkbox-icon,.template-search .checkbox-container.selected .checkbox-icon{background-color:#008F85!important;border-color:#008F85!important}
+.template-category .filter-input-price,.template-search .filter-input-price{border-radius:8px!important;border:1px solid #bcc3bf!important;height:36px;background:#fff;color:#151917}
+.template-category .filter-input-price:focus,.template-search .filter-input-price:focus{border-color:#008F85!important;outline:0;box-shadow:0 0 0 3px rgba(0,143,133,.15)}
+.template-category .js-price-filter-btn,.template-search .js-price-filter-btn{border-radius:8px!important;height:36px;min-height:36px}
+.template-category .js-price-filter-btn:not(.disabled),.template-search .js-price-filter-btn:not(.disabled){background:#008F85!important;border-color:#008F85!important;color:#fff!important}
