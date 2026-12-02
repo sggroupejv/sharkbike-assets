@@ -112,7 +112,7 @@
       if (!/freio|roda|suspens|autonom/i.test(term)) return;
       var w = d.createTreeWalker(r.querySelector('.sbc-values') || r, NodeFilter.SHOW_TEXT), n, list = [];
       while ((n = w.nextNode())) list.push(n);
-      list.forEach(function (tn) { var v = norm(term, tn.nodeValue); if (v !== tn.nodeValue) tn.nodeValue = v; });
+      list.forEach(function (tn) { if (tn.parentNode && tn.parentNode.closest && tn.parentNode.closest('.sbc-sr')) return; var v = norm(term, tn.nodeValue); if (v !== tn.nodeValue) tn.nodeValue = v; });
     });
   }
   var tries = 0;
