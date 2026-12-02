@@ -221,3 +221,11 @@ body #shark-comparador .sbc-row[data-key="price"] .sbc-values>*{font-size:14.5px
 #nav-hamburger .sb-sub a.all{color:#00A9A5!important;font-size:14px}
 #nav-hamburger .sb-cta{padding:18px}
 #nav-hamburger .sb-cta a{display:flex;align-items:center;justify-content:center;gap:8px;padding:14px;border-radius:999px;background:#008F85;color:#fff!important;font:500 15px/1 Geist,Arial,sans-serif;text-decoration:none}
+/* Comparador desktop: tipografia menor */
+@media (min-width:768px){
+body #shark-comparador .sbc-values{font-size:clamp(14px,1.15vw,16px)!important;line-height:1.3!important}
+body #shark-comparador .sbc-row[data-key="price"] .sbc-values{font-size:clamp(16px,1.35vw,19px)!important}
+body #shark-comparador .sbc-row{padding:11px 0 10px!important}
+body #shark-comparador .sbc-term{font-size:10.5px!important;letter-spacing:.07em!important;margin:0 0 4px!important}
+body #shark-comparador .sbc-model select{font-size:16px!important}
+}
