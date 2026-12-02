@@ -152,3 +152,44 @@
   window.addEventListener('load', build);
   setTimeout(build, 800);
 })();
+
+/* WhatsApp com mensagem pre-preenchida (so o parametro ?text= do link wa.me; nenhum dado do cliente).
+   - pagina de produto: "Ola! Tenho interesse no(a) {nome}. Pode me ajudar?"
+   - test ride (faixa do topo e qualquer link de test ride): "Ola! Quero agendar um test ride."
+   - demais paginas: "Ola! Vim pelo site da Shark Bike e quero ajuda para escolher um modelo." */
+(function () {
+  var d = document;
+  var RE = /^https?:\/\/(?:wa\.me\/5511939184023|api\.whatsapp\.com\/send\/?\?phone=5511939184023)/i;
+  var GEN = 'Olá! Vim pelo site da Shark Bike e quero ajuda para escolher um modelo.';
+  var TR = 'Olá! Quero agendar um test ride.';
+  function pname() {
+    if (!/template-product/.test(d.body.className)) return '';
+    var h = d.querySelector('#single-product h1, .page-header h1, h1');
+    var n = h ? h.textContent.replace(/\s+/g, ' ').trim() : '';
+    return n.replace(/\s*[-|–]?\s*Shark\s*Bike\s*/ig, ' ').replace(/\s+/g, ' ').trim();
+  }
+  function isTR(a) {
+    var raw = a.getAttribute('href') || '', t = '';
+    try { t = decodeURIComponent(raw); } catch (e) { t = raw; }
+    return /test\s*ride/i.test(t) || /test\s*ride/i.test(a.textContent || '') || !!(a.closest && a.closest('.js-adbar, .section-adbar'));
+  }
+  function fix(a) {
+    var h = a.getAttribute('href') || ''; if (!RE.test(h)) return;
+    var n = pname(), m = isTR(a) ? TR : (n ? 'Olá! Tenho interesse no(a) ' + n + '. Pode me ajudar?' : GEN);
+    var u = 'https://wa.me/5511939184023?text=' + encodeURIComponent(m);
+    if (h !== u) a.setAttribute('href', u);
+    a.setAttribute('target', '_blank');
+    var r = (a.getAttribute('rel') || '').split(/\s+/).filter(Boolean); if (r.indexOf('noopener') < 0) r.push('noopener');
+    a.setAttribute('rel', r.join(' '));
+  }
+  function all() { [].slice.call(d.querySelectorAll('a[href*="wa.me"], a[href*="api.whatsapp.com"]')).forEach(fix); }
+  var tm; function soon() { clearTimeout(tm); tm = setTimeout(all, 150); }
+  all();
+  d.addEventListener('DOMContentLoaded', all);
+  window.addEventListener('load', all);
+  [400, 1200, 2500].forEach(function (t) { setTimeout(all, t); });
+  if (window.MutationObserver) new MutationObserver(soon).observe(d.documentElement, { childList: true, subtree: true });
+  ['mousedown', 'touchstart', 'click', 'keydown'].forEach(function (ev) {
+    d.addEventListener(ev, function (e) { var a = e.target && e.target.closest && e.target.closest('a[href]'); if (a) fix(a); }, true);
+  });
+})();
