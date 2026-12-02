@@ -318,3 +318,10 @@ body.sb-hero-ov .js-head-main .logo-img-container img,body.sb-hero-ov .js-head-m
 body.sb-hero-ov .js-head-main .sb-hdr-wa{order:3;margin-left:auto}
 body.sb-hero-ov .js-head-main .js-search-utility,body.sb-hero-ov .js-head-main .col-utility{order:4}
 }
+/* Desktop: menu principal maior sobre o vídeo */
+@media (min-width:768px){
+body.sb-hero-ov .nav-desktop .nav-main-item>.nav-item-container>a,body.sb-hero-ov .nav-desktop .nav-main-item>a{font-size:clamp(16px,1.1vw,19px)!important;font-weight:600!important;letter-spacing:.01em;color:#fff!important;padding:0 clamp(14px,1.3vw,24px)!important;text-shadow:0 1px 8px rgba(0,0,0,.35)}
+body.sb-hero-ov .nav-desktop .nav-main-item>.nav-item-container>a:hover,body.sb-hero-ov .nav-desktop .nav-main-item>a:hover{color:#22d3c5!important}
+body.sb-hero-ov .nav-desktop .nav-main-item.item-with-subitems>.nav-item-container>a::after{width:9px;height:9px}
+body.sb-hero-ov .js-head-main .sb-hdr-wa a{min-height:44px;font-size:15px;padding:0 24px}
+}
