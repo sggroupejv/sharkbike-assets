@@ -229,7 +229,7 @@
   var d = document, H = '#shark-comparador';
   function go(smooth) {
     var el = d.querySelector(H); if (!el) return false;
-    var hd = d.querySelector('header.js-head-main'); var off = (hd && getComputedStyle(hd).position === 'fixed' ? hd.offsetHeight : 0) + 8;
+    var hd = d.querySelector('header.js-head-main'); var off = (hd && /fixed|sticky/.test(getComputedStyle(hd).position) ? hd.offsetHeight : 0) + 14;
     window.scrollTo({ top: el.getBoundingClientRect().top + window.pageYOffset - off, behavior: smooth ? 'smooth' : 'auto' });
     return true;
   }
