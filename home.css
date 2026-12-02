@@ -325,3 +325,6 @@ body.sb-hero-ov .nav-desktop .nav-main-item>.nav-item-container>a:hover,body.sb-
 body.sb-hero-ov .nav-desktop .nav-main-item.item-with-subitems>.nav-item-container>a::after{width:9px;height:9px}
 body.sb-hero-ov .js-head-main .sb-hdr-wa a{min-height:44px;font-size:15px;padding:0 24px}
 }
+@media (min-width:768px){
+body.sb-hero-ov .nav-desktop .nav-main-item.item-with-subitems>.nav-item-container>a::after{width:8px;height:8px;margin:-4px 0 0 10px;background:none!important;border:0!important;border-right:2px solid #fff!important;border-bottom:2px solid #fff!important;transform:rotate(45deg)}
+}
