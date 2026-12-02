@@ -198,3 +198,10 @@ body.template-home .js-swiper-banners-news[class][class] .js-textbanner .js-text
 body.template-home .js-swiper-banners-news[class][class] .js-textbanner h3.h1-md,body.template-home .js-swiper-banners-news[class][class] .js-textbanner .js-textbanner-text h3{color:#fff!important}
 body.template-home .js-swiper-banners-news[class][class] .js-textbanner .textbanner-paragraph{color:#b4bcb9!important}
 body.template-home .js-swiper-banners-news[class][class] .js-textbanner .js-textbanner-text .textbanner-paragraph.textbanner-paragraph,body.template-home .js-swiper-banners-news[class][class] .js-textbanner .js-textbanner-text .textbanner-paragraph *{color:#b4bcb9!important;opacity:1!important}
+/* Comparador mobile: tipografia menor */
+@media (max-width:767px){
+body #shark-comparador .sbc-row{padding:9px 0!important}
+body #shark-comparador .sbc-row .sbc-term{font-size:9px!important;letter-spacing:.06em!important}
+body #shark-comparador .sbc-row .sbc-values>*:nth-child(1),body #shark-comparador .sbc-row .sbc-values>*:nth-child(2){font-size:12.5px!important;font-weight:600!important;line-height:1.25!important}
+body #shark-comparador .sbc-row[data-key="price"] .sbc-values>*{font-size:14.5px!important}
+}

@@ -86,6 +86,11 @@
       var a = t.match(/aro\s*(\d+)/i); if (a) return a[1] + '″';
       return t.replace(/(\d+)\s*(?:"|'')/g, '$1″');
     }
+    if (/autonom/i.test(term)) {
+      var nums = (t.match(/\d+(?:[.,]\d+)?/g) || []).map(function (x) { return parseFloat(x.replace(',', '.')); });
+      if (nums.length) { var mx = Math.max.apply(null, nums); return 'até ' + String(mx).replace('.', ',') + ' km'; }
+      return s;
+    }
     if (/suspens/i.test(term)) return t.charAt(0).toUpperCase() + t.slice(1);
     return s;
   }
@@ -104,7 +109,7 @@
         if (te.textContent !== sh) te.textContent = sh;
       }
       var term = (te && te.getAttribute('data-full')) || '';
-      if (!/freio|roda|suspens/i.test(term)) return;
+      if (!/freio|roda|suspens|autonom/i.test(term)) return;
       var w = d.createTreeWalker(r.querySelector('.sbc-values') || r, NodeFilter.SHOW_TEXT), n, list = [];
       while ((n = w.nextNode())) list.push(n);
       list.forEach(function (tn) { var v = norm(term, tn.nodeValue); if (v !== tn.nodeValue) tn.nodeValue = v; });
