@@ -37,3 +37,19 @@
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', logos);
   window.addEventListener('load', logos);
 })();
+/* Rodape: copyright da Shark Global Group (o tema gera "Copyright <nome da loja> - CNPJ - ano") */
+(function () {
+  function fix() {
+    var f = document.querySelector('footer'); if (!f) return;
+    var w = document.createTreeWalker(f, NodeFilter.SHOW_TEXT), n;
+    while ((n = w.nextNode())) {
+      if (/Copyright\s+Shark Bike/i.test(n.nodeValue)) {
+        n.nodeValue = n.nodeValue.replace(/Copyright\s+Shark Bike\s*-\s*57426936000104\s*-\s*(\d{4})\./i, 'Copyright Shark Global Group - CNPJ 57.426.936/0001-04 - $1.');
+      }
+    }
+  }
+  fix();
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', fix);
+  window.addEventListener('load', fix);
+  setTimeout(fix, 800);
+})();
