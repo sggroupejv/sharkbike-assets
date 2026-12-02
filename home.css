@@ -348,3 +348,6 @@ body.sb-hero-ov .js-head-main .sb-hdr-wa a{min-height:38px;font-size:13px;paddin
 #shark-comparador .sbc-filter input[type=checkbox]:checked::after{content:"";width:5px;height:9px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg) translate(-1px,-1px)}
 /* Comparador desktop: valores alinhados exatamente sob cada modelo (mesmo espaçamento entre colunas) */
 @media (min-width:768px){#shark-comparador .sbc-row{column-gap:clamp(16px,3vw,48px)!important}}
+/* Comparador: botão Ver modelo em verde Shark, hover preto */
+#shark-comparador .sbc-link{background:#008F85!important;border-color:#008F85!important;color:#fff!important}
+#shark-comparador .sbc-link:hover{background:#0B0C0D!important;border-color:#0B0C0D!important;color:#fff!important}
