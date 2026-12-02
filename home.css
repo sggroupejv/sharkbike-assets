@@ -247,3 +247,20 @@ form.js-winnie-pooh-form input[type="submit"]:hover,form.js-winnie-pooh-form but
 body.template-home .section-featured-home .item.item .item-description .item-link>.js-item-name.js-item-name{min-height:60px!important;justify-content:flex-start!important;margin-bottom:0!important}
 body.template-home .section-featured-home .item .js-item-name .sb-spec{margin:3px 0 0!important}
 body.template-home .section-featured-home .item .item-description .item-link>.item-price-container{margin-top:0!important;padding-top:8px!important}
+
+/* banner de video (desktop) - mesma mascara do celular, mais discreta, alinhada a esquerda e embaixo */
+@media (min-width:768px){
+.sb-vhero{display:block;position:relative;width:100%;height:min(70vh,640px);min-height:380px;margin:0;overflow:hidden;background:#0b0c0d;color:#fff}
+.sb-vh-old,.sb-vh-old .js-textbanner,.sb-vh-hide{display:none!important}
+body.template-home .js-textbanner.sb-vh-hide.sb-vh-hide{display:none!important;height:0!important;margin:0!important;padding:0!important;overflow:hidden!important;visibility:hidden!important}
+.sb-vhero{order:-100}
+.sb-vhero-v{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 60%;display:block}
+.sb-vhero-shade{position:absolute;inset:0;background:linear-gradient(0deg,rgba(11,12,13,.72) 0%,rgba(11,12,13,.38) 30%,rgba(11,12,13,0) 58%),linear-gradient(90deg,rgba(11,12,13,.5) 0%,rgba(11,12,13,0) 42%)}
+.sb-vhero-in{position:absolute;left:0;right:0;bottom:0;padding:0 clamp(28px,5vw,80px) clamp(28px,4.5vh,48px);max-width:none}
+.sb-vhero-k{margin:0 0 8px;font-size:12px;letter-spacing:.2em}
+.sb-vhero-h{margin:0 0 18px;font-size:clamp(38px,3.4vw,48px);line-height:1.02}
+.sb-vhero-h span{display:inline;margin-left:.25em}
+.sb-vhero-p{display:none}
+.sb-vhero-b a{min-height:46px;font-size:15px}
+.sb-vhero-play{display:none}
+}
