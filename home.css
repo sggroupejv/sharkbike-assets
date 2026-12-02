@@ -264,3 +264,12 @@ body.template-home .js-textbanner.sb-vh-hide.sb-vh-hide{display:none!important;h
 .sb-vhero-b a{min-height:46px;font-size:15px}
 .sb-vhero-play{display:none}
 }
+@media (min-width:768px){
+.sb-vhero-k{text-transform:uppercase;color:#22d3c5;font-weight:500}
+.sb-vhero-h{font-family:"Anton","Oswald","Bebas Neue",Impact,"Arial Narrow",sans-serif;font-weight:400;text-transform:uppercase;color:#fff;letter-spacing:.005em}
+.sb-vhero-h span{color:#22d3c5}
+.sb-vhero-b{display:flex;gap:10px;flex-wrap:wrap}
+.sb-vhero-b a{display:inline-flex;align-items:center;justify-content:center;padding:0 22px;border-radius:12px;font-weight:600;text-decoration:none;color:#fff!important}
+.sb-vhero-b1{background:#008F85;border:1px solid #008F85;gap:12px;box-shadow:0 6px 20px rgba(0,143,133,.3)}
+.sb-vhero-b1:hover{background:#007F7A}
+}

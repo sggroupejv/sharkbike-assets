@@ -80,6 +80,17 @@
     old.classList.add('sb-vh-old');
     [].slice.call(d.querySelectorAll('.js-textbanner .textbanner-text')).forEach(function (e) { if (/caminho\s+é\s+seu/i.test(e.textContent)) { var tbn = e.closest('.js-textbanner'); if (tbn) tbn.classList.add('sb-vh-hide'); } });
     sec.parentNode.insertBefore(s, sec);
+    /* desktop: ocupa a largura toda (anula o recuo lateral do container da home) */
+    (function () {
+      var mq = window.matchMedia ? matchMedia('(min-width: 768px)') : null;
+      function bleed() {
+        var p = s.parentNode; if (!p) return;
+        if (!mq || !mq.matches) { s.style.width = ''; s.style.marginLeft = ''; s.style.marginRight = ''; return; }
+        var c = getComputedStyle(p), l = parseFloat(c.paddingLeft) || 0, r = parseFloat(c.paddingRight) || 0;
+        s.style.marginLeft = (-l) + 'px'; s.style.marginRight = (-r) + 'px'; s.style.width = 'calc(100% + ' + (l + r) + 'px)';
+      }
+      bleed(); window.addEventListener('resize', bleed); window.addEventListener('load', bleed);
+    })();
     var v = s.querySelector('video');
     try { if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) { v.removeAttribute('autoplay'); v.pause(); } else { var p = v.play(); if (p && p.catch) p.catch(function () {}); } } catch (e) {}
     /* Safari/iPhone: modo de pouca energia ou "reduzir movimento" bloqueiam o autoplay -> botao de play toca o video com um toque */
