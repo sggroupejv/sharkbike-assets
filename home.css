@@ -330,3 +330,13 @@ body.sb-hero-ov .nav-desktop .nav-main-item.item-with-subitems>.nav-item-contain
 }
 /* Rodapé: sem selo "criado com Nuvemshop" */
 .footer-legal .powered-by-logo,.js-footer-legal .powered-by-logo{display:none!important}
+/* Desktop em janela estreita (768–1279): logo entra no fluxo, à esquerda, sem sobrepor menu/botões */
+@media (min-width:768px) and (max-width:1279px){
+body.sb-hero-ov .js-head-main .js-nav-logo-bar{min-height:76px;flex-wrap:nowrap}
+body.sb-hero-ov .js-head-main .js-logo-container{position:static!important;transform:none!important;left:auto!important;order:-1;flex:0 0 auto!important;padding:0 8px 0 0!important}
+body.sb-hero-ov .js-head-main .logo-img-container img,body.sb-hero-ov .js-head-main .logo-img{width:clamp(120px,15vw,160px)!important}
+body.sb-hero-ov .js-head-main .js-desktop-nav-col{flex:1 1 auto!important;min-width:0}
+body.sb-hero-ov .nav-desktop .nav-main-item>.nav-item-container>a,body.sb-hero-ov .nav-desktop .nav-main-item>a{font-size:14px!important;padding:0 10px!important}
+body.sb-hero-ov .js-head-main .sb-hdr-wa{margin-right:8px}
+body.sb-hero-ov .js-head-main .sb-hdr-wa a{min-height:38px;font-size:13px;padding:0 14px}
+}
