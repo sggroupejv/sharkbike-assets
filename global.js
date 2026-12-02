@@ -106,3 +106,16 @@
   window.addEventListener('load', go);
   setTimeout(go, 600);
 })();
+/* Menu: rotulo "Contato" -> "Fale conosco" (link /contato/) */
+(function () {
+  function lbl() {
+    [].slice.call(document.querySelectorAll('header a[href$="/contato/"], nav a[href$="/contato/"], .js-nav-list a[href$="/contato/"]')).forEach(function (a) {
+      var w = document.createTreeWalker(a, NodeFilter.SHOW_TEXT), n;
+      while ((n = w.nextNode())) { if (/^\s*Contato\s*$/.test(n.nodeValue)) n.nodeValue = n.nodeValue.replace('Contato', 'Fale conosco'); }
+    });
+  }
+  lbl();
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', lbl);
+  window.addEventListener('load', lbl);
+  setTimeout(lbl, 700);
+})();
