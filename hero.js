@@ -90,6 +90,9 @@
         s.style.marginLeft = (-l) + 'px'; s.style.marginRight = (-r) + 'px'; s.style.width = 'calc(100% + ' + (l + r) + 'px)';
       }
       bleed(); window.addEventListener('resize', bleed); window.addEventListener('load', bleed);
+      d.body.classList.add('sb-hero-ov');
+      function adh() { var a = d.querySelector('.js-adbar'); d.documentElement.style.setProperty('--sb-adh', (a ? a.offsetHeight : 0) + 'px'); }
+      adh(); window.addEventListener('resize', adh); window.addEventListener('load', adh); setTimeout(adh, 800);
     })();
     var v = s.querySelector('video');
     try { if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) { v.removeAttribute('autoplay'); v.pause(); } else { var p = v.play(); if (p && p.catch) p.catch(function () {}); } } catch (e) {}

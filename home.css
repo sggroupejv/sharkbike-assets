@@ -273,3 +273,27 @@ body.template-home .js-textbanner.sb-vh-hide.sb-vh-hide{display:none!important;h
 .sb-vhero-b1{background:#008F85;border:1px solid #008F85;gap:12px;box-shadow:0 6px 20px rgba(0,143,133,.3)}
 .sb-vhero-b1:hover{background:#007F7A}
 }
+
+/* ===== Desktop: banner em tela cheia, cabecalho transparente sobre o video (so >= 768px; o celular nao muda) ===== */
+@media (min-width:768px){
+body.sb-hero-ov .js-head-main{position:absolute!important;left:0;right:0;width:100%;z-index:40;background:transparent!important;border:0!important;box-shadow:none!important}
+body.sb-hero-ov .js-head-main .head-logo-row,body.sb-hero-ov .js-head-main .container,body.sb-hero-ov .js-head-main .nav-desktop,body.sb-hero-ov .js-head-main .js-desktop-nav-col{background:transparent!important;border:0!important;box-shadow:none!important}
+body.sb-hero-ov .js-head-main::before{content:"";position:absolute;left:0;right:0;top:0;height:150px;background:linear-gradient(180deg,rgba(11,12,13,.78) 0%,rgba(11,12,13,.35) 55%,rgba(11,12,13,0) 100%);pointer-events:none;z-index:-1}
+body.sb-hero-ov .sb-vhero{height:calc(100vh - var(--sb-adh,58px));height:calc(100svh - var(--sb-adh,58px));min-height:560px;max-height:none}
+body.sb-hero-ov .sb-vhero-v{object-position:center 58%}
+body.sb-hero-ov .sb-vhero-shade{background:linear-gradient(0deg,rgba(11,12,13,.8) 0%,rgba(11,12,13,.42) 28%,rgba(11,12,13,0) 55%),linear-gradient(90deg,rgba(11,12,13,.55) 0%,rgba(11,12,13,0) 45%)}
+body.sb-hero-ov .sb-vhero-in{padding:0 clamp(24px,3.2vw,64px) clamp(36px,7vh,80px)}
+body.sb-hero-ov .sb-vhero-k{font-size:clamp(13px,.95vw,17px);margin:0 0 clamp(10px,1.4vh,16px)}
+body.sb-hero-ov .sb-vhero-h{font-size:clamp(46px,5.4vw,104px);line-height:.98;margin:0 0 clamp(20px,3vh,34px)}
+body.sb-hero-ov .sb-vhero-b a{min-height:clamp(48px,5.6vh,60px);padding:0 clamp(24px,2vw,34px);font-size:clamp(15px,1.05vw,18px)}
+}
+/* setas nos itens do menu que abrem submenu + botao de WhatsApp no cabecalho (desktop) */
+.sb-hdr-wa{display:none}
+@media (min-width:768px){
+.nav-desktop .nav-main-item.item-with-subitems>.nav-item-container>a::after{content:"";display:inline-block;width:6px;height:6px;margin:-3px 0 0 8px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg);transition:transform .2s}
+.nav-desktop .nav-main-item.item-with-subitems:hover>.nav-item-container>a::after{transform:rotate(225deg);margin-top:2px}
+.sb-hdr-wa{display:block;flex:0 0 auto;margin-right:18px}
+.sb-hdr-wa a{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 20px;border-radius:999px;background:#008F85;color:#fff!important;font:600 14px/1 Geist,Arial,sans-serif;text-decoration:none;white-space:nowrap;box-shadow:0 4px 14px rgba(0,143,133,.3)}
+.sb-hdr-wa a:hover{background:#007F7A}
+.sb-hdr-wa svg{width:18px;height:18px;fill:currentColor}
+}

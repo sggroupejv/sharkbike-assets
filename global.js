@@ -212,3 +212,15 @@
   [500, 1500, 3000].forEach(function (x) { setTimeout(eq, x); });
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(eq);
 })();
+
+/* Cabecalho (desktop): botao "Falar no WhatsApp" ao lado da busca. Oculto no celular por CSS. */
+(function () {
+  function add() {
+    if (document.querySelector('.sb-hdr-wa')) return;
+    var u = document.querySelector('header.js-head-main .js-search-utility'); if (!u || !u.parentNode) return;
+    var w = document.createElement('div'); w.className = 'sb-hdr-wa';
+    w.innerHTML = '<a href="https://wa.me/5511939184023" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.43 15.1L2 22l5.05-1.55A9.9 9.9 0 1 0 12.04 2Zm0 18.1a8.2 8.2 0 0 1-4.18-1.14l-.3-.18-3 .92.94-2.92-.2-.31a8.2 8.2 0 1 1 6.74 3.63Zm4.5-6.14c-.25-.12-1.46-.72-1.69-.8-.23-.09-.39-.12-.56.12-.16.25-.64.8-.78.97-.14.16-.29.18-.54.06a6.7 6.7 0 0 1-3.3-2.88c-.25-.43.25-.4.71-1.32.08-.16.04-.3-.02-.42-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.41-.56-.42h-.47c-.16 0-.43.06-.65.3-.22.25-.85.83-.85 2.03s.87 2.36.99 2.52c.12.16 1.7 2.6 4.12 3.65 1.53.66 2.13.72 2.9.6.47-.07 1.46-.6 1.66-1.17.2-.58.2-1.07.14-1.17-.06-.1-.22-.16-.47-.28Z"/></svg>Falar no WhatsApp</a>';
+    u.parentNode.insertBefore(w, u);
+  }
+  add(); document.addEventListener('DOMContentLoaded', add); window.addEventListener('load', add); setTimeout(add, 600);
+})();
