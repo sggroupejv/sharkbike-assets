@@ -297,3 +297,12 @@ body.sb-hero-ov .sb-vhero-b a{min-height:clamp(48px,5.6vh,60px);padding:0 clamp(
 .sb-hdr-wa a:hover{background:#007F7A}
 .sb-hdr-wa svg{width:18px;height:18px;fill:currentColor}
 }
+
+/* submenu do desktop: painel escuro, itens juntos (combina com o cabecalho preto) */
+@media (min-width:768px){
+.nav-desktop .nav-dropdown-content.desktop-dropdown{background:rgba(11,12,13,.94)!important;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border:0!important;border-top:1px solid rgba(255,255,255,.1)!important;box-shadow:0 18px 40px rgba(0,0,0,.35)!important}
+.nav-desktop .desktop-dropdown .desktop-list-subitems{display:flex!important;flex-wrap:wrap;justify-content:flex-start!important;gap:6px 36px;padding:14px 0!important;margin:0!important}
+.nav-desktop .desktop-dropdown .desktop-list-subitems>li{width:auto!important;flex:0 0 auto!important;margin:0!important;padding:0!important}
+.nav-desktop .desktop-dropdown .nav-list-link{color:#fff!important;font-size:14px;font-weight:400;opacity:.88;padding:8px 0!important;white-space:nowrap}
+.nav-desktop .desktop-dropdown .nav-list-link:hover{opacity:1;color:#22d3c5!important}
+}
