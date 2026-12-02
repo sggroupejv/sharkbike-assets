@@ -197,3 +197,4 @@ body.template-home [data-store="home-banner-news"] .js-textbanner-text::after{co
 body.template-home .js-swiper-banners-news[class][class] .js-textbanner .js-textbanner-text,body.template-home .js-swiper-banners-news[class][class] .js-textbanner .textbanner-link{color:#fff!important}
 body.template-home .js-swiper-banners-news[class][class] .js-textbanner h3.h1-md,body.template-home .js-swiper-banners-news[class][class] .js-textbanner .js-textbanner-text h3{color:#fff!important}
 body.template-home .js-swiper-banners-news[class][class] .js-textbanner .textbanner-paragraph{color:#b4bcb9!important}
+body.template-home .js-swiper-banners-news[class][class] .js-textbanner .js-textbanner-text .textbanner-paragraph.textbanner-paragraph,body.template-home .js-swiper-banners-news[class][class] .js-textbanner .js-textbanner-text .textbanner-paragraph *{color:#b4bcb9!important;opacity:1!important}
