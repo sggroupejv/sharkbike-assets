@@ -106,7 +106,7 @@
   }
   function norm(term, s) {
     var t = s.trim(); if (!t) return s;
-    if (/freio/i.test(term)) { if (/hidr/i.test(t)) return 'Disco hidráulico'; if (/disco/i.test(t)) return 'Disco'; return s; }
+    if (/freio/i.test(term)) { if (/hidr/i.test(t)) return 'Disco hidráulico'; if (/mec/i.test(t)) return 'Disco mecânico'; if (/disco/i.test(t)) return 'Disco'; return s; }
     if (/roda/i.test(term)) {
       var m = t.match(/dianteira\s+aro\s+(\d+).*traseira\s+aro\s+(\d+)/i);
       if (m) return m[1] + '″ dianteira / ' + m[2] + '″ traseira';
