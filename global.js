@@ -125,7 +125,7 @@
   var SEC = [
     { t: 'Produtos', open: true, l: [['Off-road', '/motos-eletricas/'], ['E-bikes', '/e-bikes/'], ['Scooters elétricas', '/scooters-eletricas/'], ['Ver todos os produtos', '/produtos/', 'all']] },
     { t: 'Garantia e suporte', l: [['Garantia de 12 meses', '/garantia/'], ['Trocas e devoluções', '/trocas-e-devolucoes/'], ['Como comprar', '/como-comprar/'], ['Perguntas frequentes', '/perguntas-frequentes/']] },
-    { t: 'Fale conosco', l: [['WhatsApp', WA, '', '(11) 93918-4023'], ['Enviar mensagem', '/contato/'], ['Agendar test ride', WA + '?text=' + encodeURIComponent('Olá, Shark Bike! Quero agendar um test ride.')]] },
+    { t: 'Fale conosco', l: [['WhatsApp', WA, '', '(11) 93918-4023'], ['E-mail', '/contato/', '', 'contato@sharkbike.com.br'], ['Agendar test ride', WA + '?text=' + encodeURIComponent('Olá, Shark Bike! Quero agendar um test ride.')]] },
     { t: 'Quem somos', href: '/quem-somos/' }
   ];
   function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;'); }
