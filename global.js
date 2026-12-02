@@ -71,3 +71,38 @@
   ld();
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', ld);
 })();
+/* Pagina /contato/ -> "Fale conosco" */
+(function () {
+  if (!/^\/contato\/?$/.test(location.pathname)) return;
+  var done = false;
+  function go() {
+    if (done) return;
+    var h = document.querySelector('.page-header h1, h1'); if (!h) return;
+    var form = document.querySelector('form.js-winnie-pooh-form, form[action*="winnie-pooh"]'); if (!form) return;
+    done = true;
+    h.textContent = 'Fale conosco';
+    document.title = 'Fale conosco | Shark Bike';
+    [].slice.call(document.querySelectorAll('meta[property="og:title"],meta[name="twitter:title"]')).forEach(function (m) { m.setAttribute('content', 'Fale conosco | Shark Bike'); });
+    [].slice.call(document.querySelectorAll('.breadcrumbs a, .breadcrumbs span, nav[aria-label] span')).forEach(function (e) { if (e.children.length === 0 && /^\s*Contato\s*$/.test(e.textContent)) e.textContent = 'Fale conosco'; });
+    // frase abaixo do titulo
+    if (!document.querySelector('.sb-contact-lead')) {
+      var p = document.createElement('p'); p.className = 'sb-contact-lead';
+      p.innerHTML = 'Prefere escrever? Envie sua mensagem e respondemos por e-mail. Para atendimento imediato, <a href="https://wa.me/5511939184023" target="_blank" rel="noopener">use o WhatsApp</a>.';
+      h.parentNode.insertBefore(p, h.nextSibling);
+    }
+    // remove a lista lateral (numero cru + mailto); formulario vira o elemento principal
+    [].slice.call(document.querySelectorAll('a.contact-link')).forEach(function (a) { var ul = a.closest('ul'); if (ul) ul.style.display = 'none'; var col = ul && ul.parentElement; if (col && !col.contains(form)) col.classList.add('sb-contact-side'); });
+    // e-mail como texto secundario abaixo do formulario
+    if (!document.querySelector('.sb-contact-mail')) {
+      var s = document.createElement('p'); s.className = 'sb-contact-mail'; s.textContent = 'E-mail: contato@sharkbike.com.br';
+      form.parentNode.insertBefore(s, form.nextSibling);
+    }
+    var st = document.createElement('style');
+    st.textContent = '.sb-contact-lead{max-width:560px;margin:14px 0 0;font-size:16px;line-height:1.5;color:#4d524f}.sb-contact-lead a{color:#008F85;text-decoration:underline}.sb-contact-mail{margin:18px 0 0;font-size:14px;color:#6b716d}.sb-contact-side{display:none!important}form.js-winnie-pooh-form{max-width:560px}';
+    document.head.appendChild(st);
+  }
+  go();
+  document.addEventListener('DOMContentLoaded', go);
+  window.addEventListener('load', go);
+  setTimeout(go, 600);
+})();
