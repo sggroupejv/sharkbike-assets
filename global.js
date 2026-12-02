@@ -193,3 +193,22 @@
     d.addEventListener(ev, function (e) { var a = e.target && e.target.closest && e.target.closest('a[href]'); if (a) fix(a); }, true);
   });
 })();
+
+/* Home: 3 cards escuros (suporte, garantia, entrega) - titulos com a mesma altura, textos alinhados na mesma linha */
+(function () {
+  if (!/template-home/.test(document.body.className)) return;
+  function eq() {
+    var hs = [].slice.call(document.querySelectorAll('.js-swiper-banners-news .js-textbanner .textbanner-text > h3'));
+    if (hs.length < 2) return;
+    hs.forEach(function (h) { h.style.minHeight = ''; });
+    var m = 0; hs.forEach(function (h) { m = Math.max(m, h.getBoundingClientRect().height); });
+    if (m) hs.forEach(function (h) { h.style.minHeight = Math.ceil(m) + 'px'; });
+  }
+  var t; function soon() { clearTimeout(t); t = setTimeout(eq, 120); }
+  eq();
+  document.addEventListener('DOMContentLoaded', eq);
+  window.addEventListener('load', eq);
+  window.addEventListener('resize', soon);
+  [500, 1500, 3000].forEach(function (x) { setTimeout(eq, x); });
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(eq);
+})();
