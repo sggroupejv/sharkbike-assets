@@ -33,28 +33,55 @@
   }
 })();
 
-/* Shark Bike - cards: linha unica "tensao (V) · capacidade (Ah)" lida do cadastro de modelos (SB_MODELS), igual em todos os produtos. */
+/* Shark Bike - cards: linha unica "tensao (V) · capacidade (Ah)" lida AUTOMATICAMENTE da descricao de cada produto (Voltagem / Capacidade da bateria). Produto novo aparece sozinho. */
 (function () {
   var d = document;
   if (!/template-(home|category|search)/.test(d.body.className)) return;
-  function spec(m) {
-    var v = String(m.voltagem || '').replace(/\s*\(.*$/, '').trim();
-    var a = String(m.bateria || '').replace(/\s*\(.*$/, '').trim();
-    return [v, a].filter(Boolean).join(' · ');
+  var TTL = 30 * 60 * 1000, mem = {}, pend = {};
+  function clean(x) { return String(x || '').replace(/\s*\(.*$/, '').replace(/[.;]$/, '').trim(); }
+  function fromStatic(id) {
+    var M = window.SB_MODELS; if (!M) return '';
+    var arr = Array.isArray(M) ? M : Object.keys(M).map(function (k) { return M[k]; });
+    for (var i = 0; i < arr.length; i++) if (arr[i] && String(arr[i].id) === id) return [clean(arr[i].voltagem), clean(arr[i].bateria)].filter(Boolean).join(' · ');
+    return '';
+  }
+  function parse(html) {
+    var doc = new DOMParser().parseFromString(html, 'text/html');
+    var de = doc.querySelector('[data-store^="product-description"]'); if (!de) return '';
+    var h = de.innerHTML.replace(/<\s*(br|\/p|\/li|\/div|\/h[1-6])[^>]*>/gi, '\n');
+    var ln = new DOMParser().parseFromString(h, 'text/html').body.textContent.split('\n').map(function (x) { return x.trim(); });
+    function g(label) {
+      var re = new RegExp('^[\u2022*\\-\\s]*' + label + '\\s*:\\s*(.+)$', 'i');
+      for (var i = 0; i < ln.length; i++) { var m = ln[i].match(re); if (m) return clean(m[1]); }
+      return '';
+    }
+    return [g('Voltagem'), g('Capacidade da bateria')].filter(Boolean).join(' \u00b7 ');
+  }
+  function cached(id) {
+    if (mem[id] !== undefined) return mem[id];
+    try { var o = JSON.parse(sessionStorage.getItem('sbspec_' + id) || 'null'); if (o && Date.now() - o.t < TTL) { mem[id] = o.v; return o.v; } } catch (e) {}
+    return undefined;
+  }
+  function put(id, v) { mem[id] = v; try { sessionStorage.setItem('sbspec_' + id, JSON.stringify({ t: Date.now(), v: v })); } catch (e) {} }
+  function show(n, t) {
+    if (!t) return;
+    var s = n.querySelector('.sb-spec');
+    if (!s) { s = d.createElement('span'); s.className = 'sb-spec'; n.appendChild(s); }
+    if (s.textContent !== t) s.textContent = t;
   }
   function run() {
-    var M = window.SB_MODELS; if (!M) return false;
-    var map = {};
-    (Array.isArray(M) ? M : Object.keys(M).map(function (k) { return M[k]; })).forEach(function (m) { if (m && m.id) map[String(m.id)] = m; });
     d.querySelectorAll('.js-item-name[data-store^="product-item-name-"]').forEach(function (n) {
       var id = n.getAttribute('data-store').replace('product-item-name-', '');
-      var m = map[id]; if (!m) return;
-      var t = spec(m); if (!t) return;
-      var s = n.querySelector('.sb-spec');
-      if (!s) { s = d.createElement('span'); s.className = 'sb-spec'; n.appendChild(s); }
-      if (s.textContent !== t) s.textContent = t;
+      var c = cached(id);
+      if (c !== undefined) { show(n, c || fromStatic(id)); return; }
+      if (!n.querySelector('.sb-spec')) show(n, fromStatic(id));
+      if (pend[id]) return; pend[id] = 1;
+      var a = n.closest('a[href]') || (n.closest('.js-item-product') || d).querySelector('a[href]');
+      if (!a) { delete pend[id]; return; }
+      fetch(a.getAttribute('href'), { credentials: 'same-origin' }).then(function (r) { return r.ok ? r.text() : ''; }).then(function (h) {
+        var v = h ? parse(h) : ''; put(id, v); delete pend[id]; run();
+      }).catch(function () { delete pend[id]; });
     });
-    return true;
   }
   var tries = 0;
   (function loop() { run(); if (++tries < 10) setTimeout(loop, 500); })();
