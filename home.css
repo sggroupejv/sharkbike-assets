@@ -229,3 +229,16 @@ body #shark-comparador .sbc-row{padding:11px 0 10px!important}
 body #shark-comparador .sbc-term{font-size:10.5px!important;letter-spacing:.07em!important;margin:0 0 4px!important}
 body #shark-comparador .sbc-model select{font-size:16px!important}
 }
+/* Pagina Fale conosco: formulario arredondado, no padrao do site */
+form.js-winnie-pooh-form{max-width:560px;margin-top:22px}
+form.js-winnie-pooh-form .form-group{margin-bottom:16px}
+form.js-winnie-pooh-form label{display:block;margin:0 0 6px;font:500 13px/1.2 Geist,Arial,sans-serif;color:#0B0C0D}
+form.js-winnie-pooh-form input[type="text"],form.js-winnie-pooh-form input[type="email"],form.js-winnie-pooh-form input[type="tel"],form.js-winnie-pooh-form textarea{width:100%;border:1px solid #d5dad7!important;border-radius:14px!important;background:#fff!important;padding:13px 16px!important;font:400 16px/1.3 Geist,Arial,sans-serif!important;color:#0B0C0D;box-shadow:none!important;transition:border-color .15s,box-shadow .15s}
+form.js-winnie-pooh-form textarea{min-height:140px;resize:vertical}
+form.js-winnie-pooh-form input::placeholder,form.js-winnie-pooh-form textarea::placeholder{color:#9aa3a0}
+form.js-winnie-pooh-form input:focus,form.js-winnie-pooh-form textarea:focus{outline:0;border-color:#008F85!important;box-shadow:0 0 0 3px rgba(0,143,133,.15)!important}
+form.js-winnie-pooh-form .g-recaptcha,form.js-winnie-pooh-form [class*="recaptcha"]{margin:4px 0 8px;transform-origin:left top}
+form.js-winnie-pooh-form input[type="submit"],form.js-winnie-pooh-form button[type="submit"],form.js-winnie-pooh-form .btn-primary{width:100%;min-height:50px;border:0!important;border-radius:999px!important;background:#008F85!important;color:#fff!important;font:500 16px/1 Geist,Arial,sans-serif!important;letter-spacing:0;cursor:pointer;transition:background .15s}
+form.js-winnie-pooh-form input[type="submit"]:hover,form.js-winnie-pooh-form button[type="submit"]:hover,form.js-winnie-pooh-form .btn-primary:hover{background:#007a71!important}
+.sb-contact-lead{font-size:16px}
+.sb-contact-mail{margin-top:20px}
