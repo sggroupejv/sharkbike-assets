@@ -224,3 +224,26 @@
   }
   add(); document.addEventListener('DOMContentLoaded', add); window.addEventListener('load', add); setTimeout(add, 600);
 })();
+/* Link "Comparar modelos": rola ate o comparador (a secao e montada depois do load) e fecha o menu se ja estiver na home */
+(function () {
+  var d = document, H = '#shark-comparador';
+  function go(smooth) {
+    var el = d.querySelector(H); if (!el) return false;
+    var hd = d.querySelector('header.js-head-main'); var off = (hd && getComputedStyle(hd).position === 'fixed' ? hd.offsetHeight : 0) + 8;
+    window.scrollTo({ top: el.getBoundingClientRect().top + window.pageYOffset - off, behavior: smooth ? 'smooth' : 'auto' });
+    return true;
+  }
+  function onLoadHash() {
+    if (location.hash !== H) return;
+    var n = 0, t = setInterval(function () { n++; if (go(false) || n > 30) clearInterval(t); if (n === 1) return; if (n > 3 && d.querySelector(H)) clearInterval(t); }, 250);
+  }
+  if (d.readyState === 'complete') onLoadHash(); else window.addEventListener('load', onLoadHash);
+  d.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href="/#shark-comparador"]'); if (!a) return;
+    if (location.pathname !== '/') return;
+    e.preventDefault();
+    var c = d.querySelector('#nav-hamburger .js-modal-close, .js-modal-close, [data-component="menu-close"], .modal-close'); if (c) { try { c.click(); } catch (x) {} }
+    d.body.classList.remove('overflow-none'); 
+    setTimeout(function () { go(true); }, 350);
+  }, true);
+})();
