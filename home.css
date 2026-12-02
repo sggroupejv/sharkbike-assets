@@ -276,7 +276,7 @@ body.template-home .js-textbanner.sb-vh-hide.sb-vh-hide{display:none!important;h
 
 /* ===== Desktop: banner em tela cheia, cabecalho transparente sobre o video (so >= 768px; o celular nao muda) ===== */
 @media (min-width:768px){
-body.sb-hero-ov .js-head-main{position:absolute!important;left:0;right:0;width:100%;z-index:40;background:transparent!important;border:0!important;box-shadow:none!important}
+body.sb-hero-ov .js-head-main{position:absolute!important;top:var(--sb-adh,58px)!important;left:0;right:0;width:100%;z-index:40;background:transparent!important;border:0!important;box-shadow:none!important}
 body.sb-hero-ov .js-head-main .head-logo-row,body.sb-hero-ov .js-head-main .container,body.sb-hero-ov .js-head-main .nav-desktop,body.sb-hero-ov .js-head-main .js-desktop-nav-col{background:transparent!important;border:0!important;box-shadow:none!important}
 body.sb-hero-ov .js-head-main::before{content:"";position:absolute;left:0;right:0;top:0;height:150px;background:linear-gradient(180deg,rgba(11,12,13,.78) 0%,rgba(11,12,13,.35) 55%,rgba(11,12,13,0) 100%);pointer-events:none;z-index:-1}
 body.sb-hero-ov .sb-vhero{height:calc(100vh - var(--sb-adh,58px));height:calc(100svh - var(--sb-adh,58px));min-height:560px;max-height:none}
