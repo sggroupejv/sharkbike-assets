@@ -340,3 +340,9 @@ body.sb-hero-ov .nav-desktop .nav-main-item>.nav-item-container>a,body.sb-hero-o
 body.sb-hero-ov .js-head-main .sb-hdr-wa{margin-right:8px}
 body.sb-hero-ov .js-head-main .sb-hdr-wa a{min-height:38px;font-size:13px;padding:0 14px}
 }
+/* Comparador: botão centralizado sob a foto, sem linha de suporte, checkbox redondo */
+#shark-comparador .sbc-models::after{display:none!important;content:none!important}
+@media (min-width:768px){#shark-comparador .sbc-model .sbc-link{margin:0 auto!important}}
+#shark-comparador .sbc-filter input[type=checkbox]{-webkit-appearance:none;appearance:none;width:18px;height:18px;border:1.5px solid #9aa09c;border-radius:6px;background:#fff;display:inline-grid;place-content:center;vertical-align:-3px;margin:0 8px 0 0;cursor:pointer}
+#shark-comparador .sbc-filter input[type=checkbox]:checked{background:#008F85;border-color:#008F85}
+#shark-comparador .sbc-filter input[type=checkbox]:checked::after{content:"";width:5px;height:9px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg) translate(-1px,-1px)}
