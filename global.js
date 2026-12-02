@@ -53,3 +53,21 @@
   window.addEventListener('load', fix);
   setTimeout(fix, 800);
 })();
+/* JSON-LD: Organization = Shark Global Group, marca = Shark Bike */
+(function () {
+  function ld() {
+    [].slice.call(document.querySelectorAll('script[type="application/ld+json"]')).forEach(function (s) {
+      try {
+        var j = JSON.parse(s.textContent);
+        if (j && j['@type'] === 'Organization' && j.name !== 'Shark Global Group') {
+          j.name = 'Shark Global Group'; j.legalName = 'Shark Global Group'; j.taxID = '57.426.936/0001-04';
+          j.brand = { '@type': 'Brand', name: 'Shark Bike' };
+          j.address = { '@type': 'PostalAddress', streetAddress: 'Rua dos Meninos, 205', addressLocality: 'São Bernardo do Campo', addressRegion: 'SP', addressNeighborhood: 'Rudge Ramos', addressCountry: 'BR' };
+          s.textContent = JSON.stringify(j);
+        }
+      } catch (e) {}
+    });
+  }
+  ld();
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', ld);
+})();
