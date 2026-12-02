@@ -242,3 +242,8 @@ form.js-winnie-pooh-form input[type="submit"],form.js-winnie-pooh-form button[ty
 form.js-winnie-pooh-form input[type="submit"]:hover,form.js-winnie-pooh-form button[type="submit"]:hover,form.js-winnie-pooh-form .btn-primary:hover{background:#007a71!important}
 .sb-contact-lead{font-size:16px}
 .sb-contact-mail{margin-top:20px}
+
+/* Card (opcao 2): volts colados no nome, preco logo abaixo, sem folga */
+body.template-home .section-featured-home .item.item .item-description .item-link>.js-item-name.js-item-name{min-height:60px!important;justify-content:flex-start!important;margin-bottom:0!important}
+body.template-home .section-featured-home .item .js-item-name .sb-spec{margin:3px 0 0!important}
+body.template-home .section-featured-home .item .item-description .item-link>.item-price-container{margin-top:0!important;padding-top:8px!important}
