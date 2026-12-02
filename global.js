@@ -119,3 +119,36 @@
   window.addEventListener('load', lbl);
   setTimeout(lbl, 700);
 })();
+/* Menu suspenso do celular: secoes que abrem (versao preta) */
+(function () {
+  var WA = 'https://wa.me/5511939184023';
+  var SEC = [
+    { t: 'Produtos', open: true, l: [['Off-road', '/motos-eletricas/'], ['E-bikes', '/e-bikes/'], ['Scooters elétricas', '/scooters-eletricas/'], ['Ver todos os produtos', '/produtos/', 'all']] },
+    { t: 'Garantia e suporte', l: [['Garantia de 12 meses', '/garantia/'], ['Trocas e devoluções', '/trocas-e-devolucoes/'], ['Como comprar', '/como-comprar/'], ['Perguntas frequentes', '/perguntas-frequentes/']] },
+    { t: 'Fale conosco', l: [['WhatsApp', WA, '', '(11) 93918-4023'], ['Enviar mensagem', '/contato/'], ['Agendar test ride', WA + '?text=' + encodeURIComponent('Olá, Shark Bike! Quero agendar um test ride.')]] },
+    { t: 'Quem somos', href: '/quem-somos/' }
+  ];
+  function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;'); }
+  function build() {
+    var m = document.getElementById('nav-hamburger'); if (!m || m.querySelector('.sb-dr')) return;
+    var p = m.querySelector('.nav-primary'); if (!p) return;
+    var h = '<div class="sb-dr">';
+    SEC.forEach(function (s) {
+      if (s.href) { h += '<div class="sb-it"><a class="sb-hd sb-hd-link" href="' + s.href + '">' + esc(s.t) + '</a></div>'; return; }
+      h += '<div class="sb-it' + (s.open ? ' open' : '') + '"><button type="button" class="sb-hd" aria-expanded="' + (s.open ? 'true' : 'false') + '">' + esc(s.t) + '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="sb-sub">';
+      s.l.forEach(function (x) { h += '<a href="' + x[1] + '"' + (/^https?:/.test(x[1]) ? ' target="_blank" rel="noopener"' : '') + (x[2] ? ' class="' + x[2] + '"' : '') + '>' + esc(x[0]) + (x[3] ? '<span>' + esc(x[3]) + '</span>' : '') + '</a>'; });
+      h += '</div></div>';
+    });
+    h += '<div class="sb-cta"><a href="' + WA + '" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm5.2 14.1c-.2.6-1.300 1.200-1.800 1.200-.5.100-1.100.1-1.800-.1-.4-.1-1-.3-1.700-.6-3-1.300-4.900-4.300-5-4.500-.1-.2-1.200-1.600-1.200-3s.8-2.100 1-2.400c.3-.3.600-.3.800-.3h.6c.2 0 .4 0 .6.500l.9 2.100c.1.200.1.400 0 .5l-.4.600-.4.400c-.1.200-.3.400-.1.700.2.300.8 1.300 1.700 2.100 1.100 1 2.100 1.300 2.400 1.500.3.100.5.100.7-.1l1-1.200c.2-.3.400-.2.700-.1l2 .9c.3.200.5.300.6.400.1.200.1.800-.1 1.400z"/></svg>Falar no WhatsApp</a></div></div>';
+    p.insertAdjacentHTML('afterbegin', h);
+    p.classList.add('sb-dr-on');
+    p.addEventListener('click', function (e) {
+      var b = e.target.closest && e.target.closest('.sb-hd'); if (!b || b.tagName !== 'BUTTON') return;
+      var it = b.parentNode; var o = it.classList.toggle('open'); b.setAttribute('aria-expanded', o ? 'true' : 'false');
+    });
+  }
+  build();
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', build);
+  window.addEventListener('load', build);
+  setTimeout(build, 800);
+})();

@@ -205,3 +205,19 @@ body #shark-comparador .sbc-row .sbc-term{font-size:9px!important;letter-spacing
 body #shark-comparador .sbc-row .sbc-values>*:nth-child(1),body #shark-comparador .sbc-row .sbc-values>*:nth-child(2){font-size:12.5px!important;font-weight:600!important;line-height:1.25!important}
 body #shark-comparador .sbc-row[data-key="price"] .sbc-values>*{font-size:14.5px!important}
 }
+/* Menu suspenso do celular (versao preta) */
+#nav-hamburger .nav-primary.sb-dr-on>ul.nav-list{display:none!important}
+#nav-hamburger.modal-nav-hamburger,#nav-hamburger .modal-scrollable-area,#nav-hamburger .modal-body,#nav-hamburger .modal-with-fixed-footer{background:#0B0C0D!important;color:#fff!important}
+#nav-hamburger .nav-secondary{background:#111416!important;border-bottom:1px solid #2A3034!important;color:#b4bcb9!important}
+#nav-hamburger .nav-secondary a,#nav-hamburger .nav-secondary svg,#nav-hamburger .nav-secondary .svg-icon-text{color:#fff!important;fill:#fff!important}
+#nav-hamburger .sb-it{border-bottom:1px solid #2A3034}
+#nav-hamburger .sb-hd{display:flex!important;justify-content:space-between;align-items:center;width:100%;padding:17px 18px;font:500 19px/1.2 Geist,Arial,sans-serif!important;letter-spacing:-.01em;color:#fff!important;background:none!important;border:0;text-align:left;cursor:pointer;text-decoration:none;border-radius:0}
+#nav-hamburger .sb-hd svg{color:#00A9A5;transition:transform .2s;flex:0 0 auto}
+#nav-hamburger .sb-it.open .sb-hd svg{transform:rotate(180deg)}
+#nav-hamburger .sb-sub{display:none;padding:0 18px 12px}
+#nav-hamburger .sb-it.open .sb-sub{display:block}
+#nav-hamburger .sb-sub a{display:flex;justify-content:space-between;align-items:center;padding:11px 0;font:400 16px/1.3 Geist,Arial,sans-serif;color:#fff!important;text-decoration:none}
+#nav-hamburger .sb-sub a span{font-size:13px;color:#9aa3a0}
+#nav-hamburger .sb-sub a.all{color:#00A9A5!important;font-size:14px}
+#nav-hamburger .sb-cta{padding:18px}
+#nav-hamburger .sb-cta a{display:flex;align-items:center;justify-content:center;gap:8px;padding:14px;border-radius:999px;background:#008F85;color:#fff!important;font:500 15px/1 Geist,Arial,sans-serif;text-decoration:none}
