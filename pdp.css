@@ -28,3 +28,6 @@
 .sb-det-grid span{font-size:14px;color:#6b716d}
 .sb-det-note{margin:32px 0 0;font-size:13px;color:#6b716d}
 @media(min-width:768px){.sb-det{padding:72px 0 32px}.sb-det-grid{grid-template-columns:repeat(3,1fr);gap:48px 24px}.sb-det-grid strong{font-size:34px}}
+
+/* Performance em detalhes: valores sempre em 1-2 linhas */
+.sb-det-grid strong{overflow-wrap:anywhere;text-wrap:balance}
