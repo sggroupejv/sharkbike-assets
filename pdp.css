@@ -31,3 +31,12 @@
 
 /* Performance em detalhes: valores sempre em 1-2 linhas */
 .sb-det-grid strong{overflow-wrap:anywhere;text-wrap:balance}
+/* Desktop: Performance em detalhes alinhada à esquerda, como as Perguntas frequentes */
+@media(min-width:992px){
+.sb-det{text-align:left;padding-top:56px}
+.sb-det h2{font-size:30px;text-align:left;margin-bottom:28px}
+.sb-det-grid{margin:0;max-width:none;gap:40px 24px}
+.sb-det-grid li{align-items:flex-start}
+.sb-det-grid strong{font-size:clamp(24px,2vw,30px);text-align:left}
+.sb-det-note{text-align:left}
+}
