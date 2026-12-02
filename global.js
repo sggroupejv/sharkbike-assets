@@ -171,7 +171,7 @@
   function isTR(a) {
     var raw = a.getAttribute('href') || '', t = '';
     try { t = decodeURIComponent(raw); } catch (e) { t = raw; }
-    return /test\s*ride/i.test(t) || /test\s*ride/i.test(a.textContent || '') || !!(a.closest && a.closest('.js-adbar, .section-adbar'));
+    return /test\s*ride/i.test(t) || /test\s*ride/i.test(a.textContent || '');
   }
   function fix(a) {
     var h = a.getAttribute('href') || ''; if (!RE.test(h)) return;
