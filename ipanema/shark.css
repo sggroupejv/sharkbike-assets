@@ -129,4 +129,4 @@ a.btn-whatsapp,.js-nubesdk-theme-ipanema a.btn-whatsapp{display:none!important}
 .sg-guia-ctx ul{margin-top:auto;padding-top:26px}
 .sg-guia-ctx li{font-size:1rem;margin:14px 0}
 .sg-guia-chat #sa-pn.inline{height:640px}
-@media(max-width:860px){.sg-guia-ctx{display:block;padding:32px}.sg-guia-ctx h3{margin-top:40px}}
+@media(max-width:860px){.sg-guia-ctx{display:none}}
