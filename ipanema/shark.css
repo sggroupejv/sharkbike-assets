@@ -96,3 +96,24 @@ a.btn-whatsapp,.js-nubesdk-theme-ipanema a.btn-whatsapp{display:none!important}
 .js-nubesdk-theme-ipanema .sg-menu-panel{background:#16181a}
 .js-nubesdk-theme-ipanema .head-main .header-icon svg,.js-nubesdk-theme-ipanema .head-main .search-trigger svg{fill:#fff!important;color:#fff!important}
 .js-nubesdk-theme-ipanema .head-main .header-icon{color:#fff!important}
+
+/* Ecossistema SVG */
+.sg-eco-art .eco-svg { width: 100%; height: auto; display: block; overflow: visible; }
+.sg-eco-art .eco-axis line { stroke: rgba(255,255,255,.1); stroke-width: 1; }
+.sg-eco-art .eco-orbit { fill: none; stroke: rgba(255,255,255,.22); stroke-width: 1; stroke-dasharray: 2 5; transform-origin: 130px 165px; animation: ecoSpin 90s linear infinite; }
+.sg-eco-art .eco-core { fill: #121415; stroke: rgba(34,211,197,.55); stroke-width: 1; }
+.sg-eco-art .eco-ticks line { stroke: rgba(255,255,255,.25); stroke-width: 1; }
+.sg-eco-art .eco-link { stroke: rgba(255,255,255,.28); stroke-width: 1; stroke-dasharray: 3 4; }
+.sg-eco-art .eco-link.on { stroke: #22d3c5; stroke-width: 1.2; stroke-dasharray: none; }
+.sg-eco-art .eco-halo { fill: none; stroke: rgba(34,211,197,.35); stroke-width: 1; transform-origin: 210px 86px; animation: ecoPulse 2.8s ease-in-out infinite; }
+.sg-eco-art .eco-dot { fill: #0B0C0D; stroke: rgba(255,255,255,.45); stroke-width: 1.2; }
+.sg-eco-art .eco-dot.on { fill: #008F85; stroke: none; }
+.sg-eco-art .eco-name { font-family: "Space Grotesk", "Manrope", sans-serif; font-size: 13px; font-weight: 600; fill: #fff; }
+.sg-eco-art .eco-name.mid, .eco-sub.mid { text-anchor: middle; }
+.sg-eco-art .eco-sub { font-size: 11px; fill: rgba(255,255,255,.5); }
+.sg-eco-art .eco-sub.on { fill: #22d3c5; }
+.sg-eco-art .eco-cap { text-anchor: middle; font-size: 10px; letter-spacing: 1.5px; fill: rgba(255,255,255,.4); }
+@keyframes ecoSpin { to { transform: rotate(360deg); } }
+@keyframes ecoPulse { 0%, 100% { transform: scale(1); opacity: 1; } 50% { transform: scale(1.18); opacity: .35; } }
+.sg-eco-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}.sg-eco-art{max-width:560px;width:100%;margin-inline:auto}.sg-eco-art .eco-svg{width:100%;height:auto;display:block;overflow:visible}.sg-eco-grid .sg-btn.ghost{color:#fff!important}.sg-eco-grid .sg-btn.ghost:hover{color:var(--sg-ink)!important}
+@media(max-width:860px){.sg-eco-grid{grid-template-columns:1fr;gap:32px}}
