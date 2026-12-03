@@ -1,0 +1,41 @@
+/* Shark Global no tema Ipanema: paleta, cantos e barra de topo (opcao 4). Hospedado no GitHub Pages. */
+:root{--sg-ink:#0B0C0D;--sg-green:#008F85;--sg-aqua:#22d3c5;--sg-line:#e3e8e6}
+.js-nubesdk-theme-ipanema .btn-primary,.js-nubesdk-theme-ipanema .btn.btn-primary{background:var(--sg-green)!important;border-color:var(--sg-green)!important;color:#fff!important;border-radius:999px!important}
+.js-nubesdk-theme-ipanema .btn-primary:hover{background:var(--sg-ink)!important;border-color:var(--sg-ink)!important}
+.js-nubesdk-theme-ipanema .card,.js-nubesdk-theme-ipanema .item-product,.js-nubesdk-theme-ipanema .product-item img{border-radius:16px}
+
+/* Barra de topo: lupa a esquerda, logo no meio, Menu suspenso a direita */
+.js-nubesdk-theme-ipanema .js-nav-desktop-container,.js-nubesdk-theme-ipanema .nav-desktop-container,.js-nubesdk-theme-ipanema .head-main .menu-container{display:none!important}
+.js-nubesdk-theme-ipanema .sg-menu{position:relative;display:inline-flex;align-items:center;margin-right:6px}
+.js-nubesdk-theme-ipanema .sg-menu-btn{display:inline-flex;align-items:center;gap:4px;background:transparent;border:0;cursor:pointer;font:inherit;font-size:.92rem;padding:10px 12px;border-radius:12px;color:inherit;min-height:44px}
+.js-nubesdk-theme-ipanema .sg-menu-btn:hover{background:rgba(0,0,0,.06)}
+.js-nubesdk-theme-ipanema .sg-menu-btn svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:transform .2s}
+.js-nubesdk-theme-ipanema .sg-menu.open .sg-menu-btn svg{transform:rotate(180deg)}
+.js-nubesdk-theme-ipanema .sg-menu-panel{position:absolute;right:0;top:calc(100% + 10px);min-width:220px;background:var(--sg-ink);border:1px solid rgba(255,255,255,.13);border-radius:16px;padding:8px;display:none;flex-direction:column;gap:2px;z-index:99990;box-shadow:0 18px 48px rgba(0,0,0,.25)}
+.js-nubesdk-theme-ipanema .sg-menu.open .sg-menu-panel{display:flex}
+.js-nubesdk-theme-ipanema .sg-menu-panel a{color:#fff!important;text-decoration:none;padding:12px 14px;border-radius:10px;font-size:.92rem;display:block}
+.js-nubesdk-theme-ipanema .sg-menu-panel a:hover{background:rgba(255,255,255,.1)}
+
+/* Secoes Shark Global */
+.sg-sec{padding:64px 20px;font-family:inherit}
+.sg-wrap{max-width:1180px;margin:0 auto}
+.sg-dark{background:var(--sg-ink);color:#fff}
+.sg-eyebrow{display:flex;align-items:center;gap:10px;color:var(--sg-aqua);font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;margin:0 0 16px}
+.sg-eyebrow:before{content:"";width:36px;height:1px;background:var(--sg-aqua)}
+.sg-h{font-size:clamp(2rem,6vw,4rem);line-height:1.02;letter-spacing:-.03em;margin:0 0 18px;font-weight:700}
+.sg-h2{font-size:clamp(1.6rem,4vw,2.6rem);line-height:1.08;letter-spacing:-.02em;margin:0 0 12px;font-weight:700}
+.sg-p{font-size:1.05rem;line-height:1.6;max-width:620px;margin:0 0 24px;opacity:.85}
+.sg-btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:999px;background:var(--sg-green);color:#fff!important;font-weight:700;text-decoration:none;font-size:.95rem}
+.sg-btn:hover{background:#fff;color:var(--sg-ink)!important}
+.sg-btn.ghost{background:transparent;border:1px solid rgba(255,255,255,.4)}
+.sg-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:28px}
+.sg-card{background:#fff;color:var(--sg-ink);border:1px solid var(--sg-line);border-radius:24px;padding:26px;text-decoration:none;display:block;min-height:190px;transition:border-color .2s,background .2s}
+.sg-card:hover{border-color:var(--sg-green);background:#f4faf9}
+.sg-card span{display:block;color:var(--sg-green);font-weight:700;font-size:.8rem;margin-bottom:26px}
+.sg-card h3{font-size:1.2rem;margin:0 0 8px}
+.sg-card p{margin:0;font-size:.92rem;line-height:1.5;color:#4b5654}
+.sg-eco{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-top:28px}
+.sg-eco div{border:1px solid rgba(255,255,255,.16);border-radius:20px;padding:22px;background:rgba(255,255,255,.04)}
+.sg-eco b{display:block;margin-bottom:6px}
+.sg-eco small{opacity:.7;line-height:1.5;display:block}
+@media(max-width:600px){.sg-sec{padding:44px 16px}}
