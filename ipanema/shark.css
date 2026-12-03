@@ -192,3 +192,6 @@ a.btn-whatsapp,.js-nubesdk-theme-ipanema a.btn-whatsapp{display:none!important}
 .product-group-benefits,.template-product .icon-text-item{border-radius:18px}
 /* cards de produto em geral */
 .js-item-product .item-image,.js-product-item-private .item-image,.js-item-product .product-item-image,.js-product-item-private img{border-radius:20px;overflow:hidden}
+.template-product .btn-variant,.template-product .js-variant-button{border-radius:999px!important;padding:10px 18px!important;font-weight:600;border-color:var(--sg-line)}
+.template-product .btn-variant.selected{background:var(--sg-ink)!important;color:#fff!important;border-color:var(--sg-ink)!important}
+.template-product .js-product-variants .form-select{border-radius:14px}
