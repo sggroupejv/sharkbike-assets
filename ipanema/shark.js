@@ -42,7 +42,7 @@
     var v2=sec('featured_products_2')||vit;var ref=sec('newsletter')||v2.nextSibling;
     ref.parentNode.insertBefore(eco,ref);ref.parentNode.insertBefore(sup,ref);
     if(v2&&v2!==vit)v2.style.display='none';
-    hero.addEventListener('click',function(e){if(e.target.closest('[data-sg-guide]')){var f=document.querySelector('#sa-root button, .sa-fab, #sa-fab');if(f)f.click()}});
+    hero.addEventListener('click',function(e){if(e.target.closest('[data-sg-guide]')){var f=document.getElementById('sa-fab');if(f)f.click()}});
   }
   function init(){css();montaMenu();montaHome();assistente()}
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
