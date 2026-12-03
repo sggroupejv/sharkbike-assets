@@ -30,7 +30,7 @@ var r=await fetch(API,{method:'POST',headers:{'content-type':'application/json',
 if(r.status===401){var p=prompt('Senha de teste:');if(p){sessionStorage.setItem('sharkPass',p);busy=false;ms.removeChild(d.parentNode);ms.removeChild(ms.lastChild);H.pop();return send(q)}erro(d,'Preciso da senha de teste para responder.');busy=false;return}
 if(r.status===429){erro(d,'Muitas mensagens em pouco tempo. Se preferir, fale com a equipe no WhatsApp: +55 11 93918-4023.');busy=false;return}
 var j=await r.json();if(!r.ok||!j.reply){erro(d,'Tive um problema para responder agora. Fale com a equipe no WhatsApp: +55 11 93918-4023.');busy=false;return}
-var o=split(j.reply);d.textContent=o.t;H.push({role:'assistant',content:j.reply});save();sug(o.s.length?o.s.slice(0,3).concat(['Falar com a equipe']):SUG0)
+var o=split(j.reply);d.textContent=o.t;H.push({role:'assistant',content:j.reply});save();sug(o.s.length?o.s.slice(0,3).filter(function(x){return x.toLowerCase().indexOf('falar com a equipe')<0}).concat(['Falar com a equipe']):SUG0)
 }catch(e){erro(d,'Sem conexão no momento. Tente de novo em instantes.')}
 busy=false;ms.scrollTop=ms.scrollHeight}
 document.getElementById('sa-f').onsubmit=function(e){e.preventDefault();send(t.value)};
