@@ -5,14 +5,14 @@
   function montaMenu(){
     var head=document.querySelector('header.js-header .head-main');
     if(!head||head.querySelector('.sg-menu'))return;
-    var alvo=head.querySelector('.utilities-group');
+    var alvo=head.querySelector('.header-account')||head.querySelector('.js-cart-widget')||head.querySelector('.utilities-group');
     if(!alvo)return;
     var box=document.createElement('div');box.className='sg-menu';
     var b=document.createElement('button');b.type='button';b.className='sg-menu-btn';b.setAttribute('aria-expanded','false');
     b.innerHTML='<span>Menu</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>';
     var p=document.createElement('nav');p.className='sg-menu-panel';p.setAttribute('aria-label','Menu principal');
     LINKS.forEach(function(l){var a=document.createElement('a');a.href=l[1];a.textContent=l[0];p.appendChild(a)});
-    box.append(b,p);alvo.insertBefore(box,alvo.firstChild);
+    box.append(b,p);alvo.parentNode.insertBefore(box,alvo);
     b.addEventListener('click',function(e){e.stopPropagation();var o=box.classList.toggle('open');b.setAttribute('aria-expanded',String(o))});
     document.addEventListener('click',function(e){if(!box.contains(e.target)){box.classList.remove('open');b.setAttribute('aria-expanded','false')}});
     document.addEventListener('keydown',function(e){if(e.key==='Escape'){box.classList.remove('open');b.setAttribute('aria-expanded','false')}});
