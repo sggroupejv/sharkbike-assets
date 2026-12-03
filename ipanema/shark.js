@@ -21,6 +21,7 @@
     if(document.getElementById('sa-root')||document.getElementById('sg-assistente'))return;
     var s=document.createElement('script');s.id='sg-assistente';s.src='https://sggroupejv.github.io/sharkbike-assets/assistant.js?v=3';s.defer=true;document.body.appendChild(s);
   }
-  function init(){montaMenu();assistente()}
+  function css(){if(document.getElementById('sg-css'))return;var l=document.createElement('link');l.id='sg-css';l.rel='stylesheet';l.href='https://sggroupejv.github.io/sharkbike-assets/ipanema/shark.css?v=1';document.head.appendChild(l)}
+  function init(){css();montaMenu();assistente()}
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
 })();
