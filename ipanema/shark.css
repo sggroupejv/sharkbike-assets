@@ -153,3 +153,17 @@ a.btn-whatsapp,.js-nubesdk-theme-ipanema a.btn-whatsapp{display:none!important}
 .sg-foot-bottom{margin-top:56px;padding:20px 0;border-top:1px solid rgba(255,255,255,.1);color:rgba(255,255,255,.4);font-size:.75rem}
 .sg-foot-bottom span{font-size:.75rem;color:rgba(255,255,255,.4)!important}
 @media(max-width:860px){.sg-foot-grid{grid-template-columns:1fr;gap:30px}.sg-foot{padding-top:48px}}
+
+/* Sem newsletter; barra de topo em vidro cinza translucido; secoes maiores */
+#ns-section-newsletter{display:none!important}
+.js-nubesdk-theme-ipanema .head-main{background:rgba(38,40,42,.62)!important;-webkit-backdrop-filter:blur(16px) saturate(1.2);backdrop-filter:blur(16px) saturate(1.2);border:1px solid rgba(255,255,255,.14)}
+.sg-sec{padding:96px 24px}
+.sg-wrap{max-width:1240px}
+.sg-h2{font-size:clamp(2.2rem,5vw,4.2rem);line-height:1.02;letter-spacing:-.035em}
+.sg-sec .sg-p{font-size:1.15rem;max-width:560px}
+.sg-grid{gap:18px;margin-top:40px}
+.sg-card{min-height:270px;padding:32px;border-radius:28px}
+.sg-card span{font-size:.85rem;margin-bottom:52px}
+.sg-card h3{font-size:1.45rem;line-height:1.15;margin-bottom:12px}
+.sg-card p{font-size:1.02rem;line-height:1.5}
+@media(max-width:600px){.sg-sec{padding:60px 18px}.sg-card{min-height:200px}}
