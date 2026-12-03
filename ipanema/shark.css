@@ -75,3 +75,22 @@
 .sg-guia-in input{flex:1;border:1px solid var(--sg-line);border-radius:999px;padding:0 20px;min-height:48px;font:inherit;font-size:.95rem;min-width:0}
 .sg-guia-in button{width:48px;height:48px;border-radius:50%;border:0;background:var(--sg-ink);color:#fff;cursor:pointer}
 @media(max-width:860px){.sg-guia-grid{grid-template-columns:1fr}.sg-guia-ctx{display:none}.sg-guia-chat{min-height:420px;border-radius:22px}}
+
+/* Chat dentro da secao */
+.sg-guia-chat{display:block;min-height:0;border:0;box-shadow:none;background:transparent;overflow:visible}
+.sg-guia-chat #sa-pn.inline{position:static!important;display:flex!important;width:100%;height:600px;max-height:none;border-radius:30px;border:1px solid var(--sg-line);box-shadow:0 18px 48px rgba(0,0,0,.07)}
+.sg-guia-chat #sa-pn.inline #sa-x{display:none}
+.sg-guia-chat #sa-pn.inline .hd{padding:18px 22px;justify-content:space-between}
+.sg-guia-chat #sa-pn.inline .ms{padding:22px}
+@media(max-width:860px){.sg-guia-chat #sa-pn.inline{height:520px;border-radius:22px}}
+/* sem botao verde do WhatsApp */
+a.btn-whatsapp,.js-nubesdk-theme-ipanema a.btn-whatsapp{display:none!important}
+/* barra de topo flutuante (preta, acompanha a rolagem) */
+#ns-section-header{position:sticky;top:10px;z-index:9990;padding:0 14px;background:transparent!important}
+.js-nubesdk-theme-ipanema header.js-header{background:transparent!important}
+.js-nubesdk-theme-ipanema .head-main{background:#0B0C0D!important;color:#fff!important;border-radius:18px;border:1px solid rgba(255,255,255,.12);box-shadow:0 10px 30px rgba(0,0,0,.18)}
+.js-nubesdk-theme-ipanema .head-main a,.js-nubesdk-theme-ipanema .head-main button,.js-nubesdk-theme-ipanema .head-main .sg-menu-btn{color:#fff!important}
+.js-nubesdk-theme-ipanema .head-main svg:not(.sg-menu-btn svg){fill:currentColor}
+.js-nubesdk-theme-ipanema .head-main .logo-img,.js-nubesdk-theme-ipanema .head-main .logo img{filter:brightness(0) invert(1)}
+.js-nubesdk-theme-ipanema .sg-menu-btn:hover{background:rgba(255,255,255,.1)}
+.js-nubesdk-theme-ipanema .sg-menu-panel{background:#16181a}

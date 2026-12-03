@@ -19,7 +19,7 @@
   }
   function assistente(){
     if(document.getElementById('sa-root')||document.getElementById('sg-assistente'))return;
-    var s=document.createElement('script');s.id='sg-assistente';s.src='https://sggroupejv.github.io/sharkbike-assets/assistant.js?v=4';s.defer=true;document.body.appendChild(s);
+    var s=document.createElement('script');s.id='sg-assistente';s.src='https://sggroupejv.github.io/sharkbike-assets/assistant.js?v=5';s.defer=true;document.body.appendChild(s);
   }
   function css(){if(document.getElementById('sg-css'))return;var l=document.createElement('link');l.id='sg-css';l.rel='stylesheet';l.href='https://sggroupejv.github.io/sharkbike-assets/ipanema/shark.css?t='+Math.floor(Date.now()/60000);document.head.appendChild(l)}
 
@@ -48,13 +48,10 @@
 
   function guia(){
     if(document.getElementById('sg-guia'))return;var vit=sec('featured_products');if(!vit)return;
-    var op=['Cidade e trabalho','Passeios e lazer','Longas distâncias','Subidas e trajetos exigentes'];
+    
     var s=document.createElement('section');s.id='sg-guia';s.className='sg-sec sg-guia';
-    s.innerHTML='<div class="sg-wrap"><p class="sg-eyebrow dark">escolha assistida</p><div class="sg-guia-top"><h2 class="sg-h">Qual Shark combina<br>com a sua rotina?</h2><p class="sg-p">Conte como você pretende usar. Em poucos passos, filtramos o que realmente faz sentido.</p></div><div class="sg-guia-grid"><div class="sg-guia-ctx"><small>SG / 01</small><h3>Você não precisa decorar ficha técnica.</h3><p>O assistente traduz trajeto, distância, inclinação e prioridade em recomendações objetivas.</p><ul><li>Explicação em linguagem simples</li><li>Comparação entre modelos</li><li>Resumo pronto para o WhatsApp</li></ul></div><div class="sg-guia-chat"><div class="sg-guia-hd"><b>Assistente Shark</b><span>online agora</span></div><div class="sg-guia-ms"><p>Olá! Eu sou o Assistente Shark. Vou te ajudar a escolher sem complicação.</p><p>Para começar: onde você pretende usar sua bicicleta na maior parte do tempo?</p></div><div class="sg-guia-ch">'+op.map(function(o){return '<button type="button">'+o+'</button>'}).join('')+'</div><form class="sg-guia-in"><input placeholder="Pergunte ou escolha uma opção" aria-label="Pergunte ao Assistente Shark"><button type="submit" aria-label="Enviar">➤</button></form></div></div></div>';
+    s.innerHTML='<div class="sg-wrap"><p class="sg-eyebrow dark">escolha assistida</p><div class="sg-guia-top"><h2 class="sg-h">Qual Shark combina<br>com a sua rotina?</h2><p class="sg-p">Conte como você pretende usar. Em poucos passos, filtramos o que realmente faz sentido.</p></div><div class="sg-guia-grid"><div class="sg-guia-ctx"><small>SG / 01</small><h3>Você não precisa decorar ficha técnica.</h3><p>O assistente traduz trajeto, distância, inclinação e prioridade em recomendações objetivas.</p><ul><li>Explicação em linguagem simples</li><li>Comparação entre modelos</li><li>Resumo pronto para o WhatsApp</li></ul></div><div class="sg-guia-chat" id="sg-guia-chat"></div></div></div>';
     vit.parentNode.insertBefore(s,vit.previousElementSibling&&vit.previousElementSibling.classList.contains('sg-vit-h')?vit.previousElementSibling:vit);
-    function go(q){q=(q||'').trim();if(window.SharkAssistant)SharkAssistant.ask(q)}
-    s.querySelectorAll('.sg-guia-ch button').forEach(function(b){b.addEventListener('click',function(){go(b.textContent)})});
-    s.querySelector('form').addEventListener('submit',function(e){e.preventDefault();var i=this.querySelector('input');go(i.value);i.value=''});
   }
   function init(){css();montaMenu();montaHome();assistente()}
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
