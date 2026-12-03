@@ -6,7 +6,7 @@
 
 /* Barra de topo: lupa a esquerda, logo no meio, Menu suspenso a direita */
 .js-nubesdk-theme-ipanema .js-nav-desktop-container,.js-nubesdk-theme-ipanema .nav-desktop-container,.js-nubesdk-theme-ipanema .head-main .menu-container{display:none!important}
-.js-nubesdk-theme-ipanema .sg-menu{position:relative;display:inline-flex;align-items:center;margin-right:6px}
+.js-nubesdk-theme-ipanema .sg-menu{position:relative;display:inline-flex;align-items:center;margin-right:6px;grid-column:2;grid-row:1;justify-self:end;align-self:center}
 .js-nubesdk-theme-ipanema .sg-menu-btn{display:inline-flex;align-items:center;gap:4px;background:transparent;border:0;cursor:pointer;font:inherit;font-size:.92rem;padding:10px 12px;border-radius:12px;color:inherit;min-height:44px}
 .js-nubesdk-theme-ipanema .sg-menu-btn:hover{background:rgba(0,0,0,.06)}
 .js-nubesdk-theme-ipanema .sg-menu-btn svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:transform .2s}
