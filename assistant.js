@@ -15,7 +15,7 @@ function save(){try{localStorage.setItem(KEY,JSON.stringify({t:Date.now(),h:H.sl
 function senha(){try{return sessionStorage.getItem('sharkPass')||''}catch(e){return ''}}
 function add(c,x){var r=document.createElement('div');r.className='r '+c;if(c==='a'){var im=document.createElement('img');im.src=IMG;im.alt='';r.appendChild(im)}var d=document.createElement('div');d.className='b';d.textContent=x;r.appendChild(d);ms.appendChild(r);ms.scrollTop=ms.scrollHeight;return d}
 function sug(l){ch.innerHTML='';l.forEach(function(s){var b=document.createElement('button');b.type='button';b.textContent=s;b.onclick=function(){send(s)};ch.appendChild(b)})}
-function split(txt){var m=txt.match(/\[\[\s*sugest[^:]*:([^\]]*)\]\]/i),s=[];if(m){s=m[1].split('|').map(function(x){return x.trim()}).filter(Boolean).slice(0,4)}return{t:txt.replace(/\[\[[\s\S]*?\]\]/g,'').trim(),s:s}}
+function split(txt){var m=txt.match(/\[\[\s*sugest[^:]*:([^\]]*)\]\]/i),s=[];if(m){s=m[1].split('|').map(function(x){return x.trim()}).filter(Boolean).slice(0,4)}return{t:txt.replace(/\[\[[\s\S]*?\]\]/g,'').replace(/\[\[[\s\S]*$/,'').trim(),s:s}}
 function start(){ms.innerHTML='';add('a','Oi! Eu sou o Shark Assistant. Como posso te ajudar?');
 H.forEach(function(m){if(m.role==='user')add('u',m.content);else add('a',split(m.content).t)});
 var last=H.length&&H[H.length-1];sug(last&&last.role==='assistant'&&split(last.content).s.length?split(last.content).s:SUG0)}
