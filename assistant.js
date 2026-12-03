@@ -39,6 +39,7 @@ var o=split(j.reply);d.textContent=o.t;H.push({role:'assistant',content:j.reply}
 busy=false;ms.scrollTop=ms.scrollHeight}
 document.getElementById('sa-f').onsubmit=function(e){e.preventDefault();send(t.value)};
 document.getElementById('sa-fab').onclick=function(){pn.classList.toggle('open');if(!ms.children.length){load();start()}};
+window.SharkAssistant={ask:function(q){if(!pn.classList.contains('open')){pn.classList.add('open');if(!ms.children.length){load();start()}}if(q)setTimeout(function(){send(q)},350)}};
 document.getElementById('sa-x').onclick=function(){pn.classList.remove('open')};
 function reset(){H=[];try{localStorage.removeItem(KEY)}catch(e){}start()}
 document.getElementById('sa-rs').onclick=reset;document.getElementById('sa-ap').onclick=reset;
