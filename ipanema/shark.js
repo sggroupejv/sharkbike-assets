@@ -21,6 +21,7 @@
     if(document.getElementById('sa-root')||document.getElementById('sg-assistente'))return;
     var s=document.createElement('script');s.id='sg-assistente';s.src='https://sggroupejv.github.io/sharkbike-assets/assistant.js?v=5';s.defer=true;document.body.appendChild(s);
   }
+  function fonte(){if(document.getElementById('sg-font'))return;var l=document.createElement('link');l.id='sg-font';l.rel='stylesheet';l.href='https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&display=swap';document.head.appendChild(l)}
   function css(){if(document.getElementById('sg-css'))return;var l=document.createElement('link');l.id='sg-css';l.rel='stylesheet';l.href='https://sggroupejv.github.io/sharkbike-assets/ipanema/shark.css?t='+Math.floor(Date.now()/60000);document.head.appendChild(l)}
 
   var B='https://sggroupejv.github.io/sharkbike-assets/ipanema/';
@@ -53,6 +54,6 @@
     s.innerHTML='<div class="sg-wrap"><p class="sg-eyebrow dark">escolha assistida</p><div class="sg-guia-top"><h2 class="sg-h">Qual Shark combina<br>com a sua rotina?</h2><p class="sg-p">Conte como você pretende usar. Em poucos passos, filtramos o que realmente faz sentido.</p></div><div class="sg-guia-grid"><div class="sg-guia-ctx"><small>SG / 01</small><h3>Você não precisa decorar ficha técnica.</h3><p>O assistente traduz trajeto, distância, inclinação e prioridade em recomendações objetivas.</p><ul><li>Explicação em linguagem simples</li><li>Comparação entre modelos</li><li>Resumo pronto para o WhatsApp</li></ul></div><div class="sg-guia-chat" id="sg-guia-chat"></div></div></div>';
     vit.parentNode.insertBefore(s,vit.previousElementSibling&&vit.previousElementSibling.classList.contains('sg-vit-h')?vit.previousElementSibling:vit);
   }
-  function init(){css();montaMenu();montaHome();assistente()}
+  function init(){fonte();css();montaMenu();montaHome();assistente()}
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
 })();

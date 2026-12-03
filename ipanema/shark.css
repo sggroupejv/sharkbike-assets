@@ -117,3 +117,16 @@ a.btn-whatsapp,.js-nubesdk-theme-ipanema a.btn-whatsapp{display:none!important}
 @keyframes ecoPulse { 0%, 100% { transform: scale(1); opacity: 1; } 50% { transform: scale(1.18); opacity: .35; } }
 .sg-eco-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}.sg-eco-art{max-width:560px;width:100%;margin-inline:auto}.sg-eco-art .eco-svg{width:100%;height:auto;display:block;overflow:visible}.sg-eco-grid .sg-btn.ghost{color:#fff!important}.sg-eco-grid .sg-btn.ghost:hover{color:var(--sg-ink)!important}
 @media(max-width:860px){.sg-eco-grid{grid-template-columns:1fr;gap:32px}}
+
+/* Tipografia e cartao escuro mais cheio */
+.sg-h,.sg-h2,.sg-guia-ctx h3,.sg-card h3,.sg-eco-art .eco-name{font-family:"Space Grotesk",system-ui,sans-serif}
+.sg-h{font-size:clamp(2.2rem,5vw,3.6rem);letter-spacing:-.035em}
+.sg-guia-ctx{padding:44px;position:relative;overflow:hidden;justify-content:flex-start}
+.sg-guia-ctx:after{content:"";position:absolute;width:260px;height:260px;border:1px solid rgba(34,211,197,.22);border-radius:50%;right:-110px;bottom:-110px}
+.sg-guia-ctx small{font-size:.8rem}
+.sg-guia-ctx h3{margin:72px 0 20px;font-size:clamp(2rem,3.2vw,2.9rem);line-height:1.04;letter-spacing:-.03em}
+.sg-guia-ctx p{font-size:1.08rem;line-height:1.55;margin:0 0 30px}
+.sg-guia-ctx ul{margin-top:auto;padding-top:26px}
+.sg-guia-ctx li{font-size:1rem;margin:14px 0}
+.sg-guia-chat #sa-pn.inline{height:640px}
+@media(max-width:860px){.sg-guia-ctx{display:block;padding:32px}.sg-guia-ctx h3{margin-top:40px}}
