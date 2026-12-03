@@ -54,6 +54,13 @@
     s.innerHTML='<div class="sg-wrap"><p class="sg-eyebrow dark">escolha assistida</p><div class="sg-guia-top"><h2 class="sg-h">Qual Shark combina<br>com a sua rotina?</h2><p class="sg-p">Conte como você pretende usar. Em poucos passos, filtramos o que realmente faz sentido.</p></div><div class="sg-guia-grid"><div class="sg-guia-ctx"><small>SG / 01</small><h3>Você não precisa decorar ficha técnica.</h3><p>O assistente traduz trajeto, distância, inclinação e prioridade em recomendações objetivas.</p><ul><li>Explicação em linguagem simples</li><li>Comparação entre modelos</li><li>Resumo pronto para o WhatsApp</li></ul></div><div class="sg-guia-chat" id="sg-guia-chat"></div></div></div>';
     vit.parentNode.insertBefore(s,vit.previousElementSibling&&vit.previousElementSibling.classList.contains('sg-vit-h')?vit.previousElementSibling:vit);
   }
-  function init(){fonte();css();montaMenu();montaHome();assistente()}
+
+  function rodape(){
+    var rows=document.querySelector('footer .footer-rows');if(!rows||document.getElementById('sg-foot'))return;
+    var f=document.createElement('div');f.id='sg-foot';f.className='sg-foot';
+    f.innerHTML='<div class="sg-wrap sg-foot-grid"><div class="sg-foot-brand"><img src="'+B+'logo-horizontal-branco.png" alt="Shark Global Group" width="906" height="269"><p>Tecnologia em movimento.</p></div><div><strong>Explorar</strong><a href="/produtos/">Produtos</a><a href="/quem-somos/">Sobre a Shark</a><a href="/garantia/">Suporte</a></div><div><strong>Contato</strong><a href="mailto:contato@sharkbike.com.br">contato@sharkbike.com.br</a><a href="tel:+5511939184023">+55 11 93918-4023</a><span>Santo André · SP</span></div></div><div class="sg-wrap sg-foot-bottom"><span>SHARK GLOBAL GROUP LTDA · CNPJ 57.426.936/0001-04</span></div>';
+    rows.insertBefore(f,rows.firstChild);
+  }
+  function init(){fonte();css();montaMenu();montaHome();rodape();assistente()}
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
 })();
