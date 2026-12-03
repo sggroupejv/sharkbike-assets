@@ -94,3 +94,5 @@ a.btn-whatsapp,.js-nubesdk-theme-ipanema a.btn-whatsapp{display:none!important}
 .js-nubesdk-theme-ipanema .head-main .logo-img,.js-nubesdk-theme-ipanema .head-main .logo img{filter:brightness(0) invert(1)}
 .js-nubesdk-theme-ipanema .sg-menu-btn:hover{background:rgba(255,255,255,.1)}
 .js-nubesdk-theme-ipanema .sg-menu-panel{background:#16181a}
+.js-nubesdk-theme-ipanema .head-main .header-icon svg,.js-nubesdk-theme-ipanema .head-main .search-trigger svg{fill:#fff!important;color:#fff!important}
+.js-nubesdk-theme-ipanema .head-main .header-icon{color:#fff!important}
