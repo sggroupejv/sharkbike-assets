@@ -31,7 +31,7 @@ names.forEach(function(raw){var k=String(raw).toLowerCase().replace(/[^a-z0-9]/g
 var c=document.createElement('a');c.className='pc';c.href=SB+it[1];c.target='_blank';c.rel='noopener';
 var im=document.createElement('img');im.src=IMGB+it[2]+'-480-0.webp';im.alt=it[0];im.loading='lazy';
 var h=document.createElement('b');h.textContent=it[0];var s=document.createElement('span');s.textContent='Ver e comprar';c.append(im,h,s);box.appendChild(c)});
-if(box.children.length){var r=document.createElement('div');r.className='r pgw';r.appendChild(box);ms.appendChild(r);ms.scrollTop=ms.scrollHeight}}
+if(box.children.length){var r=document.createElement('div');r.className='pgw';r.appendChild(box);ms.appendChild(r);ms.scrollTop=ms.scrollHeight}}
 function start(){ms.innerHTML='';add('a','Oi! Eu sou o Assistente Shark. Como posso te ajudar?');
 var uc=0,lu='';H.forEach(function(m){if(m.role==='user'){uc++;lu=m.content;add('u',m.content)}else{var o=split(m.content);add('a',o.t);cards(podeCards(uc,lu)?o.p:[])}});
 var last=H.length&&H[H.length-1];sug(last&&last.role==='assistant'&&split(last.content).s.length?split(last.content).s:SUG0)}
