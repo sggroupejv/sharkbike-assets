@@ -19,7 +19,7 @@
   }
   function assistente(){
     if(document.getElementById('sa-root')||document.getElementById('sg-assistente'))return;
-    var s=document.createElement('script');s.id='sg-assistente';s.src='https://sggroupejv.github.io/sharkbike-assets/assistant.js?v=7';s.defer=true;document.body.appendChild(s);
+    var s=document.createElement('script');s.id='sg-assistente';s.src='https://sggroupejv.github.io/sharkbike-assets/assistant.js?v=8';s.defer=true;document.body.appendChild(s);
   }
   function fonte(){if(document.getElementById('sg-font'))return;var l=document.createElement('link');l.id='sg-font';l.rel='stylesheet';l.href='https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&display=swap';document.head.appendChild(l)}
   function css(){if(document.getElementById('sg-css'))return;var l=document.createElement('link');l.id='sg-css';l.rel='stylesheet';l.href='https://sggroupejv.github.io/sharkbike-assets/ipanema/shark.css?t='+Math.floor(Date.now()/60000);document.head.appendChild(l)}
@@ -61,6 +61,13 @@
     f.innerHTML='<div class="sg-wrap sg-foot-grid"><div class="sg-foot-brand"><img src="'+B+'logo-horizontal-branco.png" alt="Shark Global Group" width="906" height="269"><p>Tecnologia em movimento.</p></div><div><strong>Explorar</strong><a href="/produtos/">Produtos</a><a href="/quem-somos/">Sobre a Shark</a><a href="/garantia/">Suporte</a></div><div><strong>Contato</strong><a href="mailto:contato@sharkbike.com.br">contato@sharkbike.com.br</a><a href="tel:+5511939184023">+55 11 93918-4023</a><span>Santo André · SP</span></div></div><div class="sg-wrap sg-foot-bottom"><span>SHARK GLOBAL GROUP LTDA · CNPJ 57.426.936/0001-04</span></div>';
     rows.insertBefore(f,rows.firstChild);
   }
-  function init(){fonte();css();montaMenu();montaHome();rodape();assistente()}
+
+  function fixaTopo(){
+    var h=document.getElementById('ns-section-header');if(!h||document.getElementById('sg-top-spacer'))return;
+    var sp=document.createElement('div');sp.id='sg-top-spacer';h.parentNode.insertBefore(sp,h);
+    function ajusta(){sp.style.height=h.getBoundingClientRect().height+'px'}
+    ajusta();if(window.ResizeObserver)new ResizeObserver(ajusta).observe(h);window.addEventListener('resize',ajusta);setTimeout(ajusta,600);
+  }
+  function init(){fonte();css();montaMenu();fixaTopo();montaHome();rodape();assistente()}
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
 })();
