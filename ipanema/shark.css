@@ -200,3 +200,6 @@ a.btn-whatsapp,.js-nubesdk-theme-ipanema a.btn-whatsapp{display:none!important}
 #ns-section-header{position:fixed!important;top:0!important;left:0;right:0;width:100%;padding:0!important;margin:0!important;z-index:9990}
 .js-nubesdk-theme-ipanema .head-main{border-radius:0!important;border-width:0 0 1px 0!important;box-shadow:0 6px 24px rgba(0,0,0,.12)}
 #sg-top-spacer{display:block;width:100%}
+
+.sg-hero-media video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:67% center}
+@media(max-width:600px){.sg-hero-media video{object-position:64% center}}

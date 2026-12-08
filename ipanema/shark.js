@@ -33,6 +33,14 @@
     hero.style.setProperty('--sg-hero','url('+B+'hero.webp)');
     hero.innerHTML='<div class="sg-hero-media"></div><div class="sg-wrap sg-hero-in"><p class="sg-eyebrow">Shark Bike · primeira vertical</p><h1 class="sg-h">Mobilidade para quem está sempre em movimento.</h1><p class="sg-p">Tecnologia, autonomia e suporte em uma experiência simples. Você conta o trajeto; a Shark encontra o modelo certo.</p><div class="sg-actions"><button type="button" class="sg-btn" data-sg-guide>Encontrar meu modelo</button><a class="sg-btn ghost" href="/produtos/">Ver produtos</a></div></div>';
     slide.parentNode.insertBefore(hero,slide);
+    try{
+      if(!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)){
+        var V=B+'../video/',m=hero.querySelector('.sg-hero-media'),vd=document.createElement('video');
+        vd.muted=true;vd.loop=true;vd.playsInline=true;vd.autoplay=true;vd.preload='metadata';vd.setAttribute('muted','');vd.setAttribute('playsinline','');vd.setAttribute('aria-hidden','true');vd.poster=V+'hero-desktop-poster.jpg';
+        vd.innerHTML='<source src="'+V+'hero-desktop.mp4" type="video/mp4" media="(min-width: 768px)"><source src="'+V+'hero-mobile-lento.mp4" type="video/mp4">';
+        m.appendChild(vd);var pl=vd.play();if(pl&&pl.catch)pl.catch(function(){});
+      }
+    }catch(e){}
     ['slideshow','featured_categories_images','banners_two_columns','featured_categories_pills','banners_one_column','faq','icon_text'].forEach(function(i){var e=sec(i);if(e)e.style.display='none'});
     var vit=sec('featured_products');
     if(vit&&!vit.querySelector('.sg-vit-h')){var h=document.createElement('div');h.className='sg-wrap sg-vit-h';h.innerHTML='<p class="sg-eyebrow dark">nossos modelos</p><h2 class="sg-h2">Escolha a sua Shark.</h2>';vit.parentNode.insertBefore(h,vit)}
