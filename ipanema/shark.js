@@ -19,7 +19,7 @@
   }
   function assistente(){
     if(document.getElementById('sa-root')||document.getElementById('sg-assistente'))return;
-    var s=document.createElement('script');s.id='sg-assistente';s.src='https://sggroupejv.github.io/sharkbike-assets/assistant.js?v=9';s.defer=true;document.body.appendChild(s);
+    var s=document.createElement('script');s.id='sg-assistente';s.src='https://sggroupejv.github.io/sharkbike-assets/assistant.js?v=10';s.defer=true;document.body.appendChild(s);
   }
   function fonte(){if(document.getElementById('sg-font'))return;var l=document.createElement('link');l.id='sg-font';l.rel='stylesheet';l.href='https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&display=swap';document.head.appendChild(l)}
   function css(){if(document.getElementById('sg-css'))return;var l=document.createElement('link');l.id='sg-css';l.rel='stylesheet';l.href='https://sggroupejv.github.io/sharkbike-assets/ipanema/shark.css?t='+Math.floor(Date.now()/60000);document.head.appendChild(l)}
