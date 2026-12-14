@@ -72,3 +72,10 @@ textarea.form-control{border-radius:var(--moc-r)}
  #moc-hero h1{font-size:2.125rem}
  #moc-hero .moc-sub{font-size:1rem}
 }
+
+/* Botao Comprar sempre na mesma linha (cards com e sem variacao de cor) */
+.js-swiper-products-slider{align-items:stretch}
+.js-swiper-products-slider>.js-item-product,.js-item-product.js-product-item-private{display:flex;flex-direction:column;align-self:stretch;height:auto}
+.js-item-product .product-item-information{display:flex;flex-direction:column;flex:1 1 auto}
+.js-item-product .product-item-information>.product-item-link{flex:1 1 auto;display:block}
+.js-item-product .js-item-submit-container{margin-top:auto;padding-top:10px}
