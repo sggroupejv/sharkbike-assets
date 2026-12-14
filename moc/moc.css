@@ -291,3 +291,7 @@ body.template-home{position:relative}
  body.template-home.moc-hdr2 header.js-header .header-cart .header-utility{background:#111!important;border-radius:50%!important;width:40px!important;height:40px!important;display:inline-flex!important;align-items:center;justify-content:center;padding:0!important}
  body.template-home.moc-hdr2 header.js-header .header-cart{width:40px!important;height:40px!important;display:grid!important;place-items:center}
 }
+
+/* ===== Carrinho: campo de CEP arredondado dos dois lados ===== */
+body .input-append{display:flex!important;gap:8px!important;align-items:stretch!important}
+body .input-append input.js-shipping-input.form-control,body .input-append .js-shipping-input{border-radius:999px!important;padding-left:18px!important;border-top-right-radius:999px!important;border-bottom-right-radius:999px!important}
