@@ -39,6 +39,14 @@
     s.innerHTML='<h2>Compre sem medo.</h2><ul>'+it.map(function(x){return '<li><i>'+x[0]+'</i><strong>'+x[1]+'</strong><span>'+x[2]+'</span></li>'}).join('')+'</ul>';
     ref.parentNode.insertBefore(s,ref.nextSibling);
   }
+  function pdp(){
+    if(!document.body.classList.contains('template-product')||document.getElementById('moc-pdp-trust'))return;
+    var f=document.querySelector('form.js-product-form');if(!f)return;
+    var it=[[I.troca,'Troca grátis em 7 dias'],[I.gar,'Garantia de 120 dias'],[I.ent,'Entrega no mesmo dia em SP'],[I.sun,'Proteção UV400']];
+    var u=document.createElement('ul');u.id='moc-pdp-trust';
+    u.innerHTML=it.map(function(x){return '<li><i>'+x[0]+'</i><span>'+x[1]+'</span></li>'}).join('');
+    f.parentNode.insertBefore(u,f.nextSibling);
+  }
   var CNPJ={razao:'',numero:''}; /* preencher quando o CNPJ correto for confirmado */
   function footer(){
     if(!CNPJ.numero||document.getElementById('moc-cnpj'))return;
@@ -47,6 +55,6 @@
     p.textContent=(CNPJ.razao?CNPJ.razao+' · ':'')+'CNPJ '+CNPJ.numero;
     f.appendChild(p);
   }
-  function go(){if(/[?&]hdr=2/.test(location.search))document.body.classList.add('moc-hdr2');css();hero();why();footer()}
+  function go(){if(/[?&]hdr=2/.test(location.search))document.body.classList.add('moc-hdr2');css();hero();why();pdp();footer()}
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();
 })();

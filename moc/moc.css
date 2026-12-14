@@ -296,3 +296,10 @@ body.template-home{position:relative}
 body .input-append{display:flex!important;gap:8px!important;align-items:stretch!important}
 body .input-append input.js-shipping-input.form-control,body .input-append .js-shipping-input{border-radius:999px!important;padding-left:18px!important;border-top-right-radius:999px!important;border-bottom-right-radius:999px!important}
 body .input-append .js-calculate-shipping.btn{border-radius:999px!important;border:1px solid rgba(17,17,17,.25)!important;margin-left:0!important;padding-left:20px!important;padding-right:20px!important}
+
+/* ===== Pagina de produto: selos de confianca abaixo do Comprar ===== */
+#moc-pdp-trust{list-style:none;margin:14px 0 4px;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+#moc-pdp-trust li{display:flex;align-items:center;gap:8px;background:#f6f4ef;border-radius:14px;padding:10px 12px;font-size:13px;font-weight:600;line-height:1.2;color:#111;min-height:44px}
+#moc-pdp-trust li i{display:inline-flex;flex:none;width:20px;height:20px}
+#moc-pdp-trust li i svg{width:20px;height:20px}
+@media(max-width:359px){#moc-pdp-trust{grid-template-columns:1fr}}
