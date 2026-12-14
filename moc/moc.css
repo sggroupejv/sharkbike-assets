@@ -55,3 +55,20 @@ textarea.form-control{border-radius:var(--moc-r)}
 /* margem lateral igual a do hero */
 #ns-section-categories_2,#ns-section-products_3,#ns-section-new_4,#ns-section-sale_5{padding-left:12px;padding-right:12px}
 @media(max-width:767px){#ns-section-categories_2,#ns-section-products_3,#ns-section-new_4,#ns-section-sale_5{padding-left:8px;padding-right:8px}}
+
+/* ===== Hero v4 (briefing: hierarquia forte, texto em HTML) ===== */
+#moc-hero{min-height:min(82vh,720px);font-family:inherit}
+#moc-hero:after{background:linear-gradient(to top,rgba(0,0,0,.65) 0,rgba(0,0,0,0) 55%)}
+#moc-hero .moc-in{padding:0 48px 48px}
+#moc-hero .moc-eyebrow{font-size:.8rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#fff;margin:0 0 12px}
+#moc-hero h1{font-size:clamp(2.2rem,4.5vw,4rem);font-weight:800;line-height:1.02;letter-spacing:-.02em;text-transform:uppercase;max-width:900px;margin:0 0 14px;color:#fff}
+#moc-hero .moc-sub{font-size:1.25rem;font-weight:500;margin:0 0 6px;color:#fff}
+#moc-hero .moc-fine{display:block;font-size:.875rem;font-weight:400;opacity:.8;margin:0 0 24px;color:#fff}
+#moc-hero .moc-btn{height:52px;padding:0 32px;display:inline-flex;align-items:center;font-weight:700;background:#fff;color:#000;transition:background .2s}
+#moc-hero .moc-btn:hover{background:#e4e4e4}
+@media(max-width:767px){
+ #moc-hero{min-height:0;aspect-ratio:4/5;max-height:85svh}
+ #moc-hero .moc-in{padding:0 24px 24px}
+ #moc-hero h1{font-size:2.125rem}
+ #moc-hero .moc-sub{font-size:1rem}
+}
