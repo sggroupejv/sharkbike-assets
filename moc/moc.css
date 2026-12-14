@@ -254,3 +254,15 @@ body.template-home{position:relative}
 
 /* ===== Sem setas sobre os cards (carrossel de produtos) ===== */
 .js-swiper-products-list-prev,.js-swiper-products-list-next,.js-item-product .slider-arrow,.js-item-product .swiper-button-prev,.js-item-product .swiper-button-next{display:none!important}
+
+/* ===== Desktop largo: secoes de produtos com largura maxima, cards menores e texto proporcional ===== */
+@media (min-width:1200px){
+  body.template-home #ns-section-categories_2,
+  body.template-home #ns-section-products_3,
+  body.template-home #ns-section-new_4,
+  body.template-home #ns-section-sale_5{max-width:1360px!important;margin-left:auto!important;margin-right:auto!important}
+  .js-item-product .product-item-name{font-size:15px!important}
+  .js-item-product .product-item-price{font-size:19px!important}
+  .js-item-product .product-item-price-compare{font-size:13px!important}
+  .js-item-product .js-item-submit-container .btn,.js-item-product .js-item-submit-container button{font-size:14px!important}
+}
