@@ -200,3 +200,6 @@ body.template-home{position:relative}
 /* cards sem bolinhas de cor reservam a mesma linha */
 .js-item-product .product-item-link:not(:has(.product-item-colors-container))::before{content:"";display:block;order:1;height:28px;flex:none}
 .js-item-product .product-item-colors-container{height:28px!important;min-height:28px!important;margin:0!important;padding:0!important;box-sizing:border-box;overflow:hidden}
+/* mesmo bloco de texto e mesmo botao em todos os cards */
+.js-item-product .product-item-information>.product-item-link{min-height:154px}
+.js-item-product .js-item-submit-container{flex:none!important;height:38px;margin-top:auto;padding-top:0!important}
