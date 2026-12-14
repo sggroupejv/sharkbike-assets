@@ -34,7 +34,7 @@
   function why(){
     if(!document.body.classList.contains('template-home')||document.getElementById('moc-why'))return;
     var ref=document.getElementById('ns-section-products_3');if(!ref)return;
-    var it=[[I.sun,'Proteção UV400','Bloqueia UVA e UVB'],[I.gar,'Garantia 120 dias','Em todos os óculos'],[I.troca,'Troca grátis 7 dias','Após o recebimento'],[I.ent,'Hoje em SP','Pedidos até 12h']];
+    var it=[[I.sun,'Proteção UV400','Bloqueia UVA e UVB'],[I.gar,'Garantia 120 dias','Em todos os óculos'],[I.troca,'Troca grátis 7 dias','Após o recebimento'],[I.ent,'Mesmo dia em SP','Entrega em São Paulo']];
     var s=document.createElement('section');s.id='moc-why';
     s.innerHTML='<h2>Compre sem medo.</h2><ul>'+it.map(function(x){return '<li><i>'+x[0]+'</i><strong>'+x[1]+'</strong><span>'+x[2]+'</span></li>'}).join('')+'</ul>';
     ref.parentNode.insertBefore(s,ref.nextSibling);
