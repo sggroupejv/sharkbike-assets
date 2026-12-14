@@ -137,3 +137,27 @@ body.template-home{position:relative}
 @media (min-width:768px){body.template-home header.js-header .js-head-main{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr)!important}}
 @media (max-width:767px){body.template-home header.js-header .js-head-main{left:16px!important;right:16px!important;top:16px!important;padding:0 10px!important}}
 @media (max-width:767px){body.template-home header.js-header .js-head-main{width:auto!important;max-width:none!important;box-sizing:border-box}}
+
+/* ===== header de vidro: logo a esquerda, menu centro, icones a direita (768/1024/1440/320) ===== */
+@media (min-width:768px){
+  body.template-home header.js-header .js-head-main{grid-template-columns:auto 1fr auto!important}
+  body.template-home header.js-header .logo-container{grid-column:1!important;width:104px!important}
+  body.template-home header.js-header .nav-desktop-container{grid-column:2!important;justify-self:center!important}
+  body.template-home header.js-header .utilities-group{grid-column:3!important;gap:16px!important}
+}
+@media (min-width:768px) and (max-width:1199px){
+  body.template-home header.js-header .nav-desktop a,
+  body.template-home header.js-header .nav-desktop-container a{font-size:11px!important;letter-spacing:.04em!important}
+  body.template-home header.js-header .nav-main-item{padding-right:12px!important}
+}
+@media (min-width:768px) and (max-width:899px){
+  body.template-home header.js-header .js-head-main{padding:6px 16px!important;width:calc(100% - 24px)!important}
+  body.template-home header.js-header .logo-container{width:76px!important}
+  body.template-home header.js-header .nav-main-item{padding-right:8px!important}
+  body.template-home header.js-header .nav-desktop a,
+  body.template-home header.js-header .nav-desktop-container a{font-size:10.5px!important;letter-spacing:.02em!important}
+  body.template-home header.js-header .utilities-group{gap:12px!important}
+}
+@media (max-width:767px){
+  body.template-home header.js-header .head-row{padding:10px 16px!important;column-gap:10px!important}
+}
