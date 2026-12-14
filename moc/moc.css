@@ -197,3 +197,5 @@ body.template-home{position:relative}
 .js-item-product .product-item-discount{grid-column:2;grid-row:2;justify-self:start;line-height:26px}
 .js-item-product .product-item-payment-discount{order:4}
 .js-item-product .js-item-submit-container{padding-top:12px}
+/* cards sem bolinhas de cor reservam a mesma linha */
+.js-item-product .product-item-link:not(:has(.product-item-colors-container))::before{content:"";display:block;order:1;height:28px;flex:none}
