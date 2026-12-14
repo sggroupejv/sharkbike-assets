@@ -11,7 +11,7 @@
     var mob=window.matchMedia&&matchMedia('(max-width:767px)').matches;
     var s=document.createElement('section');s.id='moc-hero';
     s.style.setProperty('--moc-poster','url('+B+(mob?'hero-mobile-poster.jpg':'hero-desktop-v2-poster.jpg')+')');
-    s.innerHTML='<div class="moc-media"></div><div class="moc-in"><span class="moc-eyebrow">Promoção de dezembro</span><h1>2 óculos por R$ 149,90</h1><p class="moc-sub">Proteção UV400 · Entrega no mesmo dia em SP</p><small class="moc-fine">Em modelos selecionados</small><div class="moc-actions"><a class="moc-btn" href="/produtos/">Monte sua dupla</a></div></div>';
+    s.innerHTML='<div class="moc-media"></div><div class="moc-in"><span class="moc-eyebrow">Promoção de dezembro</span><h1>2 óculos por <span class="moc-nw">R$&nbsp;149,90</span></h1><p class="moc-sub">Óculos a partir de R$ 99</p><small class="moc-fine">Em modelos selecionados</small><div class="moc-actions"><a class="moc-btn" href="/produtos/">Monte sua dupla</a></div></div>';
     slide.parentNode.insertBefore(s,slide);
     slide.style.display='none';
     var t=document.createElement('section');t.id='moc-trust';

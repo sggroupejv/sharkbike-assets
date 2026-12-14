@@ -79,3 +79,17 @@ textarea.form-control{border-radius:var(--moc-r)}
 .js-item-product .product-item-information{display:flex;flex-direction:column;flex:1 1 auto}
 .js-item-product .product-item-information>.product-item-link{flex:1 1 auto;display:block}
 .js-item-product .js-item-submit-container{margin-top:auto;padding-top:10px}
+
+/* ===== Hero v5 (ajustes finais) ===== */
+#moc-hero:after{background:linear-gradient(to top,rgba(0,0,0,.70) 0%,rgba(0,0,0,.35) 45%,rgba(0,0,0,0) 75%)}
+#moc-hero .moc-nw{white-space:nowrap}
+#moc-hero .moc-eyebrow{font-size:14px;font-weight:700}
+#moc-hero .moc-fine{font-size:15px;opacity:.9}
+#moc-hero .moc-btn{background:#fff!important;color:#000!important;font-weight:700;opacity:1;border-radius:999px}
+@media(max-width:767px){
+ #moc-hero .moc-in{padding:0 24px 20px}
+ #moc-hero h1{font-size:30px;margin-bottom:8px}
+ #moc-hero .moc-sub{font-size:15px}
+ #moc-hero .moc-eyebrow{margin-bottom:8px}
+ #moc-hero .moc-fine{margin-bottom:16px}
+}
