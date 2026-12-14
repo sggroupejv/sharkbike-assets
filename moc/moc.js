@@ -36,7 +36,7 @@
     var ref=document.getElementById('ns-section-products_3');if(!ref)return;
     var it=[[I.sun,'Proteção UV400','Bloqueia raios UVA e UVB.'],[I.gar,'Garantia de 120 dias','Em todos os óculos.'],[I.troca,'Troca grátis em 7 dias','Após o recebimento.'],[I.ent,'Entrega no mesmo dia em SP','Ou frete grátis, com prazo maior.']];
     var s=document.createElement('section');s.id='moc-why';
-    s.innerHTML='<h2>Por que a MOC</h2><ul>'+it.map(function(x){return '<li><i>'+x[0]+'</i><strong>'+x[1]+'</strong><span>'+x[2]+'</span></li>'}).join('')+'</ul>';
+    s.innerHTML='<h2>Compre sem medo.</h2><ul>'+it.map(function(x){return '<li><i>'+x[0]+'</i><strong>'+x[1]+'</strong><span>'+x[2]+'</span></li>'}).join('')+'</ul>';
     ref.parentNode.insertBefore(s,ref.nextSibling);
   }
   var CNPJ={razao:'',numero:''}; /* preencher quando o CNPJ correto for confirmado */
