@@ -27,3 +27,28 @@
  @keyframes moc-mq{to{transform:translateX(-50%)}}
 }
 @media(prefers-reduced-motion:reduce){#moc-trust .moc-track{animation:none!important;width:auto;overflow-x:auto}}
+
+/* ===== Cantos arredondados (v3) ===== */
+:root{--moc-r:20px;--moc-r-lg:28px}
+#moc-hero{margin:12px 12px 0;border-radius:var(--moc-r-lg)}
+#moc-trust{margin:12px 12px 0;border:1px solid #e8e4da;border-radius:999px}
+#moc-trust ul{padding:11px 24px}
+.banner-block,.banner-image-container{border-radius:var(--moc-r-lg);overflow:hidden}
+.js-product-item-image-container-private,.product-item-image-container{border-radius:var(--moc-r);overflow:hidden}
+.js-product-item-image-container-private img{border-radius:var(--moc-r)}
+.btn,.btn-primary,.js-addtocart,button.btn{border-radius:999px!important}
+.form-control,.js-search-input,.form-select,select.form-control{border-radius:999px}
+textarea.form-control{border-radius:var(--moc-r)}
+.label,.badge,.product-item .label{border-radius:999px}
+.template-product .product-images-slider,.template-product .swiper-slide img,.template-product .js-product-slide img{border-radius:var(--moc-r-lg);overflow:hidden}
+.template-product .js-product-thumb,.template-product .js-product-thumb img{border-radius:14px;overflow:hidden}
+.template-product .js-quantity,.template-product .form-quantity{border-radius:999px;overflow:hidden}
+.template-product .js-shipping-input{border-radius:999px 0 0 999px!important}
+.template-product .js-calculate-shipping{border-radius:0 999px 999px 0!important}
+.template-product .btn-variant,.template-product .js-variant-button{border-radius:999px!important}
+#ns-section-cart_drawer .cart-drawer,.js-cart-drawer-private{border-top-left-radius:var(--moc-r-lg);border-bottom-left-radius:var(--moc-r-lg)}
+@media(max-width:767px){
+ #moc-hero{margin:8px 8px 0;border-radius:22px}
+ #moc-trust{margin:8px 8px 0;border-radius:18px}
+ .banner-block,.banner-image-container{border-radius:22px}
+}
