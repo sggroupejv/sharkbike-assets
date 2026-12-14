@@ -4,7 +4,7 @@
   function css(){
     if(document.getElementById('moc-css'))return;
     var l=document.createElement('link');l.id='moc-css';l.rel='stylesheet';
-    l.href=B+'moc.css?t='+Math.floor(Date.now()/60000);document.head.appendChild(l);
+    l.href=B+'moc.css?v=20261214a';document.head.appendChild(l);
   }
   function hero(){
     if(!document.body.classList.contains('template-home')||document.getElementById('moc-hero'))return;
