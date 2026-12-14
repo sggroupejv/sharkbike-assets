@@ -10,7 +10,7 @@
     var slide=document.getElementById('ns-section-slider_1');if(!slide)return;
     var mob=window.matchMedia&&matchMedia('(max-width:767px)').matches;
     var s=document.createElement('section');s.id='moc-hero';
-    s.style.setProperty('--moc-poster','url('+B+(mob?'hero-mobile-poster.jpg':'hero-desktop-poster.jpg')+')');
+    s.style.setProperty('--moc-poster','url('+B+(mob?'hero-mobile-poster.jpg':'hero-desktop-v2-poster.jpg')+')');
     s.innerHTML='<div class="moc-media"></div><div class="moc-in"><h1>Óculos com proteção UV400 a partir de R$ 99,90</h1><p>Leve 2 por R$ 149,90 · Entrega no mesmo dia em SP · Pix com 5% off</p><div class="moc-actions"><a class="moc-btn" href="/produtos/">Monte sua dupla</a><a class="moc-btn ghost" href="/masculinos-1f5x6/">Ver masculinos</a></div></div>';
     slide.parentNode.insertBefore(s,slide);
     slide.style.display='none';
@@ -22,8 +22,8 @@
         var v=document.createElement('video');
         v.muted=true;v.loop=true;v.playsInline=true;v.autoplay=true;v.preload='metadata';
         v.setAttribute('muted','');v.setAttribute('playsinline','');v.setAttribute('aria-hidden','true');
-        v.poster=B+(mob?'hero-mobile-poster.jpg':'hero-desktop-poster.jpg');
-        v.src=B+(mob?'hero-mobile.mp4':'hero-desktop.mp4');
+        v.poster=B+(mob?'hero-mobile-poster.jpg':'hero-desktop-v2-poster.jpg');
+        v.src=B+(mob?'hero-mobile.mp4':'hero-desktop-v2.mp4');
         s.querySelector('.moc-media').appendChild(v);
         var p=v.play();if(p&&p.catch)p.catch(function(){});
       }
