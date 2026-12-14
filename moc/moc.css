@@ -251,3 +251,6 @@ body.template-home{position:relative}
 .js-item-product .product-item-promo-label{font-size:0!important;line-height:0!important;padding:0!important;width:auto!important;max-width:none!important;background:rgba(255,255,255,.94)!important;color:#111!important;border-radius:999px!important;box-shadow:none!important;border:0!important}
 .js-item-product .product-item-promo-label *{display:none!important}
 .js-item-product .product-item-promo-label::after{content:"Leve 2 · 25% OFF";display:block;font-size:11px;line-height:1;font-weight:700;letter-spacing:.02em;text-transform:none;white-space:nowrap;padding:6px 11px;color:#111}
+
+/* ===== Sem setas sobre os cards (carrossel de produtos) ===== */
+.js-swiper-products-list-prev,.js-swiper-products-list-next,.js-item-product .slider-arrow,.js-item-product .swiper-button-prev,.js-item-product .swiper-button-next{display:none!important}
