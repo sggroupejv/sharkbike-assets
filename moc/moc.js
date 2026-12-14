@@ -12,7 +12,7 @@
     var mob=window.matchMedia&&matchMedia('(max-width:767px)').matches;
     var s=document.createElement('section');s.id='moc-hero';
     s.style.setProperty('--moc-poster','url('+B+(mob?'hero-mobile-v3-poster.jpg':'hero-desktop-v3-poster.jpg')+')');
-    s.innerHTML='<div class="moc-media"></div><div class="moc-in"><span class="moc-eyebrow">Promoção de dezembro</span><h1>2 óculos por <span class="moc-nw">R$&nbsp;149,90</span></h1><p class="moc-sub">Óculos a partir de R$ 99</p><small class="moc-fine">Em modelos selecionados</small><div class="moc-actions"><a class="moc-btn" href="/produtos/">Monte sua dupla</a></div><ul class="moc-chips"><li>'+I.pix+'<span>Pix com 5% off</span></li><li>'+I.ent+'<span>Entrega no mesmo dia em SP</span></li></ul></div>';
+    s.innerHTML='<div class="moc-media"></div><div class="moc-in"><span class="moc-eyebrow">Promoção de dezembro</span><h1>2 óculos por <span class="moc-nw">R$&nbsp;149,85</span></h1><p class="moc-sub">Óculos a partir de R$ 99,90</p><small class="moc-fine">Em modelos selecionados</small><div class="moc-actions"><a class="moc-btn" href="/produtos/">Monte sua dupla</a></div><ul class="moc-chips"><li>'+I.pix+'<span>Pix com 5% off</span></li><li>'+I.ent+'<span>Entrega no mesmo dia em SP</span></li></ul></div>';
     slide.parentNode.insertBefore(s,slide);
     slide.style.display='none';
     function video(){

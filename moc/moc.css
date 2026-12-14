@@ -203,3 +203,16 @@ body.template-home{position:relative}
 /* mesmo bloco de texto e mesmo botao em todos os cards */
 .js-item-product .product-item-information>.product-item-link{min-height:154px}
 .js-item-product .js-item-submit-container{flex:none!important;height:38px;margin-top:auto;padding-top:0!important}
+
+/* ===== Mobile: header escuro acima do video, texto embaixo (briefing 14/12) ===== */
+@media (max-width:767px){
+  body.template-home header.js-header .js-head-main{background:rgba(17,17,17,.94)!important;border:0!important;box-shadow:0 6px 20px rgba(0,0,0,.18)!important;-webkit-backdrop-filter:none;backdrop-filter:none}
+  body.template-home #moc-hero{margin-top:84px!important;min-height:540px!important}
+  body.template-home #moc-hero .moc-chips{display:none!important}
+  body.template-home #moc-hero .moc-in{padding-bottom:22px!important}
+  body.template-home #moc-hero .moc-eyebrow{font-size:12px!important;letter-spacing:.14em!important}
+  body.template-home #moc-hero h1{font-size:28px!important;line-height:1.05!important;margin:6px 0 8px!important}
+  body.template-home #moc-hero .moc-sub{font-size:14px!important;margin:0 0 2px!important}
+  body.template-home #moc-hero .moc-fine{font-size:12.5px!important;margin:0 0 14px!important}
+  body.template-home #moc-hero .moc-btn{height:42px!important;min-height:42px!important;padding:0 24px!important;font-size:14px!important}
+}
