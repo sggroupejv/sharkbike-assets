@@ -46,6 +46,13 @@
     var u=document.createElement('ul');u.id='moc-pdp-trust';
     u.innerHTML=it.map(function(x){return '<li><i>'+x[0]+'</i><span>'+x[1]+'</span></li>'}).join('');
     f.parentNode.insertBefore(u,f.nextSibling);
+    var pt=document.querySelector('.js-product-promo-container .promotion-detail-title');
+    if(pt&&/comprando\s*2/i.test(pt.textContent)&&!document.getElementById('moc-pdp-promo')){
+      var b=document.createElement('div');b.id='moc-pdp-promo';
+      b.innerHTML='<strong>Leve 2 e pague menos</strong><span>25% de desconto em cada óculos ao levar 2 ou mais.</span><a href="/produtos/">Ver outros óculos da promoção</a>';
+      u.parentNode.insertBefore(b,u.nextSibling);
+      document.body.classList.add('moc-has-promo-box');
+    }
   }
   var CNPJ={razao:'',numero:''}; /* preencher quando o CNPJ correto for confirmado */
   function footer(){

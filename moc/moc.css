@@ -303,3 +303,10 @@ body .input-append .js-calculate-shipping.btn{border-radius:999px!important;bord
 #moc-pdp-trust li i{display:inline-flex;flex:none;width:20px;height:20px}
 #moc-pdp-trust li i svg{width:20px;height:20px}
 @media(max-width:359px){#moc-pdp-trust{grid-template-columns:1fr}}
+
+/* ===== Pagina de produto: caixa "Leve 2" (so em produtos da promocao) ===== */
+#moc-pdp-promo{display:flex;flex-direction:column;gap:2px;background:#f6f4ef;border-radius:14px;padding:12px 14px;margin:6px 0 8px;color:#111}
+#moc-pdp-promo strong{font-size:14px;font-weight:700}
+#moc-pdp-promo span{font-size:13px;color:#555;line-height:1.35}
+#moc-pdp-promo a{font-size:13px;font-weight:600;color:#111;text-decoration:underline;margin-top:4px}
+body.moc-has-promo-box .js-product-promo-container{display:none!important}
