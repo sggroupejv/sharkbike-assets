@@ -1,5 +1,6 @@
 (function(){
   var B='https://sggroupejv.github.io/sharkbike-assets/moc/';
+  var I={sun:'<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>',pix:'<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l4 4-4 4-4-4z"/><path d="M12 13l4 4-4 4-4-4z"/><path d="M3 12l4-4M3 12l4 4M21 12l-4-4M21 12l-4 4"/></svg>',troca:'<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h14l-3-3M20 16H6l3 3"/></svg>',gar:'<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg>',ent:'<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="1.6"/><circle cx="17" cy="18" r="1.6"/></svg>'};
   function css(){
     if(document.getElementById('moc-css'))return;
     var l=document.createElement('link');l.id='moc-css';l.rel='stylesheet';
@@ -11,15 +12,9 @@
     var mob=window.matchMedia&&matchMedia('(max-width:767px)').matches;
     var s=document.createElement('section');s.id='moc-hero';
     s.style.setProperty('--moc-poster','url('+B+(mob?'hero-mobile-v3-poster.jpg':'hero-desktop-v3-poster.jpg')+')');
-    s.innerHTML='<div class="moc-media"></div><div class="moc-in"><span class="moc-eyebrow">Promoção de dezembro</span><h1>2 óculos por <span class="moc-nw">R$&nbsp;149,90</span></h1><p class="moc-sub">Óculos a partir de R$ 99</p><small class="moc-fine">Em modelos selecionados</small><div class="moc-actions"><a class="moc-btn" href="/produtos/">Monte sua dupla</a></div></div>';
+    s.innerHTML='<div class="moc-media"></div><div class="moc-in"><span class="moc-eyebrow">Promoção de dezembro</span><h1>2 óculos por <span class="moc-nw">R$&nbsp;149,90</span></h1><p class="moc-sub">Óculos a partir de R$ 99</p><small class="moc-fine">Em modelos selecionados</small><div class="moc-actions"><a class="moc-btn" href="/produtos/">Monte sua dupla</a></div><ul class="moc-chips"><li>'+I.pix+'<span>Pix com 5% off</span></li><li>'+I.ent+'<span>Entrega no mesmo dia em SP</span></li></ul></div>';
     slide.parentNode.insertBefore(s,slide);
     slide.style.display='none';
-    var t=document.createElement('section');t.id='moc-trust';
-    var I={pix:'<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l4 4-4 4-4-4z"/><path d="M12 13l4 4-4 4-4-4z"/><path d="M3 12l4-4M3 12l4 4M21 12l-4-4M21 12l-4 4"/></svg>',troca:'<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h14l-3-3M20 16H6l3 3"/></svg>',gar:'<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg>',ent:'<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="1.6"/><circle cx="17" cy="18" r="1.6"/></svg>'};
-    var items=[[I.pix,'Pix com 5% off'],[I.troca,'Troca grátis em 7 dias'],[I.gar,'Garantia de 120 dias'],[I.ent,'Entrega no mesmo dia em SP']];
-    var li=items.map(function(x){return '<li>'+x[0]+'<span>'+x[1]+'</span></li>'}).join('');
-    t.innerHTML='<div class="moc-track"><ul>'+li+'</ul><ul aria-hidden="true" class="moc-dup">'+li+'</ul></div>';
-    s.parentNode.insertBefore(t,slide);
     function video(){
       try{
         var rm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -36,6 +31,14 @@
     }
     if(document.readyState==='complete')video();else window.addEventListener('load',video);
   }
+  function why(){
+    if(!document.body.classList.contains('template-home')||document.getElementById('moc-why'))return;
+    var ref=document.getElementById('ns-section-products_3');if(!ref)return;
+    var it=[[I.sun,'Proteção UV400','Bloqueia raios UVA e UVB.'],[I.gar,'Garantia de 120 dias','Em todos os óculos.'],[I.troca,'Troca grátis em 7 dias','Após o recebimento.'],[I.ent,'Entrega no mesmo dia em SP','Ou frete grátis, com prazo maior.']];
+    var s=document.createElement('section');s.id='moc-why';
+    s.innerHTML='<h2>Por que a MOC</h2><ul>'+it.map(function(x){return '<li><i>'+x[0]+'</i><strong>'+x[1]+'</strong><span>'+x[2]+'</span></li>'}).join('')+'</ul>';
+    ref.parentNode.insertBefore(s,ref.nextSibling);
+  }
   var CNPJ={razao:'',numero:''}; /* preencher quando o CNPJ correto for confirmado */
   function footer(){
     if(!CNPJ.numero||document.getElementById('moc-cnpj'))return;
@@ -44,6 +47,6 @@
     p.textContent=(CNPJ.razao?CNPJ.razao+' · ':'')+'CNPJ '+CNPJ.numero;
     f.appendChild(p);
   }
-  function go(){css();hero();footer()}
+  function go(){css();hero();why();footer()}
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();
 })();

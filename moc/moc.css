@@ -166,3 +166,23 @@ body.template-home{position:relative}
   body.template-home header.js-header .head-row{padding:8px 10px!important;column-gap:6px!important}
   body.template-home header.js-header .js-head-main{padding:0 6px!important}
 }
+
+/* ===== etiquetas de vidro no hero + secao Por que a MOC ===== */
+#moc-trust{display:none!important}
+#moc-hero .moc-chips{list-style:none;margin:18px 0 0;padding:0;display:flex;gap:10px;flex-wrap:wrap}
+#moc-hero .moc-chips li{display:inline-flex;align-items:center;gap:7px;padding:8px 14px;border-radius:999px;background:rgba(255,255,255,.14);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.28);color:#fff;font-size:13px;font-weight:600;white-space:nowrap}
+#moc-why{max-width:1280px;margin:56px auto 24px;padding:0 24px}
+#moc-why h2{text-align:center;font-size:clamp(24px,2.6vw,36px);font-weight:800;letter-spacing:-.02em;line-height:1.1;margin:0 0 24px}
+#moc-why ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+#moc-why li{background:#f6f4ef;border:1px solid #e8e4da;border-radius:24px;padding:28px 24px;display:flex;flex-direction:column;gap:6px}
+#moc-why li i{display:inline-flex;width:44px;height:44px;border-radius:50%;background:#fff;align-items:center;justify-content:center;margin-bottom:10px;color:#0b0c0d}
+#moc-why li i svg{width:22px;height:22px}
+#moc-why li strong{font-size:1.05rem;font-weight:700;color:#0b0c0d}
+#moc-why li span{font-size:.92rem;color:#555}
+@media(max-width:767px){
+ #moc-hero .moc-chips{margin-top:14px;gap:8px}
+ #moc-hero .moc-chips li{font-size:12px;padding:7px 11px}
+ #moc-why{margin:40px auto 16px;padding:0 8px}
+ #moc-why ul{grid-template-columns:1fr 1fr;gap:10px}
+ #moc-why li{padding:20px 16px;border-radius:20px}
+}
