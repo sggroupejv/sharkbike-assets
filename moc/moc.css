@@ -136,3 +136,4 @@ body.template-home{position:relative}
 /* ajustes do header de vidro */
 @media (min-width:768px){body.template-home header.js-header .js-head-main{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr)!important}}
 @media (max-width:767px){body.template-home header.js-header .js-head-main{left:16px!important;right:16px!important;top:16px!important;padding:0 10px!important}}
+@media (max-width:767px){body.template-home header.js-header .js-head-main{width:auto!important;max-width:none!important;box-sizing:border-box}}
