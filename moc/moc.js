@@ -20,8 +20,11 @@
     var li=items.map(function(x){return '<li>'+x[0]+'<span>'+x[1]+'</span></li>'}).join('');
     t.innerHTML='<div class="moc-track"><ul>'+li+'</ul><ul aria-hidden="true" class="moc-dup">'+li+'</ul></div>';
     s.parentNode.insertBefore(t,slide);
-    try{
-      if(!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)){
+    function video(){
+      try{
+        var rm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+        var cn=navigator.connection||{};var slow=cn.saveData||/(^|-)2g$|3g/.test(cn.effectiveType||'');
+        if(rm||slow)return;
         var v=document.createElement('video');
         v.muted=true;v.loop=true;v.playsInline=true;v.autoplay=true;v.preload='metadata';
         v.setAttribute('muted','');v.setAttribute('playsinline','');v.setAttribute('aria-hidden','true');
@@ -29,9 +32,18 @@
         v.src=B+(mob?'hero-mobile.mp4':'hero-desktop-v2.mp4');
         s.querySelector('.moc-media').appendChild(v);
         var p=v.play();if(p&&p.catch)p.catch(function(){});
-      }
-    }catch(e){}
+      }catch(e){}
+    }
+    if(document.readyState==='complete')video();else window.addEventListener('load',video);
   }
-  function go(){css();hero()}
+  var CNPJ={razao:'',numero:''}; /* preencher quando o CNPJ correto for confirmado */
+  function footer(){
+    if(!CNPJ.numero||document.getElementById('moc-cnpj'))return;
+    var f=document.getElementById('ns-section-footer');if(!f)return;
+    var p=document.createElement('p');p.id='moc-cnpj';
+    p.textContent=(CNPJ.razao?CNPJ.razao+' · ':'')+'CNPJ '+CNPJ.numero;
+    f.appendChild(p);
+  }
+  function go(){css();hero();footer()}
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();
 })();

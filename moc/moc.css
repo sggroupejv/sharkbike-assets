@@ -93,3 +93,9 @@ textarea.form-control{border-radius:var(--moc-r)}
  #moc-hero .moc-eyebrow{margin-bottom:8px}
  #moc-hero .moc-fine{margin-bottom:16px}
 }
+
+/* ===== Titulos de secao maiores ===== */
+.section-featured-home .heading-block,.section-featured-home .heading-custom{font-size:clamp(24px,2.6vw,36px)!important;font-weight:800!important;letter-spacing:-.02em;line-height:1.1;margin-bottom:24px}
+.banner-block .heading-block,.banner-item .heading-block{font-size:clamp(18px,1.6vw,22px)!important;font-weight:700!important}
+@media(max-width:767px){.section-featured-home .heading-block,.section-featured-home .heading-custom{font-size:26px!important;margin-bottom:18px}}
+#moc-cnpj{margin:0;padding:14px 24px 22px;text-align:center;font-size:.78rem;opacity:.75}
