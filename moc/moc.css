@@ -102,3 +102,4 @@ textarea.form-control{border-radius:var(--moc-r)}
 /* videos novos: produto na metade de cima no mobile */
 #moc-hero video{object-fit:cover;object-position:center top}
 #moc-hero .moc-media{background-position:center top}
+@media(min-width:768px){#moc-hero video{object-position:center 30%}#moc-hero .moc-media{background-position:center 30%}}
