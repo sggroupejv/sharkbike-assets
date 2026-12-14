@@ -186,3 +186,14 @@ body.template-home{position:relative}
  #moc-why ul{grid-template-columns:1fr 1fr;gap:10px}
  #moc-why li{padding:20px 16px;border-radius:20px}
 }
+
+/* ===== Cards de produto simetricos: cores / nome / preco em alturas fixas ===== */
+.js-item-product .product-item-information>.product-item-link{display:flex!important;flex-direction:column;flex:1 1 auto}
+.js-item-product .product-item-colors-container{order:1;min-height:22px;margin:0 0 6px;display:flex;align-items:center}
+.js-item-product .product-item-name{order:2;min-height:2.7em;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.js-item-product .product-item-price-container{order:3;display:grid!important;grid-template-columns:auto 1fr;grid-template-rows:18px 26px;align-items:center;column-gap:8px;margin-top:8px;min-height:52px}
+.js-item-product .product-item-price-compare{grid-column:1/-1;grid-row:1;line-height:18px}
+.js-item-product .product-item-price{grid-column:1;grid-row:2;line-height:26px}
+.js-item-product .product-item-discount{grid-column:2;grid-row:2;justify-self:start;line-height:26px}
+.js-item-product .product-item-payment-discount{order:4}
+.js-item-product .js-item-submit-container{padding-top:12px}
