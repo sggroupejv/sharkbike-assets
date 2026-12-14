@@ -132,3 +132,4 @@ body.template-home header.js-header .nav-desktop-container a{color:#fff!importan
   body.template-home header.js-header .js-head-main{left:12px!important;right:12px!important;top:12px!important;border-radius:999px;background:rgba(255,255,255,.14)!important;-webkit-backdrop-filter:blur(16px) saturate(150%);backdrop-filter:blur(16px) saturate(150%);border:1px solid rgba(255,255,255,.28)!important;box-shadow:0 8px 28px rgba(0,0,0,.28)!important;padding:2px 10px}
   body.template-home header.js-header .logo-container{width:96px!important}
 }
+body.template-home{position:relative}
