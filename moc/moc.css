@@ -235,3 +235,14 @@ body.template-home{position:relative}
   #moc-why li span{font-size:14px!important}
 }
 @media (max-width:359px){#moc-why li strong{min-height:2.4em}}
+
+/* ===== Cards de produto: opcao A (nome em 1 linha, preco colado, bolinhas inteiras) ===== */
+.js-item-product .product-item-information>.product-item-link{min-height:0!important}
+.js-item-product .product-item-colors-container{height:26px!important;min-height:26px!important;overflow:visible!important;padding:0!important;margin:10px 0 0!important;display:flex!important;align-items:center!important;line-height:1}
+.js-item-product .product-item-link:not(:has(.product-item-colors-container))::before{height:36px!important}
+.js-item-product .product-item-name{min-height:0!important;display:block!important;white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important;-webkit-line-clamp:unset!important;margin:6px 0 0!important;line-height:1.3!important}
+.js-item-product .product-item-price-container{display:flex!important;flex-direction:row-reverse!important;justify-content:flex-end!important;align-items:baseline!important;gap:8px!important;min-height:0!important;height:28px!important;margin-top:6px!important;grid-template-rows:none!important}
+.js-item-product .product-item-price-compare{line-height:1.2!important;font-size:12px!important}
+.js-item-product .product-item-price{line-height:1.2!important;font-size:18px!important;font-weight:700!important}
+.js-item-product .product-item-discount{display:none!important}
+.js-item-product .js-item-submit-container{margin-top:auto!important;padding-top:12px!important;height:auto!important}
