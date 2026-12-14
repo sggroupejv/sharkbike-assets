@@ -47,6 +47,6 @@
     p.textContent=(CNPJ.razao?CNPJ.razao+' · ':'')+'CNPJ '+CNPJ.numero;
     f.appendChild(p);
   }
-  function go(){css();hero();why();footer()}
+  function go(){if(/[?&]hdr=2/.test(location.search))document.body.classList.add('moc-hdr2');css();hero();why();footer()}
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();
 })();
