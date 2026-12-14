@@ -52,3 +52,6 @@ textarea.form-control{border-radius:var(--moc-r)}
  #moc-trust{margin:8px 8px 0;border-radius:18px}
  .banner-block,.banner-image-container{border-radius:22px}
 }
+/* margem lateral igual a do hero */
+#ns-section-categories_2,#ns-section-products_3,#ns-section-new_4,#ns-section-sale_5{padding-left:12px;padding-right:12px}
+@media(max-width:767px){#ns-section-categories_2,#ns-section-products_3,#ns-section-new_4,#ns-section-sale_5{padding-left:8px;padding-right:8px}}
