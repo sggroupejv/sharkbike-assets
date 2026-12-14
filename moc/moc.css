@@ -161,3 +161,8 @@ body.template-home{position:relative}
 @media (max-width:767px){
   body.template-home header.js-header .head-row{padding:10px 16px!important;column-gap:10px!important}
 }
+@media (max-width:359px){
+  body.template-home header.js-header .logo-container{width:78px!important}
+  body.template-home header.js-header .head-row{padding:8px 10px!important;column-gap:6px!important}
+  body.template-home header.js-header .js-head-main{padding:0 6px!important}
+}
