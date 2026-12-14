@@ -10,7 +10,7 @@
     var slide=document.getElementById('ns-section-slider_1');if(!slide)return;
     var mob=window.matchMedia&&matchMedia('(max-width:767px)').matches;
     var s=document.createElement('section');s.id='moc-hero';
-    s.style.setProperty('--moc-poster','url('+B+(mob?'hero-mobile-poster.jpg':'hero-desktop-v2-poster.jpg')+')');
+    s.style.setProperty('--moc-poster','url('+B+(mob?'hero-mobile-v3-poster.jpg':'hero-desktop-v3-poster.jpg')+')');
     s.innerHTML='<div class="moc-media"></div><div class="moc-in"><span class="moc-eyebrow">Promoção de dezembro</span><h1>2 óculos por <span class="moc-nw">R$&nbsp;149,90</span></h1><p class="moc-sub">Óculos a partir de R$ 99</p><small class="moc-fine">Em modelos selecionados</small><div class="moc-actions"><a class="moc-btn" href="/produtos/">Monte sua dupla</a></div></div>';
     slide.parentNode.insertBefore(s,slide);
     slide.style.display='none';
@@ -28,8 +28,8 @@
         var v=document.createElement('video');
         v.muted=true;v.loop=true;v.playsInline=true;v.autoplay=true;v.preload='metadata';
         v.setAttribute('muted','');v.setAttribute('playsinline','');v.setAttribute('aria-hidden','true');
-        v.poster=B+(mob?'hero-mobile-poster.jpg':'hero-desktop-v2-poster.jpg');
-        v.src=B+(mob?'hero-mobile.mp4':'hero-desktop-v2.mp4');
+        v.poster=B+(mob?'hero-mobile-v3-poster.jpg':'hero-desktop-v3-poster.jpg');
+        v.src=B+(mob?'hero-mobile-v3.mp4':'hero-desktop-v3.mp4');
         s.querySelector('.moc-media').appendChild(v);
         var p=v.play();if(p&&p.catch)p.catch(function(){});
       }catch(e){}
