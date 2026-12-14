@@ -42,7 +42,7 @@
   function pdp(){
     if(!document.body.classList.contains('template-product')||document.getElementById('moc-pdp-trust'))return;
     var f=document.querySelector('form.js-product-form');if(!f)return;
-    var it=[[I.troca,'Troca grátis em 7 dias'],[I.gar,'Garantia de 120 dias'],[I.ent,'Entrega no mesmo dia em SP'],[I.sun,'Proteção UV400']];
+    var it=[[I.troca,'Troca grátis em 7 dias'],[I.gar,'Garantia de 120 dias'],[I.ent,'Mesmo dia em SP'],[I.sun,'Proteção UV400']];
     var u=document.createElement('ul');u.id='moc-pdp-trust';
     u.innerHTML=it.map(function(x){return '<li><i>'+x[0]+'</i><span>'+x[1]+'</span></li>'}).join('');
     f.parentNode.insertBefore(u,f.nextSibling);
