@@ -226,7 +226,7 @@ body.template-home{position:relative}
 #moc-why li{display:flex!important;flex-direction:column!important;align-items:center!important;text-align:center!important;gap:0!important;padding:0 4px!important;margin:0!important;background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important}
 #moc-why li i{display:flex!important;align-items:center;justify-content:center;width:32px!important;height:32px!important;margin:0 0 10px!important;border:0!important;background:transparent!important;color:#111!important}
 #moc-why li i svg{width:26px!important;height:26px!important}
-#moc-why li strong{color:#111!important;font-size:15px!important;font-weight:700!important;line-height:1.2!important;letter-spacing:-.01em;min-height:2.4em;display:flex!important;align-items:flex-start;justify-content:center;text-wrap:balance}
+#moc-why li strong{color:#111!important;font-size:15px!important;font-weight:700!important;line-height:1.2!important;letter-spacing:-.01em;min-height:0;display:flex!important;align-items:flex-start;justify-content:center;text-wrap:balance}
 #moc-why li span{color:#666!important;font-size:13px!important;line-height:1.35!important;margin-top:4px!important;text-wrap:balance}
 @media (min-width:768px){
   #moc-why{margin:56px auto!important;max-width:1240px!important;padding:44px 56px!important}
@@ -234,3 +234,4 @@ body.template-home{position:relative}
   #moc-why li strong{font-size:17px!important;min-height:0}
   #moc-why li span{font-size:14px!important}
 }
+@media (max-width:359px){#moc-why li strong{min-height:2.4em}}
